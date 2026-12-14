@@ -1,8 +1,8 @@
 {
   "$schema": "./dealer.config.schema.json",
   "contractVersion": "5.0.0",
-  "name": "BuzzNerd Dealer",
-  "shortName": "BuzzNerd",
+  "name": "Iron Wood Trucks",
+  "shortName": "Iron Wood",
   "channelToken": "rive-nord-mxnhs6t1",
   "domain": "dealer-rive-nord-mxnhs6t1.vercel.app",
   "url": "https://dealer-rive-nord-mxnhs6t1.vercel.app",
@@ -16,16 +16,14 @@
   },
   "business": {
     "type": "AutoDealer",
-    "legalName": "BuzzNerd Trucks LLC",
-    "phone": "+1-800-555-0100",
-    "email": "sales@example.com",
-    "streetAddress": "1234 Highway Dr",
-    "addressLocality": "Salt Lake City",
-    "addressRegion": "UT",
-    "postalCode": "84101",
+    "legalName": "Iron Wood Trucks",
+    "phone": "+1-800-735-7368",
+    "email": "info@ironwoodtrucks.com",
+    "streetAddress": "4702 Industrial Avenue",
+    "addressLocality": "Tampa",
+    "addressRegion": "FL",
+    "postalCode": "33619",
     "addressCountry": "US",
-    "latitude": 40.7608,
-    "longitude": -111.891,
     "priceRange": "$$",
     "openingHours": [
       "Mo-Fr 08:00-18:00",
@@ -33,11 +31,11 @@
     ]
   },
   "seo": {
-    "defaultTitle": "BuzzNerd Dealer | Trucks, Parts & Service",
-    "titleTemplate": "%s | BuzzNerd Dealer",
-    "defaultDescription": "New and used trucks, expert service, genuine parts, financing and leasing from a dealer you can trust.",
+    "defaultTitle": "Iron Wood Trucks | Trucks, Trailers, Parts & Service",
+    "titleTemplate": "%s | Iron Wood Trucks",
+    "defaultDescription": "Your trusted partner for trucks, trailers, parts, service and financing from Iron Wood Trucks.",
     "ogImage": "/og-default.jpg",
     "locale": "en_US",
-    "themeColor": "#111c3a"
+    "themeColor": "#1c1c1b"
   }
 }

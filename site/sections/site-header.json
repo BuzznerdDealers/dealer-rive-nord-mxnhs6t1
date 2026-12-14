@@ -1,0 +1,156 @@
+{
+  "version": 2,
+  "id": "site-header",
+  "name": "Site header",
+  "css": "[data-bz-section=\"site-header\"]{border-bottom:1px solid rgb(255 255 255 / 12%)}\n[data-bz-node=\"hdr-tag\"]{border-left:1px solid rgb(255 255 255 / 30%);padding-left:14px;margin-left:14px;font-size:10px;letter-spacing:.04em;white-space:nowrap}\n[data-bz-node=\"hdr-nav\"] .bz-navitem>a{font:700 11px/1 var(--font-heading);letter-spacing:.1em;text-transform:uppercase;color:#fff}\n[data-bz-node=\"hdr-nav\"] .bz-navitem>a:hover{color:var(--accent-dark)}\n[data-bz-node=\"hdr-phone\"] .bz-btn{min-height:0;padding:9px 14px;font:700 11px/1 var(--font-heading);letter-spacing:.06em;border-radius:2px}\n[data-bz-node=\"hdr-phone\"] .bz-btns{margin:0}",
+  "props": [
+    {
+      "key": "tagline",
+      "type": "text",
+      "label": "Tagline",
+      "default": "Trucks, Trailers, Parts, Service"
+    },
+    {
+      "key": "brand",
+      "type": "text",
+      "label": "Brand name",
+      "default": "Iron Wood Trucks"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "hdr",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 3,
+        "background": "ink"
+      },
+      "children": [
+        {
+          "id": "hdr-row",
+          "type": "row",
+          "props": {
+            "gap": 4,
+            "align": "center",
+            "stackOn": "tablet"
+          },
+          "children": [
+            {
+              "id": "hdr-brandcol",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "hdr-brandrow",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never",
+                    "align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "hdr-logocol",
+                      "type": "column",
+                      "props": {
+                        "span": 6
+                      },
+                      "children": [
+                        {
+                          "id": "hdr-logo",
+                          "type": "logo",
+                          "props": {
+                            "url": "/",
+                            "text": "{{brand}}",
+                            "height": 26
+                          }
+                        }
+                      ],
+                      "styles": {
+                        "base": {
+                          "textColor": "#ffffff"
+                        }
+                      }
+                    },
+                    {
+                      "id": "hdr-tagcol",
+                      "type": "column",
+                      "props": {
+                        "span": 6
+                      },
+                      "children": [
+                        {
+                          "id": "hdr-tag",
+                          "type": "text",
+                          "props": {
+                            "text": "{{tagline}}"
+                          }
+                        }
+                      ],
+                      "styles": {
+                        "base": {
+                          "textColor": "#ffffff"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hdr-navcol",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "hdr-nav",
+                  "type": "menu",
+                  "props": {
+                    "menuId": "main",
+                    "layout": "horizontal",
+                    "align": "end",
+                    "collapseOnMobile": true
+                  }
+                }
+              ]
+            },
+            {
+              "id": "hdr-phonecol",
+              "type": "column",
+              "props": {
+                "span": 2,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "hdr-phone",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "call-header"
+                      }
+                    ],
+                    "align": "left"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#141414cc"
+        }
+      }
+    }
+  ]
+}

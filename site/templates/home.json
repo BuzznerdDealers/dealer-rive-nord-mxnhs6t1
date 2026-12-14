@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "id": "home",
+  "name": "Home template (header over hero)",
+  "conditions": [
+    {
+      "type": "page",
+      "ref": "home"
+    }
+  ],
+  "css": "[data-bz-section=\"site-header\"]{position:absolute;top:0;left:0;right:0;z-index:60;background:linear-gradient(180deg,rgb(0 0 0 / 70%),rgb(0 0 0 / 0%))!important;border-bottom:0!important}",
+  "nodes": [
+    {
+      "id": "h-header",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "site-header",
+        "values": {}
+      }
+    },
+    {
+      "id": "h-content",
+      "type": "contentArea",
+      "props": {
+        "label": "Page content"
+      }
+    },
+    {
+      "id": "h-footer",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "site-footer",
+        "values": {
+          "linkColumns": [
+            {
+              "title": "Brands",
+              "menuId": "footer-brands"
+            },
+            {
+              "title": "Shop",
+              "menuId": "footer-shop"
+            },
+            {
+              "title": "Company",
+              "menuId": "footer-company"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

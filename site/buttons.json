@@ -45,5 +45,135 @@
     "intent": "about",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "call-header",
+    "label": "800-735-7368",
+    "url": "tel:+18007357368",
+    "style": "primary",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "see-available",
+    "label": "See what's available now",
+    "url": "/store/inventory",
+    "style": "secondary",
+    "intent": "browse-inventory",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "our-brands",
+    "label": "Our brands",
+    "url": "/#brands",
+    "style": "secondary",
+    "intent": "brands",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "search-inventory",
+    "label": "Search",
+    "url": "/store/search",
+    "style": "secondary",
+    "intent": "search",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "browse-trucks",
+    "label": "Browse trucks \u2192",
+    "url": "/store/inventory",
+    "style": "link",
+    "intent": "browse-inventory",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "browse-trailers",
+    "label": "Browse trailers \u2192",
+    "url": "/store/inventory",
+    "style": "link",
+    "intent": "browse-inventory",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "rent-now",
+    "label": "Rent now \u2192",
+    "url": null,
+    "style": "link",
+    "intent": "rental-request",
+    "newTab": false,
+    "active": true,
+    "formId": "rental-request"
+  },
+  {
+    "id": "explore-models",
+    "label": "Explore models \u2192",
+    "url": "/store/inventory",
+    "style": "link",
+    "intent": "browse-inventory",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "schedule-service",
+    "label": "Schedule service \u2192",
+    "url": null,
+    "style": "link",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true,
+    "formId": "request-info"
+  },
+  {
+    "id": "order-parts",
+    "label": "Order parts \u2192",
+    "url": "/store/parts",
+    "style": "link",
+    "intent": "browse-parts",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "learn-financing",
+    "label": "Learn more \u2192",
+    "url": null,
+    "style": "link",
+    "intent": "finance-apply",
+    "newTab": false,
+    "active": true,
+    "formId": "financing"
+  },
+  {
+    "id": "read-more",
+    "label": "Read more \u2192",
+    "url": "/#about",
+    "style": "link",
+    "intent": "about",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "contact-us",
+    "label": "Contact us",
+    "url": null,
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true,
+    "formId": "request-info"
+  },
+  {
+    "id": "view-brands",
+    "label": "Our brands",
+    "url": "/#brands",
+    "style": "secondary",
+    "intent": "brands",
+    "newTab": false,
+    "active": true
   }
 ]

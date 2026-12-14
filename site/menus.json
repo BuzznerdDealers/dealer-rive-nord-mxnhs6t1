@@ -5,36 +5,180 @@
       "id": "main",
       "name": "Main menu",
       "items": [
-        { "id": "home", "label": "Home", "type": "page", "ref": "home" },
-        { "id": "inventory", "label": "Inventory", "type": "inventory", "ref": "inventory" },
+        {
+          "id": "trucks",
+          "label": "Trucks",
+          "type": "inventory",
+          "ref": "inventory"
+        },
+        {
+          "id": "trailers",
+          "label": "Trailers",
+          "type": "inventory",
+          "ref": "inventory"
+        },
+        {
+          "id": "parts",
+          "label": "Parts",
+          "type": "inventory",
+          "ref": "parts"
+        },
+        {
+          "id": "service",
+          "label": "Service",
+          "type": "url",
+          "url": "/#services"
+        },
         {
           "id": "about",
           "label": "About",
           "type": "url",
-          "url": "/about",
-          "children": [
-            { "id": "about-team", "label": "Our team", "type": "url", "url": "/about#team" },
-            { "id": "about-history", "label": "History", "type": "url", "url": "/about#history" }
-          ]
+          "url": "/#about"
         },
-        { "id": "contact", "label": "Contact", "type": "url", "url": "/contact" }
+        {
+          "id": "locations",
+          "label": "Locations",
+          "type": "url",
+          "url": "/#locations"
+        }
       ]
     },
     {
-      "id": "footer",
-      "name": "Footer menu",
+      "id": "footer-brands",
+      "name": "Footer \u2014 Brands",
       "items": [
-        { "id": "f-inventory", "label": "Inventory", "type": "inventory", "ref": "inventory" },
-        { "id": "f-about", "label": "About", "type": "url", "url": "/about" },
-        { "id": "f-contact", "label": "Contact", "type": "url", "url": "/contact" }
+        {
+          "id": "fb-hyundai",
+          "label": "Hyundai Translead",
+          "type": "url",
+          "url": "/#brands"
+        },
+        {
+          "id": "fb-globe",
+          "label": "Globe Trailers",
+          "type": "url",
+          "url": "/#brands"
+        },
+        {
+          "id": "fb-capacity",
+          "label": "Capacity Yard Trucks",
+          "type": "url",
+          "url": "/#brands"
+        },
+        {
+          "id": "fb-ironwood",
+          "label": "Iron Wood",
+          "type": "url",
+          "url": "/#brands"
+        }
+      ]
+    },
+    {
+      "id": "footer-shop",
+      "name": "Footer \u2014 Shop",
+      "items": [
+        {
+          "id": "fs-new-trucks",
+          "label": "New Trucks",
+          "type": "inventory",
+          "ref": "inventory?condition=new"
+        },
+        {
+          "id": "fs-used-trucks",
+          "label": "Used Trucks",
+          "type": "inventory",
+          "ref": "inventory?condition=used"
+        },
+        {
+          "id": "fs-new-trailers",
+          "label": "New Trailers",
+          "type": "inventory",
+          "ref": "inventory?condition=new"
+        },
+        {
+          "id": "fs-used-trailers",
+          "label": "Used Trailers",
+          "type": "inventory",
+          "ref": "inventory?condition=used"
+        },
+        {
+          "id": "fs-parts",
+          "label": "Parts",
+          "type": "inventory",
+          "ref": "parts"
+        },
+        {
+          "id": "fs-rentals",
+          "label": "Rentals",
+          "type": "url",
+          "url": "/#services"
+        }
+      ]
+    },
+    {
+      "id": "footer-company",
+      "name": "Footer \u2014 Company",
+      "items": [
+        {
+          "id": "fc-about",
+          "label": "About Us",
+          "type": "url",
+          "url": "/#about"
+        },
+        {
+          "id": "fc-locations",
+          "label": "Locations",
+          "type": "url",
+          "url": "/#locations"
+        },
+        {
+          "id": "fc-service",
+          "label": "Service",
+          "type": "url",
+          "url": "/#services"
+        },
+        {
+          "id": "fc-financing",
+          "label": "Financing",
+          "type": "url",
+          "url": "/#services"
+        },
+        {
+          "id": "fc-careers",
+          "label": "Careers",
+          "type": "url",
+          "url": "/contact"
+        },
+        {
+          "id": "fc-contact",
+          "label": "Contact",
+          "type": "url",
+          "url": "/contact"
+        }
       ]
     },
     {
       "id": "legal",
       "name": "Legal",
       "items": [
-        { "id": "privacy", "label": "Privacy", "type": "url", "url": "/privacy" },
-        { "id": "terms", "label": "Terms", "type": "url", "url": "/terms" }
+        {
+          "id": "privacy",
+          "label": "Privacy",
+          "type": "url",
+          "url": "/privacy"
+        },
+        {
+          "id": "terms",
+          "label": "Terms & Conditions",
+          "type": "url",
+          "url": "/terms"
+        },
+        {
+          "id": "cookies",
+          "label": "Cookies",
+          "type": "url",
+          "url": "#cookie-settings"
+        }
       ]
     }
   ]
