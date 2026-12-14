@@ -9,27 +9,6 @@
         "paddingY": 0,
         "align": "center"
       },
-      "styles": {
-        "tablet": {
-          "paddingTop": 150
-        },
-        "mobile": {
-          "paddingTop": 300
-        },
-        "base": {
-          "minHeight": 720,
-          "paddingTop": 120,
-          "paddingBottom": 72,
-          "background": "#141414",
-          "textAlign": "center",
-          "display": "flex",
-          "flexDirection": "column",
-          "justifyContent": "center",
-          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/e2/b0748a14-4462-464a-93ad-b6f32b534225.avif",
-          "backgroundSize": "cover",
-          "backgroundPosition": "center"
-        }
-      },
       "children": [
         {
           "id": "hero",
@@ -37,7 +16,8 @@
           "props": {
             "headingLevel": 1,
             "headline": "Your trusted partner for trucks, trailers, and more.",
-            "showSearch": true
+            "showSearch": true,
+            "eyebrow": "Celebrating 25 years · Tampa · Davenport · Sarasota · Brooksville, FL"
           }
         },
         {
@@ -49,7 +29,28 @@
             "align": "center"
           }
         }
-      ]
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 150
+        },
+        "mobile": {
+          "paddingTop": 300
+        },
+        "base": {
+          "minHeight": 757,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/e2/b0748a14-4462-464a-93ad-b6f32b534225.avif",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center"
+        }
+      }
     },
     {
       "id": "about",
@@ -58,11 +59,6 @@
         "width": "full",
         "paddingY": 0,
         "background": "none"
-      },
-      "styles": {
-        "base": {
-          "background": "#21211f"
-        }
       },
       "children": [
         {
@@ -81,19 +77,6 @@
                 "span": 5,
                 "align": "center",
                 "padding": 7
-              },
-              "styles": {
-                "base": {
-                  "background": "#21211f",
-                  "paddingTop": 72,
-                  "paddingBottom": 72,
-                  "paddingLeft": 72,
-                  "paddingRight": 48
-                },
-                "mobile": {
-                  "paddingLeft": 20,
-                  "paddingRight": 20
-                }
               },
               "children": [
                 {
@@ -123,7 +106,20 @@
                     ]
                   }
                 }
-              ]
+              ],
+              "styles": {
+                "base": {
+                  "background": "#21211f",
+                  "paddingTop": 72,
+                  "paddingBottom": 72,
+                  "paddingLeft": 72,
+                  "paddingRight": 48
+                },
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              }
             },
             {
               "id": "about-media",
@@ -131,17 +127,22 @@
               "props": {
                 "span": 7
               },
+              "children": [],
               "styles": {
                 "base": {
                   "background": "#2a2a29",
                   "minHeight": 480
                 }
-              },
-              "children": []
+              }
             }
           ]
         }
-      ]
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
     },
     {
       "id": "brands-band",
@@ -217,8 +218,7 @@
             }
           ]
         }
-      },
-      "children": []
+      }
     },
     {
       "id": "loc-band",
@@ -234,8 +234,7 @@
             }
           }
         }
-      },
-      "children": []
+      }
     },
     {
       "id": "svc-band",
@@ -296,8 +295,7 @@
             }
           ]
         }
-      },
-      "children": []
+      }
     },
     {
       "id": "trailers-band",
@@ -311,8 +309,7 @@
           "ctaLabel": "See what's available now",
           "ctaUrl": "/store/inventory"
         }
-      },
-      "children": []
+      }
     },
     {
       "id": "leaders-band",
@@ -326,8 +323,7 @@
           "ctaLabel": "Our brands",
           "ctaUrl": "/#brands"
         }
-      },
-      "children": []
+      }
     },
     {
       "id": "proof",
@@ -335,11 +331,6 @@
       "props": {
         "width": "boxed",
         "paddingY": 8
-      },
-      "styles": {
-        "base": {
-          "background": "#1c1c1c"
-        }
       },
       "children": [
         {
@@ -387,7 +378,12 @@
             ]
           }
         }
-      ]
+      ],
+      "styles": {
+        "base": {
+          "background": "#1c1c1c"
+        }
+      }
     },
     {
       "id": "cta",
@@ -396,12 +392,6 @@
         "width": "boxed",
         "paddingY": 8,
         "anchor": "contact"
-      },
-      "styles": {
-        "base": {
-          "background": "#252623",
-          "textAlign": "center"
-        }
       },
       "children": [
         {
@@ -460,7 +450,13 @@
             }
           ]
         }
-      ]
+      ],
+      "styles": {
+        "base": {
+          "background": "#252623",
+          "textAlign": "center"
+        }
+      }
     }
   ]
 }
