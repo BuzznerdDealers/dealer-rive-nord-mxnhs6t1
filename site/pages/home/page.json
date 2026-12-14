@@ -16,7 +16,8 @@
           "props": {
             "headingLevel": 1,
             "headline": "Your trusted partner for trucks, trailers, and more.",
-            "showSearch": true
+            "showSearch": true,
+            "eyebrow": "Celebrating 25 years · Tampa · Davenport · Sarasota · Brooksville, FL"
           }
         },
         {
@@ -37,8 +38,8 @@
           "paddingTop": 300
         },
         "base": {
-          "minHeight": 720,
-          "paddingTop": 120,
+          "minHeight": 757,
+          "paddingTop": 150,
           "paddingBottom": 72,
           "background": "#141414",
           "textAlign": "center",
