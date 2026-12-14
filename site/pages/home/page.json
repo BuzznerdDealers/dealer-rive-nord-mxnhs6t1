@@ -9,26 +9,6 @@
         "paddingY": 0,
         "align": "center"
       },
-      "children": [
-        {
-          "id": "hero",
-          "type": "hero",
-          "props": {
-            "headingLevel": 1,
-            "headline": "Your trusted partner for trucks, trailers, and more.",
-            "showSearch": true
-          }
-        },
-        {
-          "id": "hero-links",
-          "type": "menu",
-          "props": {
-            "menuId": "hero-brands",
-            "layout": "horizontal",
-            "align": "center"
-          }
-        }
-      ],
       "styles": {
         "tablet": {
           "paddingTop": 150
@@ -49,7 +29,27 @@
           "backgroundSize": "cover",
           "backgroundPosition": "center"
         }
-      }
+      },
+      "children": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "props": {
+            "headingLevel": 1,
+            "headline": "Your trusted partner for trucks, trailers, and more.",
+            "showSearch": true
+          }
+        },
+        {
+          "id": "hero-links",
+          "type": "menu",
+          "props": {
+            "menuId": "hero-brands",
+            "layout": "horizontal",
+            "align": "center"
+          }
+        }
+      ]
     },
     {
       "id": "about",
@@ -58,6 +58,11 @@
         "width": "full",
         "paddingY": 0,
         "background": "none"
+      },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
       },
       "children": [
         {
@@ -76,6 +81,19 @@
                 "span": 5,
                 "align": "center",
                 "padding": 7
+              },
+              "styles": {
+                "base": {
+                  "background": "#21211f",
+                  "paddingTop": 72,
+                  "paddingBottom": 72,
+                  "paddingLeft": 72,
+                  "paddingRight": 48
+                },
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
               },
               "children": [
                 {
@@ -105,20 +123,7 @@
                     ]
                   }
                 }
-              ],
-              "styles": {
-                "base": {
-                  "background": "#21211f",
-                  "paddingTop": 72,
-                  "paddingBottom": 72,
-                  "paddingLeft": 72,
-                  "paddingRight": 48
-                },
-                "mobile": {
-                  "paddingLeft": 20,
-                  "paddingRight": 20
-                }
-              }
+              ]
             },
             {
               "id": "about-media",
@@ -126,22 +131,17 @@
               "props": {
                 "span": 7
               },
-              "children": [],
               "styles": {
                 "base": {
                   "background": "#2a2a29",
                   "minHeight": 480
                 }
-              }
+              },
+              "children": []
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#21211f"
-        }
-      }
+      ]
     },
     {
       "id": "brands-band",
@@ -214,18 +214,11 @@
                 "width": 312,
                 "height": 44
               }
-            },
-            {
-              "name": "Hyundai Translead",
-              "url": "/store/inventory"
-            },
-            {
-              "name": "Globe Trailers",
-              "url": "/store/inventory"
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "loc-band",
@@ -241,7 +234,8 @@
             }
           }
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "svc-band",
@@ -302,7 +296,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "trailers-band",
@@ -316,7 +311,8 @@
           "ctaLabel": "See what's available now",
           "ctaUrl": "/store/inventory"
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "leaders-band",
@@ -330,7 +326,8 @@
           "ctaLabel": "Our brands",
           "ctaUrl": "/#brands"
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "proof",
@@ -338,6 +335,11 @@
       "props": {
         "width": "boxed",
         "paddingY": 8
+      },
+      "styles": {
+        "base": {
+          "background": "#1c1c1c"
+        }
       },
       "children": [
         {
@@ -385,12 +387,7 @@
             ]
           }
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#1c1c1c"
-        }
-      }
+      ]
     },
     {
       "id": "cta",
@@ -399,6 +396,12 @@
         "width": "boxed",
         "paddingY": 8,
         "anchor": "contact"
+      },
+      "styles": {
+        "base": {
+          "background": "#252623",
+          "textAlign": "center"
+        }
       },
       "children": [
         {
@@ -457,13 +460,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#252623",
-          "textAlign": "center"
-        }
-      }
+      ]
     }
   ]
 }
