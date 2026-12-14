@@ -44,7 +44,10 @@
           "textAlign": "center",
           "display": "flex",
           "flexDirection": "column",
-          "justifyContent": "center"
+          "justifyContent": "center",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/e2/b0748a14-4462-464a-93ad-b6f32b534225.avif",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center"
         }
       }
     },
