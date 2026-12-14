@@ -48,14 +48,8 @@
       "name": "Footer \u2014 Brands",
       "items": [
         {
-          "id": "fb-hyundai",
-          "label": "Hyundai Translead",
-          "type": "url",
-          "url": "/#brands"
-        },
-        {
-          "id": "fb-globe",
-          "label": "Globe Trailers",
+          "id": "fb-intl",
+          "label": "International",
           "type": "url",
           "url": "/#brands"
         },
@@ -66,8 +60,26 @@
           "url": "/#brands"
         },
         {
-          "id": "fb-ironwood",
-          "label": "Iron Wood",
+          "id": "fb-idealease",
+          "label": "Idealease",
+          "type": "url",
+          "url": "/#brands"
+        },
+        {
+          "id": "fb-fleetrite",
+          "label": "Fleetrite",
+          "type": "url",
+          "url": "/#brands"
+        },
+        {
+          "id": "fb-hyundai",
+          "label": "Hyundai Translead",
+          "type": "url",
+          "url": "/#brands"
+        },
+        {
+          "id": "fb-globe",
+          "label": "Globe Trailers",
           "type": "url",
           "url": "/#brands"
         }
@@ -178,6 +190,36 @@
           "label": "Cookies",
           "type": "url",
           "url": "#cookie-settings"
+        }
+      ]
+    },
+    {
+      "id": "hero-brands",
+      "name": "Hero brand links",
+      "items": [
+        {
+          "id": "hb-intl",
+          "label": "International",
+          "type": "inventory",
+          "ref": "inventory"
+        },
+        {
+          "id": "hb-capacity",
+          "label": "Capacity Yard Truck",
+          "type": "inventory",
+          "ref": "inventory"
+        },
+        {
+          "id": "hb-hyundai",
+          "label": "Hyundai Translead",
+          "type": "inventory",
+          "ref": "inventory"
+        },
+        {
+          "id": "hb-globe",
+          "label": "Globe Trailers",
+          "type": "inventory",
+          "ref": "inventory"
         }
       ]
     }

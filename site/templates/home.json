@@ -31,6 +31,9 @@
       "props": {
         "sectionId": "site-footer",
         "values": {
+          "tagline": "Trucks, Trailers, Parts, Service.",
+          "facts": "4702 Industrial Avenue  |  Tampa, FL 33619\n(800) 735-7368",
+          "email": "info@ironwoodtrucks.com",
           "linkColumns": [
             {
               "title": "Brands",

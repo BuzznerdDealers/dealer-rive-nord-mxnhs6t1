@@ -2,28 +2,15 @@
   "version": 2,
   "id": "site-header",
   "name": "Site header",
-  "css": "[data-bz-section=\"site-header\"]{border-bottom:1px solid rgb(255 255 255 / 12%)}\n[data-bz-node=\"hdr-tag\"]{border-left:1px solid rgb(255 255 255 / 30%);padding-left:14px;margin-left:14px;font-size:10px;letter-spacing:.04em;white-space:nowrap}\n[data-bz-node=\"hdr-nav\"] .bz-navitem>a{font:700 11px/1 var(--font-heading);letter-spacing:.1em;text-transform:uppercase;color:#fff}\n[data-bz-node=\"hdr-nav\"] .bz-navitem>a:hover{color:var(--accent-dark)}\n[data-bz-node=\"hdr-phone\"] .bz-btn{min-height:0;padding:9px 14px;font:700 11px/1 var(--font-heading);letter-spacing:.06em;border-radius:2px}\n[data-bz-node=\"hdr-phone\"] .bz-btns{margin:0}",
-  "props": [
-    {
-      "key": "tagline",
-      "type": "text",
-      "label": "Tagline",
-      "default": "Trucks, Trailers, Parts, Service"
-    },
-    {
-      "key": "brand",
-      "type": "text",
-      "label": "Brand name",
-      "default": "Iron Wood Trucks"
-    }
-  ],
+  "css": "[data-bz-section=\"site-header\"]{border-bottom:0}\n[data-bz-node=\"hdr-row\"]{align-items:center}\n[data-bz-node=\"hdr-navcol\"]{justify-self:end;width:fit-content;max-width:100%;background:#2a2927;border-radius:14px;padding:8px 8px 8px 28px}\n[data-bz-node=\"hdr-navcol\"] .bz-block{padding:0}\n[data-bz-node=\"hdr-nav\"] .bz-nav{gap:36px}\n[data-bz-node=\"hdr-nav\"] .bz-navitem>a{font:700 14px/1 var(--font-heading);letter-spacing:.06em;text-transform:uppercase;color:#fff}\n[data-bz-node=\"hdr-nav\"] .bz-navitem>a:hover{color:rgb(255 255 255 / 70%)}\n[data-bz-node=\"hdr-phone\"] .bz-btns{margin:0}\n[data-bz-node=\"hdr-phone\"] .bz-btn{background:#fff;color:#141414;border:1px solid #fff;border-radius:12px;min-height:0;padding:15px 22px;font:700 15px/1 var(--font-heading);letter-spacing:.04em}\n@media (max-width:1100px){[data-bz-node=\"hdr-navcol\"]{padding:8px 8px 8px 16px}}\n@media (max-width:640px){[data-bz-node=\"hdr-navcol\"]{justify-self:start}}",
+  "props": [],
   "nodes": [
     {
       "id": "hdr",
       "type": "section",
       "props": {
         "width": "boxed",
-        "paddingY": 3,
+        "paddingY": 4,
         "background": "ink"
       },
       "children": [
@@ -33,71 +20,30 @@
           "props": {
             "gap": 4,
             "align": "center",
-            "stackOn": "tablet"
+            "stackOn": "mobile"
           },
           "children": [
             {
               "id": "hdr-brandcol",
               "type": "column",
               "props": {
-                "span": 5,
+                "span": 4,
                 "align": "center"
               },
               "children": [
                 {
-                  "id": "hdr-brandrow",
-                  "type": "row",
+                  "id": "hdr-logo",
+                  "type": "logo",
                   "props": {
-                    "gap": 0,
-                    "stackOn": "never",
-                    "align": "center"
-                  },
-                  "children": [
-                    {
-                      "id": "hdr-logocol",
-                      "type": "column",
-                      "props": {
-                        "span": 6
-                      },
-                      "children": [
-                        {
-                          "id": "hdr-logo",
-                          "type": "logo",
-                          "props": {
-                            "url": "/",
-                            "text": "{{brand}}",
-                            "height": 26
-                          }
-                        }
-                      ],
-                      "styles": {
-                        "base": {
-                          "textColor": "#ffffff"
-                        }
-                      }
-                    },
-                    {
-                      "id": "hdr-tagcol",
-                      "type": "column",
-                      "props": {
-                        "span": 6
-                      },
-                      "children": [
-                        {
-                          "id": "hdr-tag",
-                          "type": "text",
-                          "props": {
-                            "text": "{{tagline}}"
-                          }
-                        }
-                      ],
-                      "styles": {
-                        "base": {
-                          "textColor": "#ffffff"
-                        }
-                      }
+                    "url": "/",
+                    "height": 56,
+                    "image": {
+                      "src": "/logo.png",
+                      "alt": "International Rive Nord",
+                      "width": 369,
+                      "height": 122
                     }
-                  ]
+                  }
                 }
               ]
             },
@@ -105,7 +51,7 @@
               "id": "hdr-navcol",
               "type": "column",
               "props": {
-                "span": 5,
+                "span": 8,
                 "align": "center"
               },
               "children": [
@@ -118,17 +64,7 @@
                     "align": "end",
                     "collapseOnMobile": true
                   }
-                }
-              ]
-            },
-            {
-              "id": "hdr-phonecol",
-              "type": "column",
-              "props": {
-                "span": 2,
-                "align": "center"
-              },
-              "children": [
+                },
                 {
                   "id": "hdr-phone",
                   "type": "buttons",
@@ -141,14 +77,22 @@
                     "align": "left"
                   }
                 }
-              ]
+              ],
+              "styles": {
+                "base": {
+                  "display": "flex",
+                  "alignItems": "center",
+                  "justifyContent": "end",
+                  "gap": 16
+                }
+              }
             }
           ]
         }
       ],
       "styles": {
         "base": {
-          "background": "#141414cc"
+          "background": "#141414"
         }
       }
     }

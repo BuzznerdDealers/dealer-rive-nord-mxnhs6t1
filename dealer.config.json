@@ -8,7 +8,7 @@
   "url": "https://dealer-rive-nord-mxnhs6t1.vercel.app",
   "storefrontOrigin": "https://rive-nord.buzznerdrv.com",
   "storefrontPrefix": "store",
-  "logo": "/logo.svg",
+  "logo": "/logo.png",
   "favicon": "/favicon.svg",
   "analytics": {
     "loaderUrl": null,
