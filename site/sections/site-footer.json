@@ -1,0 +1,270 @@
+{
+  "version": 2,
+  "id": "site-footer",
+  "name": "Site footer",
+  "css": "[data-bz-node=\"ftr-brand-tag\"]{font-size:11px;opacity:.85;margin-left:16px}\n[data-bz-section=\"site-footer\"] h4{font:700 12px/1 var(--font-heading);letter-spacing:.12em;text-transform:uppercase;margin:0 0 16px}\n[data-bz-section=\"site-footer\"] .bz-navitem>a{font:400 13px/1.4 var(--font-body);color:rgb(255 255 255 / 80%)}\n[data-bz-section=\"site-footer\"] .bz-navitem>a:hover{color:#fff}\n[data-bz-node=\"ftr-facts\"] p{font-size:12px;line-height:1.9;margin:0;white-space:pre-line;color:rgb(255 255 255 / 80%)}\n[data-bz-node=\"ftr-copy\"] p,[data-bz-node=\"ftr-built\"] p{font-size:12px;margin:0;color:rgb(255 255 255 / 65%)}\n[data-bz-node=\"ftr-legal\"] .bz-nav{gap:24px;justify-content:flex-end}\n[data-bz-node=\"ftr-bottom\"]{border-top:1px solid rgb(255 255 255 / 10%)}",
+  "props": [
+    {
+      "key": "brand",
+      "type": "text",
+      "label": "Brand name",
+      "default": "Iron Wood Trucks"
+    },
+    {
+      "key": "tagline",
+      "type": "text",
+      "label": "Tagline",
+      "default": "Trucks, Trailers, Parts, Service."
+    },
+    {
+      "key": "facts",
+      "type": "textarea",
+      "label": "Address, phone, email, website",
+      "default": "4702 Industrial Avenue  |  Tampa, FL 33619\n(800) 735-7368  |  info@ironwoodtrucks.com\nwww.ironwoodtrucks.com"
+    },
+    {
+      "key": "linkColumns",
+      "type": "list",
+      "label": "Link columns",
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "label": "Title"
+        },
+        {
+          "key": "menuId",
+          "type": "text",
+          "label": "Menu id (from Menus)"
+        }
+      ]
+    },
+    {
+      "key": "copyright",
+      "type": "text",
+      "label": "Copyright",
+      "default": "© 2024 Iron Wood Trucks. All rights reserved."
+    },
+    {
+      "key": "built",
+      "type": "text",
+      "label": "Built-by credit",
+      "default": "Built by BuzzNerd"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ftr-main",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 7,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ftr-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "tablet"
+          },
+          "children": [
+            {
+              "id": "ftr-left",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ftr-lrow",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never",
+                    "align": "center"
+                  },
+                  "children": [
+                    {
+                      "id": "ftr-l1",
+                      "type": "column",
+                      "props": {
+                        "span": 6
+                      },
+                      "children": [
+                        {
+                          "id": "ftr-logo",
+                          "type": "logo",
+                          "props": {
+                            "url": "/",
+                            "text": "{{brand}}",
+                            "height": 22
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "ftr-l2",
+                      "type": "column",
+                      "props": {
+                        "span": 6
+                      },
+                      "children": [
+                        {
+                          "id": "ftr-brand-tag",
+                          "type": "text",
+                          "props": {
+                            "text": "{{tagline}}"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "ftr-facts",
+                  "type": "text",
+                  "props": {
+                    "text": "{{facts}}"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ftr-links",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ftr-linkrow",
+                  "type": "row",
+                  "props": {
+                    "gap": 6,
+                    "stackOn": "mobile"
+                  },
+                  "children": [
+                    {
+                      "id": "ftr-col",
+                      "type": "column",
+                      "props": {
+                        "span": 4,
+                        "repeat": "linkColumns"
+                      },
+                      "children": [
+                        {
+                          "id": "ftr-col-t",
+                          "type": "heading",
+                          "props": {
+                            "text": "{{title}}",
+                            "headingLevel": 4,
+                            "align": "left"
+                          }
+                        },
+                        {
+                          "id": "ftr-col-m",
+                          "type": "menu",
+                          "props": {
+                            "menuId": "{{menuId}}",
+                            "layout": "vertical"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#141414",
+          "textColor": "#ffffff"
+        }
+      }
+    },
+    {
+      "id": "ftr-bottom",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 4,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ftr-brow",
+          "type": "row",
+          "props": {
+            "gap": 4,
+            "align": "center",
+            "stackOn": "tablet"
+          },
+          "children": [
+            {
+              "id": "ftr-b1",
+              "type": "column",
+              "props": {
+                "span": 4
+              },
+              "children": [
+                {
+                  "id": "ftr-copy",
+                  "type": "text",
+                  "props": {
+                    "text": "{{copyright}}"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ftr-b2",
+              "type": "column",
+              "props": {
+                "span": 4
+              },
+              "children": [
+                {
+                  "id": "ftr-built",
+                  "type": "text",
+                  "props": {
+                    "text": "{{built}}",
+                    "align": "center"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ftr-b3",
+              "type": "column",
+              "props": {
+                "span": 4
+              },
+              "children": [
+                {
+                  "id": "ftr-legal",
+                  "type": "menu",
+                  "props": {
+                    "menuId": "legal",
+                    "layout": "horizontal",
+                    "align": "end"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#141414",
+          "textColor": "#ffffff"
+        }
+      }
+    }
+  ]
+}

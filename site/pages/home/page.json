@@ -1,106 +1,394 @@
 {
-  "version": 1,
-  "blocks": [
+  "version": 2,
+  "nodes": [
     {
-      "id": "hero",
-      "type": "hero",
+      "id": "hero-band",
+      "type": "section",
       "props": {
-        "headingLevel": 1,
-        "eyebrow": "Trucks · Parts · Service",
-        "headline": "Your trusted partner on the road.",
-        "subhead": "New and used trucks, expert service, and genuine parts — all from one dealer you can rely on.",
-        "showSearch": true,
-        "ctas": [{ "ctaId": "browse-inventory" }, { "ctaId": "request-quote", "style": "secondary" }]
-      }
-    },
-    {
-      "id": "quick",
-      "type": "iconGrid",
-      "props": {
-        "heading": "How can we help?",
-        "items": [
-          {
-            "label": "In-stock inventory",
-            "desc": "New and used trucks and trailers, priced and ready to move.",
-            "url": "/store"
-          },
-          {
-            "label": "Parts counter",
-            "desc": "OEM and aftermarket parts, shipped or ready at the counter.",
-            "url": "/store"
-          },
-          {
-            "label": "Service & repair",
-            "desc": "Factory-trained technicians for inspections, warranty and repair.",
-            "url": "/contact"
-          },
-          {
-            "label": "Financing",
-            "desc": "Flexible terms for owner-operators, with fast pre-approval.",
-            "url": "/contact"
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "props": {
+            "headingLevel": 1,
+            "headline": "Your trusted partner for trucks, trailers, and more.",
+            "showSearch": true
           }
-        ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "minHeight": 720,
+          "paddingTop": 120,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center"
+        }
       }
     },
     {
-      "id": "featured",
-      "type": "widget",
+      "id": "about",
+      "type": "section",
       "props": {
-        "widget": "inventory-carousel",
-        "config": { "heading": "Featured inventory", "source": "featured", "limit": 8, "layout": "grid" }
-      }
-    },
-    {
-      "id": "band",
-      "type": "statBand",
-      "props": {
-        "heading": "Keeping your fleet on the road",
-        "body": "Every unit we sell is inspected in our own shop. When you buy from us you get a direct line to the people who worked on it.",
-        "ctas": [{ "ctaId": "about-us" }],
-        "stats": [
-          { "value": "39", "label": "Years in business" },
-          { "value": "12k+", "label": "Units delivered" },
-          { "value": "4", "label": "Sales & service centers" },
-          { "value": "48hr", "label": "Avg. parts turnaround" }
-        ]
-      }
-    },
-    {
-      "id": "locations",
-      "type": "widget",
-      "props": {
-        "widget": "locations-map",
-        "config": { "heading": "Find a location", "showMap": true }
-      }
-    },
-    {
-      "id": "contact-row",
-      "type": "row",
-      "props": {
-        "align": "start",
-        "columns": [
-          [
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "about-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
             {
-              "id": "contact-copy",
-              "type": "heading",
-              "props": { "text": "Talk to someone who knows the equipment", "headingLevel": 2 }
+              "id": "about-copy",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "about-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "More than a dealership.",
+                    "headingLevel": 2,
+                    "eyebrow": "More than a dealership"
+                  }
+                },
+                {
+                  "id": "about-p",
+                  "type": "text",
+                  "props": {
+                    "text": "At Iron Wood Dealership, we're more than just a dealership — we're a solution partner for commercial fleets of every size. From new and used trucks to rentals, service, parts and financing, our team is committed to keeping your business moving. For more than 20 years, Iron Wood has been a trusted partner for fleets across the region."
+                  }
+                },
+                {
+                  "id": "about-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "read-more"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "styles": {
+                "base": {
+                  "background": "#21211f",
+                  "paddingTop": 72,
+                  "paddingBottom": 72,
+                  "paddingLeft": 72,
+                  "paddingRight": 48
+                },
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              }
             },
             {
-              "id": "contact-text",
-              "type": "text",
+              "id": "about-media",
+              "type": "column",
               "props": {
-                "text": "Tell us what the job needs and we will spec it, price it and tell you honestly what is in stock.\n\nPrefer the phone? <a href=\"tel:+15551234567\">Call us</a> during business hours."
+                "span": 7
+              },
+              "children": [],
+              "styles": {
+                "base": {
+                  "background": "#2a2a29",
+                  "minHeight": 480
+                }
               }
             }
-          ],
-          [
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "brands-band",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "brand-carousel",
+        "values": {
+          "heading": "Choose a brand to explore",
+          "brands": [
             {
-              "id": "contact-form",
-              "type": "form",
-              "props": { "formId": "request-info" }
+              "name": "Hyundai Translead",
+              "url": "/store/inventory"
+            },
+            {
+              "name": "Globe Trailers",
+              "url": "/store/inventory"
+            },
+            {
+              "name": "Iron Wood",
+              "url": "/store/inventory"
+            },
+            {
+              "name": "Capacity Yard Trucks",
+              "url": "/store/inventory"
             }
           ]
-        ]
+        }
+      }
+    },
+    {
+      "id": "loc-band",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "location-rail",
+        "values": {
+          "heading": "Find a location",
+          "locations": {
+            "source": "locations",
+            "config": {
+              "pagePathPrefix": "/locations"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "svc-band",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "service-list",
+        "values": {
+          "heading": "Everything to keep you moving.",
+          "services": [
+            {
+              "num": "01",
+              "title": "Trucks",
+              "desc": "Shop a wide selection of new and used trucks built to handle your business.",
+              "ctaLabel": "Browse trucks →",
+              "ctaUrl": "/store/inventory"
+            },
+            {
+              "num": "02",
+              "title": "Trailers",
+              "desc": "Explore our trailer inventory of dry vans, reefers, flatbeds, dump trailers and more, from trusted manufacturers like Hyundai Translead and Globe Trailers.",
+              "ctaLabel": "Browse trailers →",
+              "ctaUrl": "/store/inventory"
+            },
+            {
+              "num": "03",
+              "title": "Rental",
+              "desc": "Keep your operation moving with flexible, short-term and long-term truck and trailer rentals.",
+              "ctaLabel": "Rent now →",
+              "ctaUrl": "/#contact"
+            },
+            {
+              "num": "04",
+              "title": "Capacity Yard Trucks",
+              "desc": "Get yard trucks built for reliability and performance in demanding environments.",
+              "ctaLabel": "Explore models →",
+              "ctaUrl": "/store/inventory"
+            },
+            {
+              "num": "05",
+              "title": "Service",
+              "desc": "From routine maintenance to major repairs, our certified technicians keep your equipment running at its best.",
+              "ctaLabel": "Schedule service →",
+              "ctaUrl": "/#contact"
+            },
+            {
+              "num": "06",
+              "title": "Parts",
+              "desc": "Find the parts you need, when you need them, with a large in-stock inventory and fast ordering.",
+              "ctaLabel": "Order parts →",
+              "ctaUrl": "/store/parts"
+            },
+            {
+              "num": "07",
+              "title": "Financing",
+              "desc": "Get flexible financing options to fit your business, with terms designed for commercial fleets.",
+              "ctaLabel": "Learn more →",
+              "ctaUrl": "/#contact"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "trailers-band",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "feature-image-right",
+        "values": {
+          "eyebrow": "New & used trailers",
+          "heading": "The same trailers, every time.",
+          "body": "At Iron Wood Trucks, customer service is our priority. We quality inspect, set up, and deliver every trailer to meet your operating needs. With a wide selection of new and used trailers from industry-leading manufacturers, you'll find the right equipment with confidence.",
+          "ctaLabel": "See what's available now",
+          "ctaUrl": "/store/inventory"
+        }
+      }
+    },
+    {
+      "id": "leaders-band",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "feature-image-left",
+        "values": {
+          "eyebrow": "About Iron Wood",
+          "heading": "Built by industry leaders.",
+          "body": "Iron Wood Trucks is built by a team with deep industry experience and a shared commitment to keeping commercial fleets moving. We combine real-world knowledge with a focus on service, reliability, and long-term partnerships.",
+          "ctaLabel": "Our brands",
+          "ctaUrl": "/#brands"
+        }
+      }
+    },
+    {
+      "id": "proof",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "proof-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "proof-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "proof-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "What our customers say.",
+                    "headingLevel": 2,
+                    "eyebrow": "Testimonials"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "proof-items",
+          "type": "testimonials",
+          "props": {
+            "items": [
+              {
+                "quote": "The customer service is outstanding. The team at Iron Wood is always responsive and easy to work with.",
+                "name": "Mark R."
+              },
+              {
+                "quote": "We've partnered with Iron Wood for several years now. Their selection, service and support have been first class.",
+                "name": "Lisa T."
+              },
+              {
+                "quote": "One of the best dealer experiences we've had. Knowledgeable staff, great communication, and a focus on keeping our fleet running.",
+                "name": "James P."
+              }
+            ]
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#1c1c1c"
+        }
+      }
+    },
+    {
+      "id": "cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "contact"
+      },
+      "children": [
+        {
+          "id": "cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "cta-col",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Ready to get on the road?",
+                    "headingLevel": 2,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Contact us to explore our trucks and trailers, schedule service, or get a financing quote.",
+                    "align": "center",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "contact-us"
+                      }
+                    ],
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "cta-call",
+                  "type": "text",
+                  "props": {
+                    "text": "Call us today: 800-735-7368",
+                    "align": "center",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#252623",
+          "textAlign": "center"
+        }
       }
     }
   ]

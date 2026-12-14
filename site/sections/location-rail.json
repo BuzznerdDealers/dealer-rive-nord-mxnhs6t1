@@ -1,0 +1,245 @@
+{
+  "version": 2,
+  "id": "location-rail",
+  "name": "Find a location",
+  "css": "[data-bz-node^=\"loc-card\"]{background:#292929;padding:20px 24px;display:flex;flex-direction:column;gap:2px}\n[data-bz-node^=\"loc-card\"] p{margin:0;font-size:13px;line-height:1.9;color:rgb(255 255 255 / 70%)}\n[data-bz-node^=\"loc-name\"] p{font:700 14px/1.4 var(--font-heading);letter-spacing:.04em;text-transform:uppercase;color:#fff}\n[data-bz-node^=\"loc-dir\"] .bz-btn{background:none;border:0;padding:0;min-height:0;color:#fff;font:700 12px/1 var(--font-heading);text-transform:none}\n[data-bz-node^=\"loc-dir\"] .bz-btns{margin:8px 0 0}\n[data-bz-node=\"loc-lead\"] p{max-width:640px;font-size:14px;line-height:1.8;color:rgb(255 255 255 / 80%)}\n[data-bz-node=\"loc-arrows\"]{display:flex;gap:8px;justify-content:flex-end}",
+  "props": [
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading",
+      "default": "Find a location"
+    },
+    {
+      "key": "intro",
+      "type": "textarea",
+      "label": "Intro",
+      "default": "Ready to visit? Find an Iron Wood location near you. Our network of stores makes it easy to get the trucks, trailers, parts, and service you need, wherever your business operates."
+    },
+    {
+      "key": "locations",
+      "type": "list",
+      "label": "Locations",
+      "fields": [
+        {
+          "key": "num",
+          "type": "text",
+          "label": "Number"
+        },
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Name"
+        },
+        {
+          "key": "streetAddress",
+          "type": "text",
+          "label": "Street"
+        },
+        {
+          "key": "city",
+          "type": "text",
+          "label": "City"
+        },
+        {
+          "key": "region",
+          "type": "text",
+          "label": "State"
+        },
+        {
+          "key": "postalCode",
+          "type": "text",
+          "label": "Postal code"
+        },
+        {
+          "key": "phone",
+          "type": "text",
+          "label": "Phone"
+        },
+        {
+          "key": "mapUrl",
+          "type": "url",
+          "label": "Directions link"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "loc",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "locations",
+        "behaviour": "carousel",
+        "behaviourOptions": "{\"label\": \"Locations\", \"perMove\": 1}"
+      },
+      "children": [
+        {
+          "id": "loc-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "loc-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "loc-title",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{heading}}",
+                    "headingLevel": 2,
+                    "eyebrow": "Find a location"
+                  }
+                },
+                {
+                  "id": "loc-lead",
+                  "type": "text",
+                  "props": {
+                    "text": "{{intro}}"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loc-arrowrow",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "loc-arrowcol",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "align": "end"
+              },
+              "children": [
+                {
+                  "id": "loc-arrows",
+                  "type": "row",
+                  "props": {
+                    "gap": 2,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "loc-prevcol",
+                      "type": "column",
+                      "props": {
+                        "span": 1
+                      },
+                      "children": [
+                        {
+                          "id": "loc-prev",
+                          "type": "text",
+                          "props": {
+                            "text": "←",
+                            "align": "center",
+                            "part": "prev"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "loc-nextcol",
+                      "type": "column",
+                      "props": {
+                        "span": 1
+                      },
+                      "children": [
+                        {
+                          "id": "loc-next",
+                          "type": "text",
+                          "props": {
+                            "text": "→",
+                            "align": "center",
+                            "part": "next"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loc-rail",
+          "type": "row",
+          "props": {
+            "part": "track",
+            "gap": 3,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "loc-card",
+              "type": "column",
+              "props": {
+                "span": 3,
+                "part": "slide",
+                "repeat": "locations"
+              },
+              "children": [
+                {
+                  "id": "loc-name",
+                  "type": "text",
+                  "props": {
+                    "text": "{{num}}  {{name}}"
+                  }
+                },
+                {
+                  "id": "loc-street",
+                  "type": "text",
+                  "props": {
+                    "text": "{{streetAddress}}"
+                  }
+                },
+                {
+                  "id": "loc-city",
+                  "type": "text",
+                  "props": {
+                    "text": "{{city}}, {{region}}, {{postalCode}}"
+                  }
+                },
+                {
+                  "id": "loc-phone",
+                  "type": "text",
+                  "props": {
+                    "text": "{{phone}}"
+                  }
+                },
+                {
+                  "id": "loc-dir",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "label": "Directions →",
+                        "url": "{{mapUrl}}",
+                        "style": "link"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#181818"
+        }
+      }
+    }
+  ]
+}
