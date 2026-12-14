@@ -9,6 +9,19 @@
         "paddingY": 0,
         "align": "center"
       },
+      "styles": {
+        "base": {
+          "minHeight": 720,
+          "paddingTop": 120,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/e2/b0748a14-4462-464a-93ad-b6f32b534225.avif"
+        }
+      },
       "children": [
         {
           "id": "hero",
@@ -19,19 +32,7 @@
             "showSearch": true
           }
         }
-      ],
-      "styles": {
-        "base": {
-          "minHeight": 720,
-          "paddingTop": 120,
-          "paddingBottom": 72,
-          "background": "#141414",
-          "textAlign": "center",
-          "display": "flex",
-          "flexDirection": "column",
-          "justifyContent": "center"
-        }
-      }
+      ]
     },
     {
       "id": "about",
@@ -40,6 +41,11 @@
         "width": "full",
         "paddingY": 0,
         "background": "none"
+      },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
       },
       "children": [
         {
@@ -58,6 +64,19 @@
                 "span": 5,
                 "align": "center",
                 "padding": 7
+              },
+              "styles": {
+                "base": {
+                  "background": "#21211f",
+                  "paddingTop": 72,
+                  "paddingBottom": 72,
+                  "paddingLeft": 72,
+                  "paddingRight": 48
+                },
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
               },
               "children": [
                 {
@@ -87,20 +106,7 @@
                     ]
                   }
                 }
-              ],
-              "styles": {
-                "base": {
-                  "background": "#21211f",
-                  "paddingTop": 72,
-                  "paddingBottom": 72,
-                  "paddingLeft": 72,
-                  "paddingRight": 48
-                },
-                "mobile": {
-                  "paddingLeft": 20,
-                  "paddingRight": 20
-                }
-              }
+              ]
             },
             {
               "id": "about-media",
@@ -108,22 +114,17 @@
               "props": {
                 "span": 7
               },
-              "children": [],
               "styles": {
                 "base": {
                   "background": "#2a2a29",
                   "minHeight": 480
                 }
-              }
+              },
+              "children": []
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#21211f"
-        }
-      }
+      ]
     },
     {
       "id": "brands-band",
@@ -151,7 +152,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "loc-band",
@@ -167,60 +169,9 @@
             }
           }
         },
-        "data": {
-          "locations": [
-            {
-              "id": "60",
-              "name": "Chicago",
-              "subtitle": "",
-              "slug": "main",
-              "num": "01",
-              "href": "/locations/main",
-              "streetAddress": "4000 W Diversey Ave",
-              "city": "Chicago",
-              "region": "IL",
-              "postalCode": "60639",
-              "country": null,
-              "latitude": null,
-              "longitude": null,
-              "phone": null,
-              "phoneUrl": null,
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=4000%20W%20Diversey%20Ave%2C%20Chicago%2C%20IL%2C%2060639",
-              "email": null,
-              "brands": "",
-              "services": "",
-              "perks": "",
-              "brandKeys": "",
-              "perkKeys": "",
-              "perk1": null,
-              "perk2": null,
-              "perk3": null,
-              "departments": "",
-              "hours": "",
-              "phone2": null,
-              "phone2Url": null,
-              "phone3": null,
-              "phone3Url": null,
-              "group": null,
-              "groupKey": null,
-              "photo": {
-                "src": "",
-                "alt": ""
-              },
-              "banner": {
-                "src": "",
-                "alt": ""
-              },
-              "brandRows": [],
-              "serviceRows": [],
-              "perkRows": [],
-              "departmentRows": [],
-              "hoursRows": []
-            }
-          ]
-        },
         "snapshots": {}
-      }
+      },
+      "children": []
     },
     {
       "id": "svc-band",
@@ -281,7 +232,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "trailers-band",
@@ -295,7 +247,8 @@
           "ctaLabel": "See what's available now",
           "ctaUrl": "/store/inventory"
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "leaders-band",
@@ -309,7 +262,8 @@
           "ctaLabel": "Our brands",
           "ctaUrl": "/#brands"
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "proof",
@@ -317,6 +271,11 @@
       "props": {
         "width": "boxed",
         "paddingY": 8
+      },
+      "styles": {
+        "base": {
+          "background": "#1c1c1c"
+        }
       },
       "children": [
         {
@@ -364,12 +323,7 @@
             ]
           }
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#1c1c1c"
-        }
-      }
+      ]
     },
     {
       "id": "cta",
@@ -378,6 +332,12 @@
         "width": "boxed",
         "paddingY": 8,
         "anchor": "contact"
+      },
+      "styles": {
+        "base": {
+          "background": "#252623",
+          "textAlign": "center"
+        }
       },
       "children": [
         {
@@ -436,13 +396,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#252623",
-          "textAlign": "center"
-        }
-      }
+      ]
     }
   ]
 }
