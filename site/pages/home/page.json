@@ -9,19 +9,6 @@
         "paddingY": 0,
         "align": "center"
       },
-      "styles": {
-        "base": {
-          "minHeight": 720,
-          "paddingTop": 120,
-          "paddingBottom": 72,
-          "background": "#141414",
-          "textAlign": "center",
-          "display": "flex",
-          "flexDirection": "column",
-          "justifyContent": "center",
-          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/e2/b0748a14-4462-464a-93ad-b6f32b534225.avif"
-        }
-      },
       "children": [
         {
           "id": "hero",
@@ -31,8 +18,38 @@
             "headline": "Your trusted partner for trucks, trailers, and more.",
             "showSearch": true
           }
+        },
+        {
+          "id": "hero-links",
+          "type": "menu",
+          "props": {
+            "menuId": "hero-brands",
+            "layout": "horizontal",
+            "align": "center"
+          }
         }
-      ]
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 150
+        },
+        "mobile": {
+          "paddingTop": 300
+        },
+        "base": {
+          "minHeight": 720,
+          "paddingTop": 120,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/e2/b0748a14-4462-464a-93ad-b6f32b534225.avif",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center"
+        }
+      }
     },
     {
       "id": "about",
@@ -41,11 +58,6 @@
         "width": "full",
         "paddingY": 0,
         "background": "none"
-      },
-      "styles": {
-        "base": {
-          "background": "#21211f"
-        }
       },
       "children": [
         {
@@ -64,19 +76,6 @@
                 "span": 5,
                 "align": "center",
                 "padding": 7
-              },
-              "styles": {
-                "base": {
-                  "background": "#21211f",
-                  "paddingTop": 72,
-                  "paddingBottom": 72,
-                  "paddingLeft": 72,
-                  "paddingRight": 48
-                },
-                "mobile": {
-                  "paddingLeft": 20,
-                  "paddingRight": 20
-                }
               },
               "children": [
                 {
@@ -106,7 +105,20 @@
                     ]
                   }
                 }
-              ]
+              ],
+              "styles": {
+                "base": {
+                  "background": "#21211f",
+                  "paddingTop": 72,
+                  "paddingBottom": 72,
+                  "paddingLeft": 72,
+                  "paddingRight": 48
+                },
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              }
             },
             {
               "id": "about-media",
@@ -114,17 +126,22 @@
               "props": {
                 "span": 7
               },
+              "children": [],
               "styles": {
                 "base": {
                   "background": "#2a2a29",
                   "minHeight": 480
                 }
-              },
-              "children": []
+              }
             }
           ]
         }
-      ]
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
     },
     {
       "id": "brands-band",
@@ -135,25 +152,80 @@
           "heading": "Choose a brand to explore",
           "brands": [
             {
+              "name": "International",
+              "url": "/store/inventory",
+              "logo": {
+                "src": "/brands/international-light.png",
+                "alt": "International",
+                "width": 760,
+                "height": 680
+              },
+              "logoDark": {
+                "src": "/brands/international.png",
+                "alt": "International",
+                "width": 760,
+                "height": 680
+              }
+            },
+            {
+              "name": "Capacity Yard Trucks",
+              "url": "/store/inventory",
+              "logo": {
+                "src": "/brands/capacity-light.png",
+                "alt": "Capacity",
+                "width": 600,
+                "height": 160
+              },
+              "logoDark": {
+                "src": "/brands/capacity.png",
+                "alt": "Capacity",
+                "width": 600,
+                "height": 160
+              }
+            },
+            {
+              "name": "Idealease",
+              "url": "/store/inventory",
+              "logo": {
+                "src": "/brands/idealease-light.png",
+                "alt": "Idealease",
+                "width": 440,
+                "height": 100
+              },
+              "logoDark": {
+                "src": "/brands/idealease.png",
+                "alt": "Idealease",
+                "width": 440,
+                "height": 100
+              }
+            },
+            {
+              "name": "Fleetrite",
+              "url": "/store/inventory",
+              "logo": {
+                "src": "/brands/fleetrite-light.svg",
+                "alt": "Fleetrite",
+                "width": 312,
+                "height": 44
+              },
+              "logoDark": {
+                "src": "/brands/fleetrite.svg",
+                "alt": "Fleetrite",
+                "width": 312,
+                "height": 44
+              }
+            },
+            {
               "name": "Hyundai Translead",
               "url": "/store/inventory"
             },
             {
               "name": "Globe Trailers",
               "url": "/store/inventory"
-            },
-            {
-              "name": "Iron Wood",
-              "url": "/store/inventory"
-            },
-            {
-              "name": "Capacity Yard Trucks",
-              "url": "/store/inventory"
             }
           ]
         }
-      },
-      "children": []
+      }
     },
     {
       "id": "loc-band",
@@ -168,10 +240,8 @@
               "pagePathPrefix": "/locations"
             }
           }
-        },
-        "snapshots": {}
-      },
-      "children": []
+        }
+      }
     },
     {
       "id": "svc-band",
@@ -232,8 +302,7 @@
             }
           ]
         }
-      },
-      "children": []
+      }
     },
     {
       "id": "trailers-band",
@@ -247,8 +316,7 @@
           "ctaLabel": "See what's available now",
           "ctaUrl": "/store/inventory"
         }
-      },
-      "children": []
+      }
     },
     {
       "id": "leaders-band",
@@ -262,8 +330,7 @@
           "ctaLabel": "Our brands",
           "ctaUrl": "/#brands"
         }
-      },
-      "children": []
+      }
     },
     {
       "id": "proof",
@@ -271,11 +338,6 @@
       "props": {
         "width": "boxed",
         "paddingY": 8
-      },
-      "styles": {
-        "base": {
-          "background": "#1c1c1c"
-        }
       },
       "children": [
         {
@@ -323,7 +385,12 @@
             ]
           }
         }
-      ]
+      ],
+      "styles": {
+        "base": {
+          "background": "#1c1c1c"
+        }
+      }
     },
     {
       "id": "cta",
@@ -332,12 +399,6 @@
         "width": "boxed",
         "paddingY": 8,
         "anchor": "contact"
-      },
-      "styles": {
-        "base": {
-          "background": "#252623",
-          "textAlign": "center"
-        }
       },
       "children": [
         {
@@ -396,7 +457,13 @@
             }
           ]
         }
-      ]
+      ],
+      "styles": {
+        "base": {
+          "background": "#252623",
+          "textAlign": "center"
+        }
+      }
     }
   ]
 }

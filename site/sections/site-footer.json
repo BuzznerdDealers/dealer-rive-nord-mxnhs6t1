@@ -2,25 +2,25 @@
   "version": 2,
   "id": "site-footer",
   "name": "Site footer",
-  "css": "[data-bz-node=\"ftr-brand-tag\"]{font-size:11px;opacity:.85;margin-left:16px}\n[data-bz-section=\"site-footer\"] h4{font:700 12px/1 var(--font-heading);letter-spacing:.12em;text-transform:uppercase;margin:0 0 16px}\n[data-bz-section=\"site-footer\"] .bz-navitem>a{font:400 13px/1.4 var(--font-body);color:rgb(255 255 255 / 80%)}\n[data-bz-section=\"site-footer\"] .bz-navitem>a:hover{color:#fff}\n[data-bz-node=\"ftr-facts\"] p{font-size:12px;line-height:1.9;margin:0;white-space:pre-line;color:rgb(255 255 255 / 80%)}\n[data-bz-node=\"ftr-copy\"] p,[data-bz-node=\"ftr-built\"] p{font-size:12px;margin:0;color:rgb(255 255 255 / 65%)}\n[data-bz-node=\"ftr-legal\"] .bz-nav{gap:24px;justify-content:flex-end}\n[data-bz-node=\"ftr-bottom\"]{border-top:1px solid rgb(255 255 255 / 10%)}",
+  "css": "[data-bz-node=\"ftr-facts\"] p{font-size:16px;line-height:1.9;margin:0 0 8px;white-space:pre-line;color:rgb(255 255 255 / 85%)}\n[data-bz-node=\"ftr-tagline\"] p{font-size:18px;line-height:1.8;margin:24px 0 16px;color:rgb(255 255 255 / 90%);max-width:360px}\n[data-bz-node=\"ftr-email\"] p{font:500 14px/1.4 var(--font-heading);letter-spacing:.06em;text-transform:uppercase;margin:0;color:rgb(255 255 255 / 80%)}\n[data-bz-node=\"ftr-email\"] a{color:inherit}\n[data-bz-section=\"site-footer\"] h4{font:700 15px/1 var(--font-heading);letter-spacing:.16em;text-transform:uppercase;color:rgb(255 255 255 / 70%);margin:0 0 28px}\n[data-bz-section=\"site-footer\"] .bz-nav{gap:14px}\n[data-bz-section=\"site-footer\"] .bz-navitem>a{font:400 16px/1.4 var(--font-body);color:#fff}\n[data-bz-section=\"site-footer\"] .bz-navitem>a:hover{color:rgb(255 255 255 / 70%)}\n[data-bz-node=\"ftr-copy\"] p,[data-bz-node=\"ftr-built\"] p{font-size:17px;margin:0;color:rgb(255 255 255 / 65%)}\n[data-bz-node=\"ftr-legal\"] .bz-nav{gap:24px;justify-content:flex-end}\n[data-bz-node=\"ftr-legal\"] .bz-navitem>a{font-size:14px;color:rgb(255 255 255 / 65%)}\n[data-bz-node=\"ftr-bottom\"]{border-top:1px solid rgb(255 255 255 / 12%)}",
   "props": [
     {
-      "key": "brand",
-      "type": "text",
-      "label": "Brand name",
-      "default": "Iron Wood Trucks"
-    },
-    {
       "key": "tagline",
-      "type": "text",
-      "label": "Tagline",
+      "type": "textarea",
+      "label": "About text",
       "default": "Trucks, Trailers, Parts, Service."
     },
     {
       "key": "facts",
       "type": "textarea",
-      "label": "Address, phone, email, website",
-      "default": "4702 Industrial Avenue  |  Tampa, FL 33619\n(800) 735-7368  |  info@ironwoodtrucks.com\nwww.ironwoodtrucks.com"
+      "label": "Address, phone, website",
+      "default": "4702 Industrial Avenue  |  Tampa, FL 33619\n(800) 735-7368"
+    },
+    {
+      "key": "email",
+      "type": "text",
+      "label": "Email",
+      "default": "info@ironwoodtrucks.com"
     },
     {
       "key": "linkColumns",
@@ -58,7 +58,7 @@
       "type": "section",
       "props": {
         "width": "boxed",
-        "paddingY": 7,
+        "paddingY": 8,
         "background": "none"
       },
       "children": [
@@ -74,59 +74,42 @@
               "id": "ftr-left",
               "type": "column",
               "props": {
-                "span": 6
+                "span": 4
               },
               "children": [
                 {
-                  "id": "ftr-lrow",
-                  "type": "row",
+                  "id": "ftr-logo",
+                  "type": "logo",
                   "props": {
-                    "gap": 0,
-                    "stackOn": "never",
-                    "align": "center"
-                  },
-                  "children": [
-                    {
-                      "id": "ftr-l1",
-                      "type": "column",
-                      "props": {
-                        "span": 6
-                      },
-                      "children": [
-                        {
-                          "id": "ftr-logo",
-                          "type": "logo",
-                          "props": {
-                            "url": "/",
-                            "text": "{{brand}}",
-                            "height": 22
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "id": "ftr-l2",
-                      "type": "column",
-                      "props": {
-                        "span": 6
-                      },
-                      "children": [
-                        {
-                          "id": "ftr-brand-tag",
-                          "type": "text",
-                          "props": {
-                            "text": "{{tagline}}"
-                          }
-                        }
-                      ]
+                    "url": "/",
+                    "height": 56,
+                    "image": {
+                      "src": "/logo.png",
+                      "alt": "International Rive Nord",
+                      "width": 355,
+                      "height": 59
                     }
-                  ]
+                  }
+                },
+                {
+                  "id": "ftr-tagline",
+                  "type": "text",
+                  "props": {
+                    "text": "{{tagline}}"
+                  }
                 },
                 {
                   "id": "ftr-facts",
                   "type": "text",
                   "props": {
                     "text": "{{facts}}"
+                  }
+                },
+                {
+                  "id": "ftr-email",
+                  "type": "text",
+                  "props": {
+                    "text": "{{email}}"
                   }
                 }
               ]
@@ -135,7 +118,7 @@
               "id": "ftr-links",
               "type": "column",
               "props": {
-                "span": 6
+                "span": 8
               },
               "children": [
                 {
@@ -192,7 +175,7 @@
       "type": "section",
       "props": {
         "width": "boxed",
-        "paddingY": 4,
+        "paddingY": 5,
         "background": "none"
       },
       "children": [
