@@ -9,7 +9,96 @@
           "id": "trucks",
           "label": "Trucks",
           "type": "inventory",
-          "ref": "inventory"
+          "ref": "inventory",
+          "children": [
+            {
+              "id": "shop-trucks",
+              "label": "Shop Trucks",
+              "type": "label",
+              "children": [
+                {
+                  "id": "st-all",
+                  "label": "All Truck Inventory",
+                  "type": "inventory",
+                  "ref": "inventory"
+                },
+                {
+                  "id": "st-new",
+                  "label": "New Trucks",
+                  "type": "inventory",
+                  "ref": "inventory?condition=new"
+                },
+                {
+                  "id": "st-used",
+                  "label": "Used Trucks",
+                  "type": "inventory",
+                  "ref": "inventory?condition=used"
+                },
+                {
+                  "id": "st-cy",
+                  "label": "Capacity Yard",
+                  "type": "inventory",
+                  "ref": "inventory"
+                },
+                {
+                  "id": "st-intl",
+                  "label": "International",
+                  "type": "inventory",
+                  "ref": "inventory"
+                }
+              ]
+            },
+            {
+              "id": "shop-brands",
+              "label": "Shop Brands",
+              "type": "label",
+              "children": [
+                {
+                  "id": "sb-intl",
+                  "label": "International",
+                  "type": "inventory",
+                  "ref": "inventory"
+                },
+                {
+                  "id": "sb-cy",
+                  "label": "Capacity Yard",
+                  "type": "inventory",
+                  "ref": "inventory"
+                }
+              ]
+            },
+            {
+              "id": "build-finance",
+              "label": "Build & Finance",
+              "type": "label",
+              "children": [
+                {
+                  "id": "bf-config",
+                  "label": "Truck Configurator",
+                  "type": "url",
+                  "url": "/#contact"
+                },
+                {
+                  "id": "bf-s13",
+                  "label": "S13 Integrated",
+                  "type": "url",
+                  "url": "/#contact"
+                },
+                {
+                  "id": "bf-power",
+                  "label": "Powertrain & Brochures",
+                  "type": "url",
+                  "url": "/#contact"
+                },
+                {
+                  "id": "bf-fin",
+                  "label": "Financing & Credit",
+                  "type": "url",
+                  "url": "/#contact"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "trailers",
