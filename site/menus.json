@@ -238,6 +238,12 @@
                   "label": "Service Overview",
                   "type": "url",
                   "url": "/en/#services"
+                },
+                {
+                  "id": "sv-training",
+                  "label": "Training Centre",
+                  "type": "page",
+                  "ref": "training-centre"
                 }
               ]
             },
@@ -755,6 +761,12 @@
                   "label": "Aperçu du service",
                   "type": "url",
                   "url": "/fr/#services"
+                },
+                {
+                  "id": "sv-training-fr",
+                  "label": "Centre de formation",
+                  "type": "page",
+                  "ref": "centre-de-formation"
                 }
               ]
             },
