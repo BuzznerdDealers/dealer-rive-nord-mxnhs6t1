@@ -411,7 +411,7 @@
         {
           "id": "fs-parts",
           "label": "Parts",
-          "type": "inventory",
+          "type": "page",
           "ref": "parts"
         },
         {
@@ -691,7 +691,7 @@
         {
           "id": "parts-fr",
           "label": "Pièces",
-          "type": "inventory",
+          "type": "page",
           "children": [
             {
               "id": "pt-shop-fr",
@@ -732,7 +732,7 @@
               ]
             }
           ],
-          "ref": "parts"
+          "ref": "pieces"
         },
         {
           "id": "service-fr",
@@ -928,8 +928,8 @@
         {
           "id": "fs-parts-fr",
           "label": "Pièces",
-          "type": "inventory",
-          "ref": "parts"
+          "type": "page",
+          "ref": "pieces"
         },
         {
           "id": "fs-rentals-fr",

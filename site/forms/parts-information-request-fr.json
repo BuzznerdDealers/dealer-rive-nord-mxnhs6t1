@@ -1,0 +1,68 @@
+{
+  "id": "parts-information-request-fr",
+  "name": "Demande d’information sur les pièces",
+  "status": "live",
+  "system": false,
+  "surfaces": [
+    "page"
+  ],
+  "intent": "parts-enquiry",
+  "submitLabel": "Envoyer",
+  "successMessage": "Merci. Notre équipe vous répondra dès que possible.",
+  "consent": {
+    "enabled": true,
+    "required": true,
+    "text": "J’accepte d’être contacté au sujet de cette demande par téléphone, par texto ou par courriel."
+  },
+  "fields": [
+    {
+      "id": "pir-name",
+      "type": "full_name",
+      "label": "Nom complet",
+      "required": true
+    },
+    {
+      "id": "pir-email",
+      "type": "email",
+      "label": "Courriel",
+      "required": true
+    },
+    {
+      "id": "pir-phone",
+      "type": "phone",
+      "label": "Téléphone",
+      "required": false
+    },
+    {
+      "id": "pir-make",
+      "name": "vehicleMake",
+      "type": "single_line",
+      "label": "Marque",
+      "required": false
+    },
+    {
+      "id": "pir-model",
+      "name": "vehicleModel",
+      "type": "single_line",
+      "label": "Modèle",
+      "required": false
+    },
+    {
+      "id": "pir-comments",
+      "type": "paragraph",
+      "label": "Commentaires",
+      "required": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "pir-fr-default",
+      "name": "Comptoir des pièces (français)",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "parts-manager",
+      "scopeMode": "dynamic"
+    }
+  ]
+}

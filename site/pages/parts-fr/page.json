@@ -1,0 +1,628 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "parts-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 150,
+          "paddingBottom": 56
+        },
+        "base": {
+          "minHeight": 440,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center"
+        }
+      },
+      "children": [
+        {
+          "id": "parts-title",
+          "type": "heading",
+          "props": {
+            "text": "Pièces",
+            "headingLevel": 1,
+            "align": "center",
+            "eyebrow": "International Rive-Nord"
+          }
+        }
+      ]
+    },
+    {
+      "id": "parts-intro",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      },
+      "children": [
+        {
+          "id": "parts-intro-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "parts-intro-copy",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center",
+                "padding": 7
+              },
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              },
+              "children": [
+                {
+                  "id": "parts-intro-p",
+                  "type": "text",
+                  "props": {
+                    "text": "International Rive-Nord dispose, grâce à ses différents points de service, de Montréal à Gatineau, d’un vaste inventaire de pièces et d’accessoires de qualité. Nous répondons à tous les types de besoins et assurons l’<a href=\"/fr/#services\">entretien et la réparation</a> de vos véhicules de façon optimale."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "parts-intro-media",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "parts-intro-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/parts/collage.webp",
+                      "alt": "Assortiment de pièces et d’accessoires de camion : roues, tambours de frein, disque d’embrayage, filtres à huile, feux d’avertissement, batteries et arbre de transmission",
+                      "width": 829,
+                      "height": 298
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parts-offer",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "parts-offer-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "parts-offer-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "parts-offer-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Ce que notre département des pièces vous offre",
+                    "headingLevel": 2,
+                    "eyebrow": "Pièces"
+                  }
+                },
+                {
+                  "id": "parts-offer-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Des pièces d’usure courantes à celles qui gardent un camion sur la route, notre équipe vous aide à trouver la bonne pièce et à la recevoir rapidement."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "parts-offer-grid",
+          "type": "serviceGrid",
+          "props": {
+            "headingLevel": 2,
+            "items": [
+              {
+                "label": "Pièces de camions et de flottes",
+                "desc": "Roues, tambours de frein, composants d’embrayage, filtres et plus encore, grâce à un vaste inventaire de pièces de qualité.",
+                "cta": {
+                  "ctaId": "parts-catalogue-fr"
+                }
+              },
+              {
+                "label": "Accessoires et pièces électriques",
+                "desc": "Feux d’avertissement, éclairage, batteries et autres accessoires pour équiper et entretenir vos véhicules.",
+                "cta": {
+                  "ctaId": "request-part-fr"
+                }
+              },
+              {
+                "label": "Entretien et réparation",
+                "desc": "Notre équipe assure l’entretien et la réparation de vos véhicules, pour que la bonne pièce soit installée avec le bon service.",
+                "cta": {
+                  "ctaId": "explore-service-fr"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "parts-order",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "parts-order-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "parts-order-media",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "parts-order-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/parts/showroom.webp",
+                      "alt": "Le comptoir des pièces d’International Rive-Nord, avec des étagères remplies de pièces et d’accessoires",
+                      "width": 745,
+                      "height": 556
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "parts-order-copy",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center",
+                "padding": 7
+              },
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              },
+              "children": [
+                {
+                  "id": "parts-order-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Peu importe la pièce que vous cherchez, l’équipe d’International Rive-Nord est à votre disposition pour vous la fournir dans les meilleurs délais. Communiquez avec nous par <a href=\"tel:+18007357368\">téléphone</a> ou à l’aide de notre formulaire en ligne pour commander une pièce."
+                  }
+                },
+                {
+                  "id": "parts-order-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Découvrez aussi notre inventaire de camions <a href=\"/store/inventory?condition=new\">neufs</a> et <a href=\"/store/inventory?condition=used\">d’occasion</a> offerts chez International Rive-Nord, à Laval et à Gatineau."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parts-online",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "parts-online-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "parts-online-copy",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center",
+                "padding": 7
+              },
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              },
+              "children": [
+                {
+                  "id": "parts-online-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Parcourez les pièces en ligne, en tout temps.",
+                    "headingLevel": 2,
+                    "eyebrow": "Catalogue de pièces en ligne"
+                  }
+                },
+                {
+                  "id": "parts-online-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Consultez notre catalogue en ligne pour voir les pièces que nous offrons avant de nous appeler ou de nous rendre visite. Si vous ne trouvez pas la pièce recherchée, ou si vous n’avez pas de numéro de pièce, envoyez-nous une demande avec le formulaire de cette page et notre équipe s’en occupera."
+                  }
+                },
+                {
+                  "id": "parts-online-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "parts-catalogue-fr"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "parts-online-media",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "parts-online-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "https://vendure.buzznerdrv.com/assets/source/2f/parts.jpg",
+                      "alt": "Le département des pièces"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "parts-svc",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "parts-svc-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "parts-svc-media",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "parts-svc-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "https://vendure.buzznerdrv.com/assets/source/df/service.jpg",
+                      "alt": "Le département de service"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "parts-svc-copy",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center",
+                "padding": 7
+              },
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              },
+              "children": [
+                {
+                  "id": "parts-svc-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Besoin d’aide pour installer la pièce?",
+                    "headingLevel": 2,
+                    "eyebrow": "Pièces et service"
+                  }
+                },
+                {
+                  "id": "parts-svc-p",
+                  "type": "text",
+                  "props": {
+                    "text": "De l’entretien courant aux réparations majeures, nos techniciens certifiés maintiennent votre équipement au meilleur de sa forme. Informez-vous du service au moment de commander votre pièce, et nous vous aiderons à planifier les deux."
+                  }
+                },
+                {
+                  "id": "parts-svc-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "explore-service-fr"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parts-request",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "parts-request"
+      },
+      "children": [
+        {
+          "id": "parts-request-form",
+          "type": "form",
+          "props": {
+            "formId": "parts-information-request-fr",
+            "heading": "Demande d’information sur les pièces",
+            "headingLevel": 2,
+            "intro": "Vous avez une question ou souhaitez obtenir plus d’information sur nos produits ou nos services? Veuillez remplir le formulaire ci-dessous. Notre équipe vous répondra dès que possible. Les champs marqués d’un astérisque (*) sont obligatoires."
+          }
+        }
+      ]
+    },
+    {
+      "id": "parts-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "faq"
+      },
+      "children": [
+        {
+          "id": "parts-faq-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "parts-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "parts-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Questions fréquentes",
+                    "headingLevel": 2,
+                    "eyebrow": "FAQ du département des pièces"
+                  }
+                },
+                {
+                  "id": "parts-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "Quels types de pièces offrez-vous?",
+                          "a": "Nous avons un vaste inventaire de pièces et d’accessoires de qualité pour vos véhicules, notamment des roues, des tambours de frein, des composants d’embrayage, des filtres, de l’éclairage et des batteries."
+                        },
+                        {
+                          "q": "Comment commander une pièce?",
+                          "a": "Communiquez avec nous par téléphone au 800-735-7368 ou envoyez une demande avec le formulaire en ligne de cette page. Indiquez-nous la pièce recherchée ainsi que la marque et le modèle de votre véhicule, et notre équipe vous fera parvenir la pièce dans les meilleurs délais."
+                        },
+                        {
+                          "q": "Pouvez-vous m’aider à trouver une pièce si je n’ai pas le numéro de pièce?",
+                          "a": "Oui. Envoyez-nous la marque et le modèle de votre véhicule ainsi qu’une courte description de ce dont vous avez besoin, dans le formulaire de cette page ou par téléphone, et notre équipe des pièces vous aidera à repérer la bonne pièce."
+                        },
+                        {
+                          "q": "Puis-je parcourir les pièces en ligne?",
+                          "a": "Oui. Notre catalogue de pièces en ligne vous permet de rechercher et de parcourir les pièces. Pour tout ce que vous n’y trouvez pas, envoyez-nous une demande et nous vous aiderons."
+                        },
+                        {
+                          "q": "Offrez-vous la livraison?",
+                          "a": "Les options de livraison dépendent de la pièce et de votre emplacement. Appelez l’équipe des pièces ou envoyez une demande, et nous vous confirmerons ce qui est offert."
+                        },
+                        {
+                          "q": "Où puis-je obtenir mes pièces?",
+                          "a": "Vous pouvez commander par téléphone ou en ligne, ou visiter l’un de nos emplacements. Les adresses, les numéros de téléphone et l’itinéraire de chaque emplacement sont indiqués sur cette page."
+                        },
+                        {
+                          "q": "Vendez-vous aussi des camions et des remorques?",
+                          "a": "Oui. Parcourez nos camions et remorques neufs et d’occasion dans l’inventaire en ligne, ou communiquez avec nous pour discuter de votre prochaine unité."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "parts-loc",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "location-rail",
+        "values": {
+          "heading": "Trouvez un emplacement près de chez vous",
+          "locations": {
+            "source": "locations",
+            "config": {
+              "pagePathPrefix": "/locations"
+            }
+          },
+          "eyebrow": "Nos emplacements",
+          "directionsLabel": "Itinéraire",
+          "intro": "Prêt à nous rendre visite? Trouvez un emplacement Rive-Nord près de chez vous. Notre réseau de succursales facilite l'accès aux camions, remorques, pièces et services dont vous avez besoin, où que votre entreprise exerce ses activités."
+        }
+      }
+    },
+    {
+      "id": "parts-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "parts-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "parts-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "parts-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Prêt à prendre la route?",
+                    "headingLevel": 2,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "parts-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Communiquez avec nous pour trouver les pièces dont vous avez besoin, explorer nos camions et remorques ou obtenir une soumission de financement.",
+                    "align": "center",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "parts-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "contact-parts-fr"
+                      }
+                    ],
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "parts-cta-call",
+                  "type": "text",
+                  "props": {
+                    "text": "Appelez-nous dès aujourd’hui : <a href=\"tel:+18007357368\">800-735-7368</a>",
+                    "align": "center",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
