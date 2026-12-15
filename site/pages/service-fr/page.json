@@ -673,6 +673,9 @@
                           "a": "Remplissez le formulaire de demande de cette page, en indiquant jusqu’à deux dates qui vous conviennent, ou appelez-nous au 450-625-2415. Notre équipe vous répondra dès que possible."
                         }
                       ]
+                    },
+                    "snapshot": {
+                      "items": []
                     }
                   }
                 }

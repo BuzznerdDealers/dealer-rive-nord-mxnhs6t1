@@ -673,6 +673,9 @@
                           "a": "Fill in the request form on this page, with up to two preferred dates, or call us at 450-625-2415. Our team will answer you as soon as possible."
                         }
                       ]
+                    },
+                    "snapshot": {
+                      "items": []
                     }
                   }
                 }

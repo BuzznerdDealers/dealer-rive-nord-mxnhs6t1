@@ -367,6 +367,9 @@
                           "a": "Send an email to info@inter-rivenord.com with your confirmation and the number of people who will be attending."
                         }
                       ]
+                    },
+                    "snapshot": {
+                      "items": []
                     }
                   }
                 }
