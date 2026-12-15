@@ -288,5 +288,24 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "bbq-2024-invitation",
+    "title": "BBQ 2024 Invitation",
+    "description": "Invitation to the S13 Integrated Powertrain Customer Experience and BBQ at International Rive-Nord in Laval on Tuesday, July 30, 2024, 11:30 a.m. to 3:00 p.m.",
+    "path": "/en/bbq-2024-invitation",
+    "out": "en/bbq-2024-invitation/index.html",
+    "dir": "bbq-2024-invitation",
+    "status": "published",
+    "seo": {
+      "title": "BBQ 2024 Invitation: S13 Integrated Powertrain Customer Experience",
+      "ogImage": "/bbq-2024/og-bbq-2024.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]

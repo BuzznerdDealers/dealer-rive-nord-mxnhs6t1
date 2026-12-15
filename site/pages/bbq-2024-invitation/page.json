@@ -1,0 +1,385 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "bbq-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "bbq-title",
+          "type": "heading",
+          "props": {
+            "text": "BBQ 2024 Invitation",
+            "headingLevel": 1,
+            "eyebrow": "S13 Integrated Powertrain Customer Experience",
+            "align": "center"
+          }
+        },
+        {
+          "id": "bbq-hero-p",
+          "type": "text",
+          "props": {
+            "text": "Don’t miss the tour of the International® S13 integrated powertrain which will be visiting us at International Rive-Nord on Tuesday, July 30, 2024 between 11:30 a.m. and 3:00 p.m.!",
+            "align": "center",
+            "width": "full"
+          }
+        },
+        {
+          "id": "bbq-hero-btn",
+          "type": "buttons",
+          "props": {
+            "items": [
+              {
+                "ctaId": "confirm-bbq-presence"
+              },
+              {
+                "ctaId": "see-bbq-details"
+              }
+            ],
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 160,
+          "paddingBottom": 56,
+          "minHeight": 0
+        },
+        "base": {
+          "minHeight": 460,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center"
+        }
+      }
+    },
+    {
+      "id": "bbq-invite",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "bbq-invite-img",
+          "type": "image",
+          "props": {
+            "image": {
+              "src": "/bbq-2024/bbq-invitation-banner.webp",
+              "alt": "Invitation banner for the S13 Integrated Powertrain Customer Experience: the S13 logo with the line “Shift what’s possible”, the International Rive-Nord Laval logo, the date July 30, 2024, and the Barbecue Diner logo.",
+              "width": 2976,
+              "height": 771
+            }
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#141414",
+          "paddingBottom": 8
+        }
+      }
+    },
+    {
+      "id": "bbq-glance",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 6,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "bbq-stats",
+          "type": "statBand",
+          "props": {
+            "headingLevel": 2,
+            "stats": [
+              {
+                "value": "July 30, 2024",
+                "label": "Tuesday"
+              },
+              {
+                "value": "11:30 a.m. – 3:00 p.m.",
+                "label": "Time"
+              },
+              {
+                "value": "Laval, QC",
+                "label": "International Rive-Nord"
+              }
+            ]
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "bbq-details",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none",
+        "anchor": "details"
+      },
+      "children": [
+        {
+          "id": "bbq-details-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "bbq-where-col",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "bbq-where-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Event location",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "bbq-where-p",
+                  "type": "text",
+                  "props": {
+                    "text": "<strong>International Rive-Nord</strong><br>2700 Étienne-Lenoir<br>Laval, QC H7R 0A3<br><a href=\"tel:+14506252415\">450 625-2415</a>"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bbq-about-col",
+              "type": "column",
+              "props": {
+                "span": 7
+              },
+              "children": [
+                {
+                  "id": "bbq-about-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "S13 Integrated Powertrain Customer Experience",
+                    "headingLevel": 2,
+                    "eyebrow": "Shift what’s possible"
+                  }
+                },
+                {
+                  "id": "bbq-about-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Introducing International’s all-new S13 powertrain – an advanced system that combines the S13 engine, T14 transmission and two-stage aftertreatment system to deliver superior operating economy, exceptional performance, simplicity and ease of maintenance. These three components work together seamlessly as a single unit, making it the ultimate solution for all your transportation needs."
+                  }
+                },
+                {
+                  "id": "bbq-about-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Take this opportunity to come see the S13 and T14 promotional trailer and information center which will be on site with our product experts! We will also have trucks on display that will be available for test drives with our truck sales representatives, parts promotions and all topped off with a BBQ lunch. <strong>On the menu: Pulled pork, hamburgers, Italian sausages, hot dogs, salads, desserts and more</strong>. Be sure to mark your calendar and join us for this unforgettable experience. We hope to see you there!"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "bbq-confirm",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none",
+        "anchor": "confirm"
+      },
+      "children": [
+        {
+          "id": "bbq-confirm-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "bbq-confirm-col",
+              "type": "column",
+              "props": {
+                "span": 9
+              },
+              "children": [
+                {
+                  "id": "bbq-confirm-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Please confirm your presence",
+                    "headingLevel": 2,
+                    "eyebrow": "RSVP"
+                  }
+                },
+                {
+                  "id": "bbq-confirm-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Please confirm your presence, as well as the number of people who will be attendees during the event, to the email address <a href=\"mailto:info@inter-rivenord.com\">info@inter-rivenord.com</a>."
+                  }
+                },
+                {
+                  "id": "bbq-confirm-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "confirm-bbq-presence"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2a29"
+        }
+      }
+    },
+    {
+      "id": "bbq-graphic",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "bbq-graphic-img",
+          "type": "image",
+          "props": {
+            "image": {
+              "src": "/bbq-2024/bbq-s13-engine.webp",
+              "alt": "The International S13 engine with its aftertreatment unit, shown on a white and orange background.",
+              "width": 2973,
+              "height": 738
+            }
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#141414",
+          "paddingTop": 8
+        }
+      }
+    },
+    {
+      "id": "bbq-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none",
+        "anchor": "faq"
+      },
+      "children": [
+        {
+          "id": "bbq-faq-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "bbq-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "bbq-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Common questions.",
+                    "headingLevel": 2,
+                    "eyebrow": "BBQ 2024 FAQ"
+                  }
+                },
+                {
+                  "id": "bbq-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "When is the BBQ 2024 event?",
+                          "a": "Tuesday, July 30, 2024, between 11:30 a.m. and 3:00 p.m."
+                        },
+                        {
+                          "q": "Where does the event take place?",
+                          "a": "At International Rive-Nord, 2700 Étienne-Lenoir, Laval, QC H7R 0A3. You can reach the dealership at 450 625-2415."
+                        },
+                        {
+                          "q": "What is the S13 Integrated Powertrain Customer Experience?",
+                          "a": "It is a tour of the International® S13 integrated powertrain, an advanced system that combines the S13 engine, T14 transmission and two-stage aftertreatment system to deliver superior operating economy, exceptional performance, simplicity and ease of maintenance."
+                        },
+                        {
+                          "q": "What will be at the event?",
+                          "a": "The S13 and T14 promotional trailer and information center will be on site with product experts. Trucks will be on display and available for test drives with the truck sales representatives, along with parts promotions and a BBQ lunch."
+                        },
+                        {
+                          "q": "What is on the menu?",
+                          "a": "Pulled pork, hamburgers, Italian sausages, hot dogs, salads, desserts and more."
+                        },
+                        {
+                          "q": "How do I confirm my presence?",
+                          "a": "Send an email to info@inter-rivenord.com with your confirmation and the number of people who will be attending."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    }
+  ]
+}

@@ -608,5 +608,23 @@
     "intent": "call-dealer",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "confirm-bbq-presence",
+    "label": "Confirm your presence",
+    "url": "mailto:info@inter-rivenord.com",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "see-bbq-details",
+    "label": "See the event details",
+    "url": "#details",
+    "style": "link",
+    "intent": "about",
+    "newTab": false,
+    "active": true
   }
 ]
