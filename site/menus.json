@@ -411,7 +411,7 @@
         {
           "id": "fs-parts",
           "label": "Parts",
-          "type": "inventory",
+          "type": "page",
           "ref": "parts"
         },
         {
@@ -928,8 +928,8 @@
         {
           "id": "fs-parts-fr",
           "label": "Pièces",
-          "type": "inventory",
-          "ref": "parts"
+          "type": "page",
+          "ref": "pieces"
         },
         {
           "id": "fs-rentals-fr",
