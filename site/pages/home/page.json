@@ -10,6 +10,26 @@
         "align": "center",
         "minHeight": "full"
       },
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 170
+        },
+        "base": {
+          "paddingTop": 120,
+          "paddingBottom": 58,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/e2/b0748a14-4462-464a-93ad-b6f32b534225.avif",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center"
+        }
+      },
       "children": [
         {
           "id": "hero",
@@ -30,27 +50,7 @@
             "align": "center"
           }
         }
-      ],
-      "styles": {
-        "tablet": {
-          "paddingTop": 120
-        },
-        "mobile": {
-          "paddingTop": 170
-        },
-        "base": {
-          "paddingTop": 120,
-          "paddingBottom": 58,
-          "background": "#141414",
-          "textAlign": "center",
-          "display": "flex",
-          "flexDirection": "column",
-          "justifyContent": "center",
-          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/e2/b0748a14-4462-464a-93ad-b6f32b534225.avif",
-          "backgroundSize": "cover",
-          "backgroundPosition": "center"
-        }
-      }
+      ]
     },
     {
       "id": "about",
@@ -136,7 +136,8 @@
               "styles": {
                 "base": {
                   "background": "#2a2a29",
-                  "minHeight": 480
+                  "minHeight": 480,
+                  "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/6f/version-3.1-a-visuel-liquidation-demonstrateurs-english-1563x658.png"
                 }
               },
               "children": []
