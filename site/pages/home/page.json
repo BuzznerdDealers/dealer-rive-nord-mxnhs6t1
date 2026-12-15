@@ -2,6 +2,57 @@
   "version": 2,
   "nodes": [
     {
+      "id": "hero-band",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center",
+        "minHeight": "full"
+      },
+      "children": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "props": {
+            "headingLevel": 1,
+            "headline": "Your trusted partner for trucks, trailers, and more.",
+            "showSearch": true,
+            "eyebrow": "Celebrating 25 years · Tampa · Davenport · Sarasota · Brooksville, FL"
+          }
+        },
+        {
+          "id": "hero-links",
+          "type": "menu",
+          "props": {
+            "menuId": "hero-brands",
+            "layout": "horizontal",
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 170
+        },
+        "base": {
+          "paddingTop": 120,
+          "paddingBottom": 58,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/e2/b0748a14-4462-464a-93ad-b6f32b534225.avif",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center"
+        }
+      }
+    },
+    {
       "id": "about",
       "type": "section",
       "props": {
