@@ -7,29 +7,9 @@
       "props": {
         "width": "boxed",
         "paddingY": 0,
-        "align": "center"
+        "align": "center",
+        "minHeight": "full"
       },
-      "children": [
-        {
-          "id": "hero",
-          "type": "hero",
-          "props": {
-            "headingLevel": 1,
-            "headline": "Your trusted partner for trucks, trailers, and more.",
-            "showSearch": true,
-            "eyebrow": "Celebrating 25 years · Tampa · Davenport · Sarasota · Brooksville, FL"
-          }
-        },
-        {
-          "id": "hero-links",
-          "type": "menu",
-          "props": {
-            "menuId": "hero-brands",
-            "layout": "horizontal",
-            "align": "center"
-          }
-        }
-      ],
       "styles": {
         "tablet": {
           "paddingTop": 120
@@ -50,7 +30,28 @@
           "backgroundSize": "cover",
           "backgroundPosition": "center"
         }
-      }
+      },
+      "children": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "props": {
+            "headingLevel": 1,
+            "headline": "Your trusted partner for trucks, trailers, and more.",
+            "showSearch": true,
+            "eyebrow": "Celebrating 25 years · LAVAL · DORVAL · OUTAOUAIS "
+          }
+        },
+        {
+          "id": "hero-links",
+          "type": "menu",
+          "props": {
+            "menuId": "hero-brands",
+            "layout": "horizontal",
+            "align": "center"
+          }
+        }
+      ]
     },
     {
       "id": "about",
@@ -60,6 +61,11 @@
         "paddingY": 0,
         "background": "none",
         "anchor": "about"
+      },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
       },
       "children": [
         {
@@ -78,6 +84,19 @@
                 "span": 5,
                 "align": "center",
                 "padding": 7
+              },
+              "styles": {
+                "base": {
+                  "background": "#21211f",
+                  "paddingTop": 72,
+                  "paddingBottom": 72,
+                  "paddingLeft": 72,
+                  "paddingRight": 48
+                },
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
               },
               "children": [
                 {
@@ -107,20 +126,7 @@
                     ]
                   }
                 }
-              ],
-              "styles": {
-                "base": {
-                  "background": "#21211f",
-                  "paddingTop": 72,
-                  "paddingBottom": 72,
-                  "paddingLeft": 72,
-                  "paddingRight": 48
-                },
-                "mobile": {
-                  "paddingLeft": 20,
-                  "paddingRight": 20
-                }
-              }
+              ]
             },
             {
               "id": "about-media",
@@ -128,22 +134,17 @@
               "props": {
                 "span": 7
               },
-              "children": [],
               "styles": {
                 "base": {
                   "background": "#2a2a29",
                   "minHeight": 480
                 }
-              }
+              },
+              "children": []
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#21211f"
-        }
-      }
+      ]
     },
     {
       "id": "brands-band",
@@ -219,7 +220,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "inv-band",
@@ -228,6 +230,11 @@
         "width": "boxed",
         "paddingY": 8,
         "anchor": "inventory"
+      },
+      "styles": {
+        "base": {
+          "background": "#1c1c1c"
+        }
       },
       "children": [
         {
@@ -260,15 +267,13 @@
           "type": "widget",
           "props": {
             "widget": "inventory-carousel",
-            "config": {}
+            "config": {},
+            "snapshot": {
+              "listings": []
+            }
           }
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#1c1c1c"
-        }
-      }
+      ]
     },
     {
       "id": "loc-band",
@@ -284,7 +289,8 @@
             }
           }
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "svc-band",
@@ -345,7 +351,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "trailers-band",
@@ -357,9 +364,14 @@
           "heading": "The same trailers, every time.",
           "body": "At Rive-Nord Trucks, customer service is our priority. We quality inspect, set up, and deliver every trailer to meet your operating needs. With a wide selection of new and used trailers from industry-leading manufacturers, you'll find the right equipment with confidence.",
           "ctaLabel": "See what's available now",
-          "ctaUrl": "/store/inventory"
+          "ctaUrl": "/store/inventory",
+          "image": {
+            "src": "https://vendure.buzznerdrv.com/assets/source/df/service.jpg",
+            "alt": "service.jpg"
+          }
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "leaders-band",
@@ -371,9 +383,14 @@
           "heading": "Built by industry leaders.",
           "body": "Rive-Nord Trucks is built by a team with deep industry experience and a shared commitment to keeping commercial fleets moving. We combine real-world knowledge with a focus on service, reliability, and long-term partnerships.",
           "ctaLabel": "Our brands",
-          "ctaUrl": "/#brands"
+          "ctaUrl": "/#brands",
+          "image": {
+            "src": "https://vendure.buzznerdrv.com/assets/source/2f/parts.jpg",
+            "alt": "parts.jpg"
+          }
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "proof",
@@ -381,6 +398,11 @@
       "props": {
         "width": "boxed",
         "paddingY": 8
+      },
+      "styles": {
+        "base": {
+          "background": "#1c1c1c"
+        }
       },
       "children": [
         {
@@ -428,12 +450,7 @@
             ]
           }
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#1c1c1c"
-        }
-      }
+      ]
     },
     {
       "id": "cta",
@@ -442,6 +459,12 @@
         "width": "boxed",
         "paddingY": 8,
         "anchor": "contact"
+      },
+      "styles": {
+        "base": {
+          "background": "#252623",
+          "textAlign": "center"
+        }
       },
       "children": [
         {
@@ -500,13 +523,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#252623",
-          "textAlign": "center"
-        }
-      }
+      ]
     }
   ]
 }
