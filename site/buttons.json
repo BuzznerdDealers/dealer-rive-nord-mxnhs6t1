@@ -626,5 +626,23 @@
     "intent": "about",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "confirm-bbq-presence-fr",
+    "label": "Confirmer votre présence",
+    "url": "mailto:info@inter-rivenord.com",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "see-bbq-details-fr",
+    "label": "Voir les détails de l’événement",
+    "url": "#details",
+    "style": "link",
+    "intent": "about",
+    "newTab": false,
+    "active": true
   }
 ]

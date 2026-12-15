@@ -307,5 +307,25 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "bbq-2024-invitation-fr",
+    "title": "Invitation BBQ 2024",
+    "description": "Invitation à l’expérience client du groupe motopropulseur S13 et au BBQ chez International Rive-Nord, à Laval, le mardi 30 juillet 2024, de 11 h 30 à 15 h.",
+    "path": "/fr/invitation-bbq-2024",
+    "out": "fr/invitation-bbq-2024/index.html",
+    "dir": "bbq-2024-invitation-fr",
+    "group": "fr",
+    "status": "published",
+    "seo": {
+      "title": "Invitation BBQ 2024 : expérience client du groupe motopropulseur intégré S13",
+      "ogImage": "/bbq-2024/og-bbq-2024.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]

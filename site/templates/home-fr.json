@@ -1,7 +1,7 @@
 {
   "version": 2,
   "id": "home-fr",
-  "name": "Modèle d’en-tête sur la bannière (accueil, pièces, service, formation, zéro émission et S13) — français",
+  "name": "Modèle d’en-tête sur la bannière (accueil, pièces, service, formation, zéro émission, S13 et BBQ 2024) — français",
   "conditions": [
     {
       "type": "page",
@@ -26,6 +26,10 @@
     {
       "type": "page",
       "ref": "s13-integrated-powertrain-fr"
+    },
+    {
+      "type": "page",
+      "ref": "bbq-2024-invitation-fr"
     }
   ],
   "css": "[data-bz-section=\"site-header\"]{position:absolute;top:0;left:0;right:0;z-index:60;background:linear-gradient(180deg,rgb(0 0 0 / 30%),rgb(0 0 0 / 0%))!important;border-bottom:0!important}\n[data-bz-section=\"site-header\"] [data-bz-node=\"hdr\"]{background:transparent!important}",
