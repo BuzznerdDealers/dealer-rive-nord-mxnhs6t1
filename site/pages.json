@@ -346,5 +346,25 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "contact-us-fr",
+    "title": "Nous joindre",
+    "description": "Communiquez avec International Rive-Nord : adresses, téléphones et heures d’ouverture de nos points de service au Québec, et formulaire de demande.",
+    "path": "/fr/nous-joindre",
+    "out": "fr/nous-joindre/index.html",
+    "dir": "contact-us-fr",
+    "status": "published",
+    "seo": {
+      "title": "Nous joindre : points de service au Québec",
+      "ogImage": "/og-default.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "group": "fr"
   }
 ]
