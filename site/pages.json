@@ -327,5 +327,24 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "contact-us",
+    "title": "Contact Us",
+    "description": "Contact International Rive-Nord: addresses, phone numbers and business hours for our service points in Quebec, plus an information request form.",
+    "path": "/en/contact-us",
+    "out": "en/contact-us/index.html",
+    "dir": "contact-us",
+    "status": "published",
+    "seo": {
+      "title": "Contact Us: Service Points in Quebec",
+      "ogImage": "/og-default.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]
