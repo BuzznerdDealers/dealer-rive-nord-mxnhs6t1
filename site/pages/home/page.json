@@ -93,7 +93,7 @@
                   "id": "about-p",
                   "type": "text",
                   "props": {
-                    "text": "At Iron Wood Dealership, we're more than just a dealership — we're a solution partner for commercial fleets of every size. From new and used trucks to rentals, service, parts and financing, our team is committed to keeping your business moving. For more than 20 years, Iron Wood has been a trusted partner for fleets across the region."
+                    "text": "At Rive-Nord Dealership, we're more than just a dealership — we're a solution partner for commercial fleets of every size. From new and used trucks to rentals, service, parts and financing, our team is committed to keeping your business moving. For more than 20 years, Rive-Nord has been a trusted partner for fleets across the region."
                   }
                 },
                 {
@@ -355,7 +355,7 @@
         "values": {
           "eyebrow": "New & used trailers",
           "heading": "The same trailers, every time.",
-          "body": "At Iron Wood Trucks, customer service is our priority. We quality inspect, set up, and deliver every trailer to meet your operating needs. With a wide selection of new and used trailers from industry-leading manufacturers, you'll find the right equipment with confidence.",
+          "body": "At Rive-Nord Trucks, customer service is our priority. We quality inspect, set up, and deliver every trailer to meet your operating needs. With a wide selection of new and used trailers from industry-leading manufacturers, you'll find the right equipment with confidence.",
           "ctaLabel": "See what's available now",
           "ctaUrl": "/store/inventory"
         }
@@ -367,9 +367,9 @@
       "props": {
         "sectionId": "feature-image-left",
         "values": {
-          "eyebrow": "About Iron Wood",
+          "eyebrow": "About Rive-Nord",
           "heading": "Built by industry leaders.",
-          "body": "Iron Wood Trucks is built by a team with deep industry experience and a shared commitment to keeping commercial fleets moving. We combine real-world knowledge with a focus on service, reliability, and long-term partnerships.",
+          "body": "Rive-Nord Trucks is built by a team with deep industry experience and a shared commitment to keeping commercial fleets moving. We combine real-world knowledge with a focus on service, reliability, and long-term partnerships.",
           "ctaLabel": "Our brands",
           "ctaUrl": "/#brands"
         }
@@ -414,11 +414,11 @@
           "props": {
             "items": [
               {
-                "quote": "The customer service is outstanding. The team at Iron Wood is always responsive and easy to work with.",
+                "quote": "The customer service is outstanding. The team at Rive-Nord is always responsive and easy to work with.",
                 "name": "Mark R."
               },
               {
-                "quote": "We've partnered with Iron Wood for several years now. Their selection, service and support have been first class.",
+                "quote": "We've partnered with Rive-Nord for several years now. Their selection, service and support have been first class.",
                 "name": "Lisa T."
               },
               {

@@ -1,8 +1,8 @@
 {
   "$schema": "./dealer.config.schema.json",
   "contractVersion": "5.0.0",
-  "name": "Iron Wood Trucks",
-  "shortName": "Iron Wood",
+  "name": "Rive-Nord Trucks",
+  "shortName": "Rive-Nord",
   "channelToken": "rive-nord-mxnhs6t1",
   "domain": "dealer-rive-nord-mxnhs6t1.vercel.app",
   "url": "https://dealer-rive-nord-mxnhs6t1.vercel.app",
@@ -16,7 +16,7 @@
   },
   "business": {
     "type": "AutoDealer",
-    "legalName": "Iron Wood Trucks",
+    "legalName": "Rive-Nord Trucks",
     "phone": "+1-800-735-7368",
     "email": "info@ironwoodtrucks.com",
     "streetAddress": "4702 Industrial Avenue",
@@ -31,9 +31,9 @@
     ]
   },
   "seo": {
-    "defaultTitle": "Iron Wood Trucks | Trucks, Trailers, Parts & Service",
-    "titleTemplate": "%s | Iron Wood Trucks",
-    "defaultDescription": "Your trusted partner for trucks, trailers, parts, service and financing from Iron Wood Trucks.",
+    "defaultTitle": "Rive-Nord Trucks | Trucks, Trailers, Parts & Service",
+    "titleTemplate": "%s | Rive-Nord Trucks",
+    "defaultDescription": "Your trusted partner for trucks, trailers, parts, service and financing from Rive-Nord Trucks.",
     "ogImage": "/og-default.jpg",
     "locale": "en_US",
     "themeColor": "#1c1c1b"

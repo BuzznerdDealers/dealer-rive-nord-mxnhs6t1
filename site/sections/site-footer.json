@@ -43,7 +43,7 @@
       "key": "copyright",
       "type": "text",
       "label": "Copyright",
-      "default": "© 2024 Iron Wood Trucks. All rights reserved."
+      "default": "© 2024 Rive-Nord Trucks. All rights reserved."
     },
     {
       "key": "built",
