@@ -1,0 +1,40 @@
+/* Parts page. Layout follows the Sun State parts page; colours and type are the site's own tokens. */
+
+[data-bz-node="parts-hero"] { background: radial-gradient(ellipse 70% 120% at 50% 0%, #2a2a29 0%, #141414 70%) }
+
+/* Links inside the copy must be told apart from the text around them without relying on colour. */
+[data-bz-node="parts-intro-p"] a,
+[data-bz-node="parts-order-p1"] a,
+[data-bz-node="parts-order-p2"] a { color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-thickness .15s ease }
+[data-bz-node="parts-intro-p"] a:hover,
+[data-bz-node="parts-order-p1"] a:hover,
+[data-bz-node="parts-order-p2"] a:hover { text-decoration-thickness: 2px }
+
+[data-bz-node="parts-intro-media"] { background: #fff }
+[data-bz-node="parts-intro-img"] .bz-container,
+[data-bz-node="parts-order-img"] .bz-container { padding: 0; max-width: none }
+[data-bz-node="parts-order-media"] img { display: block; width: 100%; height: 100%; object-fit: cover }
+[data-bz-node="parts-order-media"] .bz-figure,
+[data-bz-node="parts-order-media"] .bz-block { height: 100% }
+
+/* The request form is one wide panel: the contact fields on the left, the comments and Submit on the right. */
+[data-bz-node="parts-request-form"] .bz-formblock { background: #2a2a29; padding: 56px 64px; border-radius: 3px }
+[data-bz-node="parts-request-form"] .bz-lede { max-width: 62ch; margin: 0 0 32px }
+[data-bz-node="parts-request-form"] .bz-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; row-gap: 14px; max-width: none; padding: 0; background: none; border: 0 }
+[data-bz-node="parts-request-form"] .bz-form__t { display: none }
+[data-bz-node="parts-request-form"] .bz-form > * { grid-column: 1 }
+[data-bz-node="parts-request-form"] .bz-field[data-bz-field="pir-comments"] { grid-column: 2; grid-row: 1 / span 3; display: flex; flex-direction: column }
+[data-bz-node="parts-request-form"] .bz-field[data-bz-field="pir-comments"] textarea { flex: 1; min-height: 150px; resize: vertical }
+[data-bz-node="parts-request-form"] .bz-field--consent { grid-column: 2; grid-row: 4 }
+[data-bz-node="parts-request-form"] .bz-form > .bz-btn { grid-column: 2; grid-row: 5; align-self: end; min-height: 48px }
+[data-bz-node="parts-request-form"] .bz-form__status { grid-column: 1 / -1; grid-row: 6 }
+
+@media (max-width: 860px) {
+  [data-bz-node="parts-request-form"] .bz-formblock { padding: 32px 20px }
+  [data-bz-node="parts-request-form"] .bz-form { grid-template-columns: minmax(0, 1fr) }
+  [data-bz-node="parts-request-form"] .bz-form > *,
+  [data-bz-node="parts-request-form"] .bz-field[data-bz-field="pir-comments"],
+  [data-bz-node="parts-request-form"] .bz-field--consent,
+  [data-bz-node="parts-request-form"] .bz-form > .bz-btn,
+  [data-bz-node="parts-request-form"] .bz-form__status { grid-column: 1; grid-row: auto }
+}

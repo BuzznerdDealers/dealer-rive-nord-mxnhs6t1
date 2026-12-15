@@ -93,5 +93,23 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "parts",
+    "title": "Parts",
+    "description": "International Rive-Nord has a large inventory of quality parts and accessories, and ensures the maintenance and repair of your vehicles.",
+    "path": "/en/parts",
+    "out": "en/parts/index.html",
+    "dir": "parts",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]

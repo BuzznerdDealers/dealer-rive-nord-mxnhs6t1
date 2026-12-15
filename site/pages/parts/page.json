@@ -1,0 +1,213 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "parts-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 150,
+          "paddingBottom": 56
+        },
+        "base": {
+          "minHeight": 440,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center"
+        }
+      },
+      "children": [
+        {
+          "id": "parts-title",
+          "type": "heading",
+          "props": {
+            "text": "Parts",
+            "headingLevel": 1,
+            "align": "center"
+          }
+        }
+      ]
+    },
+    {
+      "id": "parts-intro",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      },
+      "children": [
+        {
+          "id": "parts-intro-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "parts-intro-copy",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center",
+                "padding": 7
+              },
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              },
+              "children": [
+                {
+                  "id": "parts-intro-p",
+                  "type": "text",
+                  "props": {
+                    "text": "International Rive-Nord has, thanks to its various points of service, from Montreal to Gatineau, a large inventory of quality parts and accessories. We respond to all types of needs and ensure the <a href=\"/en/#services\">maintenance and repair</a> of your vehicles optimally."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "parts-intro-media",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "parts-intro-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/parts/collage.webp",
+                      "alt": "Assortment of truck parts and accessories: wheels, brake drums, a clutch disc, oil filters, warning lights, batteries and a driveshaft",
+                      "width": 829,
+                      "height": 298
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parts-order",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "parts-order-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "parts-order-media",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "parts-order-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/parts/showroom.webp",
+                      "alt": "The International Rive-Nord parts showroom, with shelving full of parts and accessories",
+                      "width": 745,
+                      "height": 556
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "parts-order-copy",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center",
+                "padding": 7
+              },
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              },
+              "children": [
+                {
+                  "id": "parts-order-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Whatever part you are looking for, the team of International Rive-Nord is at your disposal to give it to you in the best delays. Contact us by <a href=\"tel:+18007357368\">phone</a> or using our online form to order a part."
+                  }
+                },
+                {
+                  "id": "parts-order-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Discover also our inventory of <a href=\"/store/inventory?condition=new\">new</a> and <a href=\"/store/inventory?condition=used\">used</a> trucks available at International Rive-Nord, at Laval and Gatineau."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parts-request",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "parts-request"
+      },
+      "children": [
+        {
+          "id": "parts-request-form",
+          "type": "form",
+          "props": {
+            "formId": "parts-information-request",
+            "heading": "Information request on parts",
+            "headingLevel": 2,
+            "intro": "Do you have a question or do you want further information about our products or services? Please fill in the form below. Our team will answer you as soon as possible."
+          }
+        }
+      ]
+    }
+  ]
+}
