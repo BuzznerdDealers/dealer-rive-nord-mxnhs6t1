@@ -671,5 +671,32 @@
     "intent": "browse-inventory",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "see-all-locations-fr",
+    "label": "Voir les points de service",
+    "url": "#locations",
+    "style": "primary",
+    "intent": "about",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "contact-us-form-fr",
+    "label": "Nous joindre",
+    "url": "#contact-form",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "see-available-now-fr",
+    "label": "Voir ce qui est disponible maintenant",
+    "url": "/store/inventory",
+    "style": "primary",
+    "intent": "browse-inventory",
+    "newTab": false,
+    "active": true
   }
 ]

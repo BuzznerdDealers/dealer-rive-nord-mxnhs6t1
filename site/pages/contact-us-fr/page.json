@@ -1,0 +1,556 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "ct-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "ct-crumb",
+          "type": "text",
+          "props": {
+            "text": "<a href=\"/fr/\">Accueil</a> / Nous joindre",
+            "align": "center"
+          }
+        },
+        {
+          "id": "ct-title",
+          "type": "heading",
+          "props": {
+            "text": "Nous joindre",
+            "headingLevel": 1,
+            "align": "center"
+          }
+        },
+        {
+          "id": "ct-hero-p",
+          "type": "text",
+          "props": {
+            "text": "Communiquez avec nous sans tarder pour toute question ou pour en savoir plus sur l’un de nos véhicules ou sur nos services.",
+            "align": "center",
+            "width": "full"
+          }
+        },
+        {
+          "id": "ct-hero-btn",
+          "type": "buttons",
+          "props": {
+            "items": [
+              {
+                "ctaId": "see-all-locations-fr"
+              },
+              {
+                "ctaId": "contact-us-form-fr"
+              }
+            ],
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 190,
+          "paddingBottom": 56,
+          "minHeight": 0
+        },
+        "base": {
+          "minHeight": 420,
+          "paddingTop": 130,
+          "paddingBottom": 64,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "/contact/contact-banner.webp",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center 35%",
+          "backgroundRepeat": "no-repeat"
+        }
+      }
+    },
+    {
+      "id": "ct-locations",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "service-point-cards",
+        "values": {
+          "eyebrow": "Trouver un emplacement",
+          "heading": "Points de service.",
+          "intro": "Profitez de toute l’expérience et du professionnalisme d’International Rive-Nord grâce à de multiples points de service au Québec pour répondre à vos besoins. De Montréal à la frontière ontarienne, de Terrebonne à Gatineau, de Lacolle à Mont-Tremblant, nous avons toujours un expert prêt à vous servir.\n\nInternational Rive-Nord et ses professionnels spécialisés dans la vente, l’utilisation et l’entretien de camions vous accueillent dans leurs concessions. Faites confiance à notre équipe pour un service d’excellence.",
+          "directionsLabel": "Itinéraire",
+          "locations": [
+            {
+              "name": "International Rive Nord Inc. (Laval)",
+              "tags": "Ventes · Pièces · Service et SAAQ · Location",
+              "address": "2700, rue Étienne-Lenoir, Laval (Québec) H7R 0A3",
+              "contacts": [
+                {
+                  "label": "Téléphone",
+                  "value": "450 625-2415"
+                },
+                {
+                  "label": "Télécopieur",
+                  "value": "450 625-3520"
+                }
+              ],
+              "hoursTitle": "Heures d’ouverture",
+              "hours": [
+                {
+                  "day": "Lundi",
+                  "time": "6 h à 23 h"
+                },
+                {
+                  "day": "Mardi",
+                  "time": "6 h à 23 h"
+                },
+                {
+                  "day": "Mercredi",
+                  "time": "6 h à 23 h"
+                },
+                {
+                  "day": "Jeudi",
+                  "time": "6 h à 23 h"
+                },
+                {
+                  "day": "Vendredi",
+                  "time": "6 h à 21 h"
+                }
+              ],
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2700%2C%20rue%20%C3%89tienne-Lenoir%2C%20Laval%20QC%20H7R%200A3"
+            },
+            {
+              "name": "International Rive Nord Inc. (Dorval)",
+              "tags": "Ventes · Pièces · Service · Location",
+              "address": "1300 Hymus Blvd, Dorval (Québec) H9P 1J6",
+              "contacts": [
+                {
+                  "label": "Téléphone",
+                  "value": "514 333-4412"
+                },
+                {
+                  "label": "Téléphone pièces",
+                  "value": "514 338-4893"
+                },
+                {
+                  "label": "Télécopieur",
+                  "value": "514 333-8620"
+                }
+              ],
+              "hoursTitle": "Heures d’ouverture",
+              "hours": [
+                {
+                  "day": "Lundi",
+                  "time": "6 h à 22 h"
+                },
+                {
+                  "day": "Mardi",
+                  "time": "6 h à 22 h"
+                },
+                {
+                  "day": "Mercredi",
+                  "time": "6 h à 22 h"
+                },
+                {
+                  "day": "Jeudi",
+                  "time": "6 h à 22 h"
+                },
+                {
+                  "day": "Vendredi",
+                  "time": "6 h à 22 h"
+                }
+              ],
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1300%20Hymus%20Blvd%2C%20Dorval%20QC%20H9P%201J6"
+            },
+            {
+              "name": "Inter Outaouais Inc.",
+              "tags": "Ventes · Pièces · Service",
+              "address": "463 Chemin Industriel, Gatineau (Québec) J8R 0J9",
+              "contacts": [
+                {
+                  "label": "Téléphone",
+                  "value": "819 595-6767"
+                },
+                {
+                  "label": "Télécopieur",
+                  "value": "450 625-3520"
+                }
+              ],
+              "hoursTitle": "Heures d’ouverture",
+              "hours": [
+                {
+                  "day": "Lundi",
+                  "time": "6 h à 18 h"
+                },
+                {
+                  "day": "Mardi",
+                  "time": "6 h à 18 h"
+                },
+                {
+                  "day": "Mercredi",
+                  "time": "6 h à 18 h"
+                },
+                {
+                  "day": "Jeudi",
+                  "time": "6 h à 14 h 30"
+                },
+                {
+                  "day": "Vendredi",
+                  "time": "6 h à 16 h 30"
+                }
+              ],
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=463%20Chemin%20Industriel%2C%20Gatineau%20QC%20J8R%200J9"
+            },
+            {
+              "name": "Le Groupe Guy",
+              "tags": "Pièces · Service · SAAQ",
+              "address": "4850 Avenue Dunn, Montréal (Québec) H4E 1C1",
+              "contacts": [
+                {
+                  "label": "Téléphone",
+                  "value": "514 765-0811"
+                },
+                {
+                  "label": "Sans frais",
+                  "value": "888 765-7481"
+                },
+                {
+                  "label": "Télécopieur",
+                  "value": "514 765-7481"
+                }
+              ],
+              "hoursTitle": "Heures d’ouverture",
+              "hours": [
+                {
+                  "day": "Lundi",
+                  "time": "6 h à 22 h 30"
+                },
+                {
+                  "day": "Mardi",
+                  "time": "6 h à 22 h 30"
+                },
+                {
+                  "day": "Mercredi",
+                  "time": "6 h à 22 h 30"
+                },
+                {
+                  "day": "Jeudi",
+                  "time": "6 h à 22 h 30"
+                },
+                {
+                  "day": "Vendredi",
+                  "time": "6 h à 22 h 30"
+                }
+              ],
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=4850%20Avenue%20Dunn%2C%20Montr%C3%A9al%20QC%20H4E%201C1"
+            },
+            {
+              "name": "Les Services d’entretien St-Jovite 1987",
+              "tags": "Pièces · Service",
+              "address": "24 route 117, C.P. 4538, Mont-Tremblant (Québec) J9E 1A1",
+              "contacts": [
+                {
+                  "label": "Téléphone",
+                  "value": "819 425-8939"
+                },
+                {
+                  "label": "Télécopieur",
+                  "value": "819 425-9249"
+                }
+              ],
+              "hoursTitle": "",
+              "hours": [],
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=24%20route%20117%2C%20C.P.%204538%2C%20Mont-Tremblant%20QC%20J9E%201A1"
+            },
+            {
+              "name": "Centre du camion Ste-Martine Inc.",
+              "tags": "Pièces · Service",
+              "address": "1302, St-Jean Baptiste, Ste-Martine (Québec) J0S 1V0",
+              "contacts": [
+                {
+                  "label": "Téléphone",
+                  "value": "450 427-2976"
+                },
+                {
+                  "label": "Télécopieur",
+                  "value": "450 427-0850"
+                }
+              ],
+              "hoursTitle": "",
+              "hours": [],
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1302%2C%20St-Jean%20Baptiste%2C%20Ste-Martine%20QC%20J0S%201V0"
+            },
+            {
+              "name": "Ste-Agathe Diesel",
+              "tags": "Pièces · Service",
+              "address": "1001 Rue Principale Est, Sainte-Agathe-des-Monts (Québec) J8C 3J4",
+              "contacts": [
+                {
+                  "label": "Téléphone",
+                  "value": "819 326-3419"
+                }
+              ],
+              "hoursTitle": "",
+              "hours": [],
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1001%20Rue%20Principale%20Est%2C%20Sainte-Agathe-des-Monts%20QC%20J8C%203J4"
+            },
+            {
+              "name": "Mecanique Christian Leclair",
+              "tags": "Pièces · Service",
+              "address": "1017, route 321, Papineauville (Québec) J0V 1R0",
+              "contacts": [
+                {
+                  "label": "Téléphone",
+                  "value": "819 427-5309"
+                }
+              ],
+              "hoursTitle": "Heures d’ouverture",
+              "hours": [
+                {
+                  "day": "Lundi",
+                  "time": "8 h à 17 h"
+                },
+                {
+                  "day": "Mardi",
+                  "time": "8 h à 17 h"
+                },
+                {
+                  "day": "Mercredi",
+                  "time": "8 h à 17 h"
+                },
+                {
+                  "day": "Jeudi",
+                  "time": "8 h à 17 h"
+                },
+                {
+                  "day": "Vendredi",
+                  "time": "8 h à 17 h"
+                }
+              ],
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=1017%2C%20route%20321%2C%20Papineauville%20QC%20J0V%201R0"
+            },
+            {
+              "name": "Garage Laguë Ltée",
+              "tags": "Ventes · Pièces · Service · Location",
+              "address": "2453 chemin Chambly, Carignan (Québec) J3L 4N4",
+              "contacts": [
+                {
+                  "label": "Téléphone",
+                  "value": "450 658-1756"
+                },
+                {
+                  "label": "Télécopieur",
+                  "value": "450 658-6902"
+                }
+              ],
+              "hoursTitle": "Heures d’ouverture",
+              "hours": [
+                {
+                  "day": "Lundi",
+                  "time": "7 h 30 à 17 h"
+                },
+                {
+                  "day": "Mardi",
+                  "time": "7 h 30 à 17 h"
+                },
+                {
+                  "day": "Mercredi",
+                  "time": "7 h 30 à 17 h"
+                },
+                {
+                  "day": "Jeudi",
+                  "time": "7 h 30 à 17 h"
+                },
+                {
+                  "day": "Vendredi",
+                  "time": "7 h 30 à 17 h"
+                }
+              ],
+              "mapUrl": "https://www.google.com/maps/search/?api=1&query=2453%20chemin%20Chambly%2C%20Carignan%20QC%20J3L%204N4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ct-request",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none",
+        "anchor": "contact-form"
+      },
+      "children": [
+        {
+          "id": "ct-request-form",
+          "type": "form",
+          "props": {
+            "formId": "contact-us-fr",
+            "heading": "Demande d’information",
+            "headingLevel": 2,
+            "intro": "Vous avez une question ou souhaitez obtenir plus d’information sur nos produits ou nos services? Remplissez le formulaire ci-dessous. Notre équipe vous répondra dès que possible. Les champs marqués d’un astérisque (*) sont obligatoires."
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2827"
+        }
+      }
+    },
+    {
+      "id": "ct-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none",
+        "anchor": "faq"
+      },
+      "children": [
+        {
+          "id": "ct-faq-row",
+          "type": "row",
+          "props": {
+            "gap": 0
+          },
+          "children": [
+            {
+              "id": "ct-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "ct-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Questions fréquentes.",
+                    "headingLevel": 2,
+                    "eyebrow": "FAQ – Nous joindre"
+                  }
+                },
+                {
+                  "id": "ct-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "Combien de points de service International Rive-Nord compte-t-elle?",
+                          "a": "International Rive-Nord compte de multiples points de service au Québec, de Montréal à la frontière ontarienne, de Terrebonne à Gatineau et de Lacolle à Mont-Tremblant. Cette page en présente neuf, avec leur adresse, leurs numéros de téléphone et, lorsqu’elles sont fournies, leurs heures d’ouverture."
+                        },
+                        {
+                          "q": "Quelles sont les heures d’ouverture à Laval?",
+                          "a": "Chez International Rive Nord Inc., à Laval, les heures d’ouverture sont du lundi au jeudi de 6 h à 23 h et le vendredi de 6 h à 21 h."
+                        },
+                        {
+                          "q": "Comment joindre l’emplacement de Laval?",
+                          "a": "International Rive Nord Inc. est située au 2700, rue Étienne-Lenoir, Laval (Québec) H7R 0A3. Téléphone : 450 625-2415. Télécopieur : 450 625-3520."
+                        },
+                        {
+                          "q": "Où se trouve l’emplacement de Dorval?",
+                          "a": "International Rive Nord Inc. (Dorval) est située au 1300 Hymus Blvd, Dorval (Québec) H9P 1J6. Téléphone : 514 333-4412. Téléphone pièces : 514 338-4893."
+                        },
+                        {
+                          "q": "Quels points de service offrent les pièces et le service?",
+                          "a": "Tous les points de service présentés sur cette page offrent les pièces et le service. La vente est offerte à Laval, à Dorval, à Gatineau (Inter Outaouais Inc.) et à Carignan (Garage Laguë Ltée), et la location à Laval, à Dorval et à Carignan."
+                        },
+                        {
+                          "q": "Comment poser une question ou demander de l’information?",
+                          "a": "Remplissez le formulaire de demande d’information sur cette page et notre équipe vous répondra dès que possible. Vous pouvez aussi appeler le point de service le plus près de chez vous."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#e6e6e4"
+        }
+      }
+    },
+    {
+      "id": "ct-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ct-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "ct-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "ct-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Prêt à prendre la route?",
+                    "headingLevel": 2,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "ct-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Parlez à notre équipe du camion, de la remorque ou du plan d’entretien dont votre entreprise a besoin.",
+                    "align": "center",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "ct-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "contact-us-form-fr"
+                      },
+                      {
+                        "ctaId": "see-available-now-fr"
+                      }
+                    ],
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2827"
+        }
+      }
+    }
+  ]
+}
