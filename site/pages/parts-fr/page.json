@@ -484,7 +484,7 @@
                   "id": "parts-faq-h",
                   "type": "heading",
                   "props": {
-                    "text": "Questions fréquentes",
+                    "text": "Questions fréquentes.",
                     "headingLevel": 2,
                     "eyebrow": "FAQ du département des pièces"
                   }

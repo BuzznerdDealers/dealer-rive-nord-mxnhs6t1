@@ -63,8 +63,40 @@
 [data-bz-node="parts-cta-call"] a { color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px }
 
 /* Questions and answers at reading size. */
-[data-bz-node="parts-faq-list"] .bz-faq summary { font-size: calc(var(--text-body) * .95); padding-block: 4px }
-[data-bz-node="parts-faq-list"] .bz-faq__a { font-size: var(--text-body); line-height: 1.65; color: #d9d9d6 }
+/* Questions and answers: an open list ruled by hairlines, each question a bold uppercase line with a
+   plus on the right that becomes a minus when it is open. It is still the platform's <details>, so it
+   keeps keyboard support, the FAQPage markup and the open/close behaviour; only its look is set here. */
+[data-bz-node="parts-faq-list"] .bz-faqs { gap: 0; border-bottom: 1px solid rgba(255, 255, 255, .2) }
+[data-bz-node="parts-faq-list"] .bz-faq { background: none; border: 0; border-radius: 0; padding: 0; border-top: 1px solid rgba(255, 255, 255, .2) }
+[data-bz-node="parts-faq-list"] .bz-faq summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  padding: 28px 0; list-style: none; cursor: pointer;
+  font-size: calc(var(--text-body) * 1.25); font-weight: 700; line-height: 1.3; letter-spacing: .01em; text-transform: uppercase;
+}
+[data-bz-node="parts-faq-list"] .bz-faq summary::-webkit-details-marker { display: none }
+[data-bz-node="parts-faq-list"] .bz-faq summary::marker { content: "" }
+[data-bz-node="parts-faq-list"] .bz-faq summary::after {
+  content: ""; flex: none; width: 16px; height: 16px;
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 100% no-repeat;
+  transition: background-size .2s ease;
+}
+[data-bz-node="parts-faq-list"] .bz-faq[open] summary::after {
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 0 no-repeat;
+}
+[data-bz-node="parts-faq-list"] .bz-faq summary:hover { color: #fff }
+[data-bz-node="parts-faq-list"] .bz-faq summary:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 2px }
+[data-bz-node="parts-faq-list"] .bz-faq__a { max-width: 760px; margin: 0; padding: 0 0 28px; font-size: var(--text-body); line-height: 1.65; color: #d9d9d6 }
+@media (max-width: 640px) {
+  [data-bz-node="parts-faq-list"] .bz-faq summary { padding: 22px 0; font-size: calc(var(--text-body) * 1.1) }
+  [data-bz-node="parts-faq-list"] .bz-faq__a { padding-bottom: 22px }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-bz-node="parts-faq-list"] .bz-faq summary::after { transition: none }
+}
 
 /* "Demande d’information sur les pièces" is longer than the English heading; on a phone its longest
    word would not fit the panel at the global size and would be split mid-word. */
