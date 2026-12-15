@@ -1,0 +1,503 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "zem-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "zem-title",
+          "type": "heading",
+          "props": {
+            "text": "Série eMV™ – Zéro émission",
+            "headingLevel": 1,
+            "align": "center",
+            "eyebrow": "Série eMV™ d’International®"
+          }
+        },
+        {
+          "id": "zem-hero-p",
+          "type": "text",
+          "props": {
+            "text": "Une autonomie typique de 217 km, une accélération égale ou supérieure à celle du diesel et un entretien réduit par rapport au diesel, avec des solutions de recharge clés en main de l’équipe Zéro émission d’International®.",
+            "align": "center",
+            "width": "full"
+          }
+        },
+        {
+          "id": "zem-hero-btn",
+          "type": "buttons",
+          "props": {
+            "items": [
+              {
+                "ctaId": "request-emv-information-fr"
+              },
+              {
+                "ctaId": "see-emv-features-fr"
+              }
+            ],
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 190,
+          "paddingBottom": 56
+        },
+        "base": {
+          "minHeight": 460,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center"
+        }
+      }
+    },
+    {
+      "id": "zem-features",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "key-features",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "zem-features-row",
+          "type": "row",
+          "props": {
+            "gap": 7,
+            "align": "center",
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "zem-features-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "zem-features-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Caractéristiques principales de la série eMV™ d’International®.",
+                    "headingLevel": 2,
+                    "eyebrow": "Caractéristiques principales"
+                  }
+                },
+                {
+                  "id": "zem-features-list",
+                  "type": "check-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Autonomie typique : 217 km*"
+                      },
+                      {
+                        "text": "Puissance de pointe : 342 hp (batterie au phosphate de fer lithié (LFP) de 210 kWh)**"
+                      },
+                      {
+                        "text": "3 niveaux de freinage régénératif"
+                      },
+                      {
+                        "text": "Accélération égale ou supérieure à celle du diesel"
+                      },
+                      {
+                        "text": "Système de gestion thermique de la batterie (BTMS) utilisant du liquide de refroidissement rouge standard"
+                      },
+                      {
+                        "text": "Entretien réduit par rapport au diesel"
+                      },
+                      {
+                        "text": "Solutions de recharge clés en main offertes par l’équipe Zéro émission d’International®"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "zem-note1",
+                  "type": "text",
+                  "props": {
+                    "text": "*L’autonomie réelle dépend des conditions environnementales, du comportement de conduite, de la diminution des charges et de l’utilisation maximale du freinage régénératif, etc."
+                  }
+                },
+                {
+                  "id": "zem-note2",
+                  "type": "text",
+                  "props": {
+                    "text": "**Batterie de groupe motopropulseur de 210 kWh dont 12 % sont réservés à la protection de la charge de base. L’autonomie réelle dépend des conditions environnementales, du comportement de conduite, etc."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "zem-features-media",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "zem-features-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/zero-emission/emv-series-hero.webp",
+                      "alt": "Trois camions électriques de la série eMV d’International stationnés côte à côte : un camion de service blanc, un camion à benne rouge et un camion à caisse bleu.",
+                      "width": 1137,
+                      "height": 549
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zem-stats",
+          "type": "statBand",
+          "props": {
+            "headingLevel": 2,
+            "stats": [
+              {
+                "value": "217 km",
+                "label": "Autonomie typique*"
+              },
+              {
+                "value": "342 hp",
+                "label": "Puissance de pointe**"
+              },
+              {
+                "value": "3",
+                "label": "Niveaux de freinage régénératif"
+              }
+            ]
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "zem-jobs-head",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "applications"
+      },
+      "children": [
+        {
+          "id": "zem-jobs-head-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "zem-jobs-head-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "zem-jobs-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Mener le travail à bien.",
+                    "headingLevel": 2,
+                    "eyebrow": "La série eMV™ à l’œuvre"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zem-jobs",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "use-case-rows",
+        "values": {
+          "cases": [
+            {
+              "title": "Livraison",
+              "text": "Vous devez effectuer des livraisons locales? Vous pouvez compter sur la série eMV™ pour acheminer la marchandise du point A au point B et partout entre les deux. De plus, la série eMV™ peut avoir accès à certaines routes et zones urbaines où les camions diesel ne sont pas permis, ce qui ouvre encore plus d’occasions d’affaires.",
+              "image": {
+                "src": "/zero-emission/delivery.webp",
+                "alt": "Un camion à caisse de la série eMV d’International effectuant une livraison locale devant un restaurant, au crépuscule.",
+                "width": 1062,
+                "height": 444
+              }
+            },
+            {
+              "title": "Service",
+              "text": "Grâce à un système ePTO avancé offert à l’usine, une grande variété de carrosseries de service peuvent être installées. La puissance quasi silencieuse permet aux opérateurs dans une nacelle de communiquer facilement avec ceux au sol, ce qui améliore la sécurité et la productivité sur le chantier.",
+              "image": {
+                "src": "/zero-emission/service-body.webp",
+                "alt": "Un camion de service de la série eMV d’International avec une nacelle déployée près d’un bâtiment, entouré de cônes de signalisation.",
+                "width": 1062,
+                "height": 438
+              }
+            },
+            {
+              "title": "Aménagement paysager",
+              "text": "Les travaux d’aménagement paysager exigent le transport d’une grande variété d’outils et d’équipement, tout en laissant de la place pour l’enlèvement des branches, des feuilles et de tout ce qui doit partir. Un camion à ridelles est donc le choix privilégié. Le camion à ridelles de la série eMV™ peut faire tout ce que le travail exige, tout en circulant dans les quartiers et les municipalités sans émissions ni bruit.",
+              "image": {
+                "src": "/zero-emission/landscaping.webp",
+                "alt": "Un camion à ridelles de la série eMV d’International sur un chemin de gravier dans un centre de jardinage.",
+                "width": 1062,
+                "height": 441
+              }
+            },
+            {
+              "title": "Construction",
+              "text": "La construction exige à la fois du savoir-faire et de la capacité. Le camion à benne de la série eMV™ est prêt à se mettre au travail sur le chantier. Offrant toute la robustesse de la série MV diesel, la série eMV™ peut charger, transporter et décharger en silence et avec efficacité. Dans certains cas, la série eMV™ peut être en mesure de travailler dans des endroits où un camion diesel ne conviendrait pas, comme un parc urbain ou l’intérieur d’un centre des congrès.",
+              "image": {
+                "src": "/zero-emission/construction.webp",
+                "alt": "Un camion à benne rouge de la série eMV d’International sur un chantier, au coucher du soleil.",
+                "width": 1062,
+                "height": 441
+              }
+            },
+            {
+              "title": "Transport réfrigéré",
+              "text": "Équipé de la fonction ePower, le camion réfrigéré de la série eMV™ tire son énergie directement du bloc-batterie du véhicule, qui fournit l’électricité nécessaire pour maintenir la cargaison à une température optimale.",
+              "image": {
+                "src": "/zero-emission/refrigerated.webp",
+                "alt": "Un camion réfrigéré bleu de la série eMV d’International roulant sur un pont.",
+                "width": 1062,
+                "height": 441
+              }
+            }
+          ]
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "zem-brochure",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "image-gallery",
+        "values": {
+          "eyebrow": "Série eMV™",
+          "heading": "Brochure.",
+          "pictures": [
+            {
+              "image": {
+                "src": "/zero-emission/brochure-1.webp",
+                "alt": "Page de brochure de la série MV d’International montrant un camion réfrigéré bleu de la série eMV sur une route.",
+                "width": 315,
+                "height": 249
+              }
+            },
+            {
+              "image": {
+                "src": "/zero-emission/brochure-2.webp",
+                "alt": "Page de brochure de la série MV d’International montrant un camion rouge de la série eMV sur un site de gravier, avec un travailleur en veste de sécurité.",
+                "width": 315,
+                "height": 249
+              }
+            },
+            {
+              "image": {
+                "src": "/zero-emission/brochure-3.webp",
+                "alt": "Page de brochure de la série eMV d’International montrant un camion à nacelle blanc et un travailleur portant un casque et une veste de sécurité.",
+                "width": 318,
+                "height": 249
+              }
+            }
+          ]
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "zem-request",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "zero-emission-request"
+      },
+      "children": [
+        {
+          "id": "zem-request-form",
+          "type": "form",
+          "props": {
+            "formId": "zero-emission-information-request-fr",
+            "heading": "Demande d’information",
+            "headingLevel": 2,
+            "intro": "Vous avez une question ou souhaitez obtenir plus d’information sur nos produits ou nos services? Veuillez remplir le formulaire ci-dessous. Notre équipe vous répondra dès que possible. Les champs marqués d’un astérisque (*) sont obligatoires."
+          }
+        }
+      ]
+    },
+    {
+      "id": "zem-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "faq",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "zem-faq-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "zem-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "zem-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Questions fréquentes.",
+                    "headingLevel": 2,
+                    "eyebrow": "FAQ de la série eMV™"
+                  }
+                },
+                {
+                  "id": "zem-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "Quelle est l’autonomie typique de la série eMV d’International?",
+                          "a": "L’autonomie typique est de 217 km. L’autonomie réelle dépend des conditions environnementales, du comportement de conduite, de la diminution des charges et de l’utilisation maximale du freinage régénératif, etc."
+                        },
+                        {
+                          "q": "Quelle puissance offre la série eMV?",
+                          "a": "La puissance de pointe est de 342 hp, avec une batterie au phosphate de fer lithié (LFP) de 210 kWh. Pour l’option de batterie de groupe motopropulseur de 210 kWh, 12 % sont réservés à la protection de la charge de base. L’autonomie réelle dépend des conditions environnementales, du comportement de conduite, etc."
+                        },
+                        {
+                          "q": "La série eMV a-t-elle un freinage régénératif?",
+                          "a": "Oui. Elle offre 3 niveaux de freinage régénératif."
+                        },
+                        {
+                          "q": "Comment la série eMV accélère-t-elle par rapport à un camion diesel?",
+                          "a": "L’accélération est égale ou supérieure à celle du diesel."
+                        },
+                        {
+                          "q": "L’entretien est-il moindre que sur un camion diesel?",
+                          "a": "Oui. La série eMV demande moins d’entretien que le diesel. Son système de gestion thermique de la batterie (BTMS) utilise du liquide de refroidissement rouge standard."
+                        },
+                        {
+                          "q": "Des solutions de recharge sont-elles offertes?",
+                          "a": "Oui. Des solutions de recharge clés en main sont offertes par l’équipe Zéro émission d’International®."
+                        },
+                        {
+                          "q": "Quels travaux la série eMV peut-elle accomplir?",
+                          "a": "On la voit à l’œuvre en livraison, en service, en aménagement paysager, en construction et en transport réfrigéré. Un système ePTO offert à l’usine permet d’installer une grande variété de carrosseries de service, et la fonction ePower alimente une carrosserie réfrigérée directement à partir du bloc-batterie du véhicule."
+                        },
+                        {
+                          "q": "La série eMV peut-elle aller là où les camions diesel ne sont pas permis?",
+                          "a": "Elle peut avoir accès à certaines routes et zones urbaines où les camions diesel ne sont pas permis et, dans certains cas, travailler dans des endroits où un camion diesel ne conviendrait pas, comme un parc urbain ou l’intérieur d’un centre des congrès."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "zem-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "zem-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "zem-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "zem-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Demandez de l’information sur la série eMV™.",
+                    "headingLevel": 2,
+                    "eyebrow": "Zéro émission"
+                  }
+                },
+                {
+                  "id": "zem-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Envoyez-nous vos questions et notre équipe vous répondra dès que possible."
+                  }
+                },
+                {
+                  "id": "zem-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "request-emv-information-fr"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2a29"
+        }
+      }
+    }
+  ]
+}

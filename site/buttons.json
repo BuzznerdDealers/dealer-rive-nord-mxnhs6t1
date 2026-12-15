@@ -536,5 +536,23 @@
     "intent": "about",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "request-emv-information-fr",
+    "label": "Demander de l’information",
+    "url": "#zero-emission-request",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "see-emv-features-fr",
+    "label": "Voir les caractéristiques",
+    "url": "#key-features",
+    "style": "link",
+    "intent": "about",
+    "newTab": false,
+    "active": true
   }
 ]

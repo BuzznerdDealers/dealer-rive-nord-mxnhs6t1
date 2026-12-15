@@ -1,0 +1,100 @@
+/* Zero Emission page. Layout follows the Sun State zero-emission page; colours and type are the site's own tokens. */
+
+[data-bz-node="zem-hero"] { background: radial-gradient(ellipse 70% 120% at 50% 0%, #2a2a29 0%, #141414 70%) }
+[data-bz-node="zem-hero-p"] { max-width: 56ch; margin-inline: auto }
+
+/* Key features: the list beside the three-truck photograph on a framed panel, like the reference's intro. */
+[data-bz-node="zem-features-img"] .bz-container { padding: 0; max-width: none }
+[data-bz-node="zem-features-img"] img { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 12px 40px rgba(0, 0, 0, .45) }
+[data-bz-node="zem-features-list"] { margin-top: 20px }
+[data-bz-node="zem-note1"], [data-bz-node="zem-note2"] { margin-top: 16px }
+[data-bz-node="zem-note1"] p, [data-bz-node="zem-note2"] p { font-size: var(--text-small); line-height: 1.6; color: rgba(255, 255, 255, .72); margin: 0 }
+[data-bz-node="zem-note1"] { margin-top: 24px }
+
+/* Three proof points as dark tiles, taken from the key features above. */
+[data-bz-node="zem-stats"] { background: none; padding-block: 56px 0 }
+[data-bz-node="zem-stats"] .bz-container { padding: 0; max-width: none }
+[data-bz-node="zem-stats"] .bz-band { display: block }
+[data-bz-node="zem-stats"] .bz-band > div:empty { display: none }
+[data-bz-node="zem-stats"] .bz-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px }
+[data-bz-node="zem-stats"] .bz-stat { border: 0; background: #141414; padding: 32px 28px; border-radius: 3px }
+[data-bz-node="zem-stats"] .bz-stat__v { font-size: var(--text-h2); color: #fff }
+[data-bz-node="zem-stats"] .bz-stat__l { margin-top: 14px; font-size: var(--text-eyebrow); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 255, 255, .72); line-height: 1.5 }
+
+[data-bz-node="zem-jobs-head"] { padding-bottom: 0 }
+
+/* The request form is one wide panel: contact details on the left, comments on the right. */
+[data-bz-node="zem-request-form"] .bz-formblock { background: #2a2a29; padding: 56px 64px; border-radius: 3px }
+[data-bz-node="zem-request-form"] .bz-lede { max-width: 62ch; margin: 0 0 32px }
+[data-bz-node="zem-request-form"] .bz-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; row-gap: 14px; max-width: none; padding: 0; background: none; border: 0 }
+[data-bz-node="zem-request-form"] .bz-form__t { display: none }
+[data-bz-node="zem-request-form"] .bz-form > * { grid-column: 1 }
+[data-bz-node="zem-request-form"] .bz-field { width: auto; max-width: none; flex: none; min-width: 0 }
+[data-bz-node="zem-request-form"] .bz-field[data-bz-field="zir-comments"] { grid-column: 2; grid-row: 1 / span 4; display: flex; flex-direction: column }
+[data-bz-node="zem-request-form"] .bz-field[data-bz-field="zir-comments"] textarea { flex: 1; min-height: 150px; resize: vertical }
+[data-bz-node="zem-request-form"] .bz-field--consent { grid-column: 1 / -1; grid-row: 5; font-size: calc(var(--text-body) * .875); line-height: 1.5 }
+[data-bz-node="zem-request-form"] .bz-field--consent input[type="checkbox"] { width: 24px; height: 24px; flex: none }
+[data-bz-node="zem-request-form"] .bz-form > .bz-btn { grid-column: 1; grid-row: 6; align-self: end; min-height: 48px }
+[data-bz-node="zem-request-form"] .bz-form__status { grid-column: 1 / -1; grid-row: 7 }
+[data-bz-node="zem-request-form"] .bz-input { min-height: 48px; min-width: 0; max-width: 100% }
+
+[data-bz-node="zem-features-copy"], [data-bz-node="zem-features-media"] { min-width: 0 }
+/* A wide column gap times eleven gaps is wider than a phone: drop it when the columns stack. */
+@media (max-width: 640px) { [data-bz-node="zem-features-row"] { column-gap: 0; row-gap: 32px } }
+
+@media (max-width: 1100px) {
+  [data-bz-node="zem-stats"] .bz-stats { grid-template-columns: 1fr }
+}
+@media (max-width: 860px) {
+  [data-bz-node="zem-request-form"] .bz-formblock { padding: 32px 20px }
+  [data-bz-node="zem-request-form"] .bz-form { grid-template-columns: minmax(0, 1fr) }
+  [data-bz-node="zem-request-form"] .bz-form > *,
+  [data-bz-node="zem-request-form"] .bz-field--consent,
+  [data-bz-node="zem-request-form"] .bz-field[data-bz-field="zir-comments"],
+  [data-bz-node="zem-request-form"] .bz-form > .bz-btn,
+  [data-bz-node="zem-request-form"] .bz-form__status { grid-column: 1; grid-row: auto }
+}
+@media (max-width: 860px) {
+  /* "International®" is the longest word; keep it on one line in the narrower column rather than breaking it mid-word. */
+  [data-bz-node="zem-features-h"] h2 { font-size: 26px; line-height: 1.2 }
+}
+@media (max-width: 520px) {
+  [data-bz-node="zem-features-h"] h2 { font-size: 28px }
+  [data-bz-node="zem-cta-h"] h2 { font-size: 26px; line-height: 1.2 }
+  [data-bz-node="zem-request-form"] .bz-formblock h2 { font-size: 22px; line-height: 1.2 }
+}
+
+/* Questions and answers: an open list ruled by hairlines, each question a bold uppercase line with a
+   plus on the right that becomes a minus when it is open. It is still the platform's <details>, so it
+   keeps keyboard support, the FAQPage markup and the open/close behaviour; only its look is set here. */
+[data-bz-node="zem-faq-list"] .bz-faqs { gap: 0; border-bottom: 1px solid rgba(255, 255, 255, .2) }
+[data-bz-node="zem-faq-list"] .bz-faq { background: none; border: 0; border-radius: 0; padding: 0; border-top: 1px solid rgba(255, 255, 255, .2) }
+[data-bz-node="zem-faq-list"] .bz-faq summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  padding: 28px 0; list-style: none; cursor: pointer;
+  font-size: calc(var(--text-body) * 1.25); font-weight: 700; line-height: 1.3; letter-spacing: .01em; text-transform: uppercase;
+}
+[data-bz-node="zem-faq-list"] .bz-faq summary::-webkit-details-marker { display: none }
+[data-bz-node="zem-faq-list"] .bz-faq summary::marker { content: "" }
+[data-bz-node="zem-faq-list"] .bz-faq summary::after {
+  content: ""; flex: none; width: 16px; height: 16px;
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 100% no-repeat;
+  transition: background-size .2s ease;
+}
+[data-bz-node="zem-faq-list"] .bz-faq[open] summary::after {
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 0 no-repeat;
+}
+[data-bz-node="zem-faq-list"] .bz-faq summary:hover { color: #fff }
+[data-bz-node="zem-faq-list"] .bz-faq summary:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 2px }
+[data-bz-node="zem-faq-list"] .bz-faq__a { max-width: 760px; margin: 0; padding: 0 0 28px; font-size: var(--text-body); line-height: 1.65; color: #d9d9d6 }
+@media (max-width: 640px) {
+  [data-bz-node="zem-faq-list"] .bz-faq summary { padding: 22px 0; font-size: calc(var(--text-body) * 1.1) }
+  [data-bz-node="zem-faq-list"] .bz-faq__a { padding-bottom: 22px }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-bz-node="zem-faq-list"] .bz-faq summary::after { transition: none }
+}
