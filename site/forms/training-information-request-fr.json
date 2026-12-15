@@ -1,0 +1,54 @@
+{
+  "id": "training-information-request-fr",
+  "name": "Demande d’information sur la formation",
+  "status": "live",
+  "system": false,
+  "surfaces": [
+    "page"
+  ],
+  "intent": "request-info",
+  "submitLabel": "Envoyer",
+  "successMessage": "Merci. Notre équipe vous répondra dès que possible.",
+  "consent": {
+    "enabled": true,
+    "required": true,
+    "text": "J’accepte d’être contacté au sujet de cette demande par téléphone, par texto ou par courriel."
+  },
+  "fields": [
+    {
+      "id": "tir-name",
+      "type": "full_name",
+      "label": "Nom complet",
+      "required": true
+    },
+    {
+      "id": "tir-email",
+      "type": "email",
+      "label": "Courriel",
+      "required": true
+    },
+    {
+      "id": "tir-phone",
+      "type": "phone",
+      "label": "Téléphone",
+      "required": false
+    },
+    {
+      "id": "tir-comments",
+      "type": "paragraph",
+      "label": "Commentaires",
+      "required": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "tir-fr-default",
+      "name": "Comptoir du service (français)",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "service-advisor",
+      "scopeMode": "dynamic"
+    }
+  ]
+}

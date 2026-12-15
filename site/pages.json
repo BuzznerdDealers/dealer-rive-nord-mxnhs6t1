@@ -190,5 +190,25 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "centre-de-formation",
+    "title": "Centre de formation",
+    "description": "Formation des techniciens sur les camions International à notre centre de Dorval, avec un formateur accrédité Navistar : moteurs, électricité et diagnostic.",
+    "path": "/fr/centre-de-formation",
+    "out": "fr/centre-de-formation/index.html",
+    "dir": "training-centre-fr",
+    "group": "fr",
+    "status": "published",
+    "seo": {
+      "title": "Centre de formation pour camions International",
+      "ogImage": "/training/og-training.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]

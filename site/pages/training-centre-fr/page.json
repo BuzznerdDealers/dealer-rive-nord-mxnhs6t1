@@ -1,0 +1,444 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "trn-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "trn-title",
+          "type": "heading",
+          "props": {
+            "text": "Centre de formation",
+            "headingLevel": 1,
+            "align": "center",
+            "eyebrow": "International Rive-Nord"
+          }
+        },
+        {
+          "id": "trn-hero-p",
+          "type": "text",
+          "props": {
+            "text": "Avez-vous besoin de formation pour vos techniciens? Nous avons un centre de formation à notre succursale de service de Dorval, avec un formateur accrédité Navistar.",
+            "align": "center",
+            "width": "full"
+          }
+        },
+        {
+          "id": "trn-hero-btn",
+          "type": "buttons",
+          "props": {
+            "items": [
+              {
+                "ctaId": "request-training-fr"
+              }
+            ],
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 150,
+          "paddingBottom": 56
+        },
+        "base": {
+          "minHeight": 460,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center"
+        }
+      }
+    },
+    {
+      "id": "trn-offer",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "training"
+      },
+      "children": [
+        {
+          "id": "trn-offer-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "trn-offer-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "trn-offer-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/training/workshop.webp",
+                      "alt": "Le centre de formation de Dorval : un tracteur International bleu et un châssis de camion argenté avec des bancs de formation sur les moteurs et l’électricité, dans l’atelier.",
+                      "width": 1238,
+                      "height": 926
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "trn-offer-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "trn-offer-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Formation sur les produits International.",
+                    "headingLevel": 2,
+                    "eyebrow": "Ce que nous enseignons"
+                  }
+                },
+                {
+                  "id": "trn-offer-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Nous offrons de la formation sur les produits International :"
+                  }
+                },
+                {
+                  "id": "trn-offer-list",
+                  "type": "check-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Moteurs"
+                      },
+                      {
+                        "text": "Électricité"
+                      },
+                      {
+                        "text": "Tous les logiciels de diagnostic International"
+                      },
+                      {
+                        "text": "Traitement des gaz d’échappement"
+                      },
+                      {
+                        "text": "Système de climatisation"
+                      },
+                      {
+                        "text": "Et plus encore"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "trn-offer-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Nous pouvons vous offrir une formation sur mesure selon vos besoins."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trn-course",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "apprentices"
+      },
+      "children": [
+        {
+          "id": "trn-course-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "trn-course-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "trn-course-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Formation pour apprentis.",
+                    "headingLevel": 2,
+                    "eyebrow": "Cours de trois jours"
+                  }
+                },
+                {
+                  "id": "trn-course-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Nous avons mis sur pied un cours de formation de trois jours pour apprentis, qui comprend :"
+                  }
+                },
+                {
+                  "id": "trn-course-list",
+                  "type": "check-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Recherche d’information technique"
+                      },
+                      {
+                        "text": "Réglage des freins"
+                      },
+                      {
+                        "text": "Réglage de l’embrayage"
+                      },
+                      {
+                        "text": "Réglage de la sellette d’attelage"
+                      },
+                      {
+                        "text": "Notions de base en électricité"
+                      },
+                      {
+                        "text": "Diagnostic de base du système de démarrage et de charge"
+                      },
+                      {
+                        "text": "Et plus encore"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "trn-course-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Il est également possible de louer des salles de classe pour vos besoins de formation."
+                  }
+                },
+                {
+                  "id": "trn-course-p3",
+                  "type": "text",
+                  "props": {
+                    "text": "Pour plus d’information, communiquez avec notre formateur Michel Poissant au <a href=\"tel:+14384067894\">438 406-7894</a> ou <a href=\"#training-request\">remplissez le formulaire</a> ci-dessous."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "trn-course-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "trn-course-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/training/classroom.webp",
+                      "alt": "Une salle de classe avec des bureaux, des chaises de bureau orange et un écran mural à l’avant de la salle.",
+                      "width": 1238,
+                      "height": 928
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trn-request",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "training-request"
+      },
+      "children": [
+        {
+          "id": "trn-request-form",
+          "type": "form",
+          "props": {
+            "formId": "training-information-request-fr",
+            "heading": "Demande d’information sur la formation",
+            "headingLevel": 2,
+            "intro": "Vous avez une question sur notre formation ou souhaitez louer une salle de classe? Veuillez remplir le formulaire ci-dessous. Notre équipe vous répondra dès que possible. Les champs marqués d’un astérisque (*) sont obligatoires."
+          }
+        }
+      ]
+    },
+    {
+      "id": "trn-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "faq",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "trn-faq-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "trn-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "trn-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Questions fréquentes.",
+                    "headingLevel": 2,
+                    "eyebrow": "FAQ du centre de formation"
+                  }
+                },
+                {
+                  "id": "trn-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "Où se trouve le centre de formation?",
+                          "a": "Notre centre de formation est à notre succursale de service de Dorval, avec un formateur accrédité Navistar."
+                        },
+                        {
+                          "q": "Quelles formations offrez-vous?",
+                          "a": "Nous offrons de la formation sur les produits International : moteurs, électricité, tous les logiciels de diagnostic International, traitement des gaz d’échappement, système de climatisation et plus encore."
+                        },
+                        {
+                          "q": "La formation peut-elle être adaptée à mes besoins?",
+                          "a": "Oui. Nous pouvons vous offrir une formation sur mesure selon vos besoins."
+                        },
+                        {
+                          "q": "Y a-t-il un cours pour les apprentis?",
+                          "a": "Oui. Nous avons mis sur pied un cours de formation de trois jours pour apprentis, qui comprend la recherche d’information technique, le réglage des freins, le réglage de l’embrayage, le réglage de la sellette d’attelage, les notions de base en électricité, le diagnostic de base du système de démarrage et de charge, et plus encore."
+                        },
+                        {
+                          "q": "Puis-je louer une salle de classe pour ma propre formation?",
+                          "a": "Oui. Il est également possible de louer des salles de classe pour vos besoins de formation."
+                        },
+                        {
+                          "q": "Qui dois-je contacter pour plus d’information?",
+                          "a": "Vous pouvez joindre notre formateur Michel Poissant au 438 406-7894 ou remplir le formulaire de demande d’information de cette page."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "trn-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "trn-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "trn-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "trn-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Communiquez avec notre formateur.",
+                    "headingLevel": 2,
+                    "eyebrow": "Besoin de formation?"
+                  }
+                },
+                {
+                  "id": "trn-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Appelez Michel Poissant ou envoyez une demande d’information, et notre équipe vous répondra dès que possible."
+                  }
+                },
+                {
+                  "id": "trn-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "call-trainer-fr"
+                      },
+                      {
+                        "ctaId": "request-training-fr"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2a29"
+        }
+      }
+    }
+  ]
+}
