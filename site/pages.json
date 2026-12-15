@@ -112,5 +112,25 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "pieces",
+    "title": "Pièces",
+    "description": "Un vaste inventaire de pièces et d’accessoires de qualité chez International Rive-Nord, avec entretien et réparation. Commandez en ligne ou par téléphone.",
+    "path": "/fr/pieces",
+    "out": "fr/pieces/index.html",
+    "dir": "parts-fr",
+    "group": "fr",
+    "status": "published",
+    "seo": {
+      "title": "Pièces et accessoires de qualité",
+      "ogImage": "/parts/og-parts.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]

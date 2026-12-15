@@ -266,5 +266,41 @@
     "intent": "parts-enquiry",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "parts-catalogue-fr",
+    "label": "Parcourir le catalogue de pièces",
+    "url": "/store/parts",
+    "style": "link",
+    "intent": "browse-parts",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "request-part-fr",
+    "label": "Demander une pièce",
+    "url": "#parts-request",
+    "style": "link",
+    "intent": "parts-enquiry",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "explore-service-fr",
+    "label": "Découvrir le service",
+    "url": "/fr/#services",
+    "style": "link",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "contact-parts-fr",
+    "label": "Demander de l’information sur les pièces",
+    "url": "#parts-request",
+    "style": "primary",
+    "intent": "parts-enquiry",
+    "newTab": false,
+    "active": true
   }
 ]

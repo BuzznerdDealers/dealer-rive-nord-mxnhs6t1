@@ -1,11 +1,15 @@
 {
   "version": 2,
   "id": "home-fr",
-  "name": "Modèle d'accueil (en-tête sur la bannière) — français",
+  "name": "Modèle d’en-tête sur la bannière (accueil et pièces) — français",
   "conditions": [
     {
       "type": "page",
       "ref": "accueil"
+    },
+    {
+      "type": "page",
+      "ref": "pieces"
     }
   ],
   "css": "[data-bz-section=\"site-header\"]{position:absolute;top:0;left:0;right:0;z-index:60;background:linear-gradient(180deg,rgb(0 0 0 / 30%),rgb(0 0 0 / 0%))!important;border-bottom:0!important}\n[data-bz-section=\"site-header\"] [data-bz-node=\"hdr\"]{background:transparent!important}",

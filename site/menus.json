@@ -691,7 +691,7 @@
         {
           "id": "parts-fr",
           "label": "Pièces",
-          "type": "inventory",
+          "type": "page",
           "children": [
             {
               "id": "pt-shop-fr",
@@ -732,7 +732,7 @@
               ]
             }
           ],
-          "ref": "parts"
+          "ref": "pieces"
         },
         {
           "id": "service-fr",
