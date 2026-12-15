@@ -81,8 +81,8 @@
                 {
                   "id": "bf-s13",
                   "label": "S13 Integrated",
-                  "type": "url",
-                  "url": "/en/#contact"
+                  "type": "page",
+                  "ref": "s13-integrated-powertrain"
                 },
                 {
                   "id": "bf-power",
@@ -609,9 +609,9 @@
                 },
                 {
                   "id": "bf-s13-fr",
-                  "label": "S13 Integrated",
-                  "type": "url",
-                  "url": "/fr/#contact"
+                  "label": "S13 intégré",
+                  "type": "page",
+                  "ref": "s13-integrated-powertrain-fr"
                 },
                 {
                   "id": "bf-power-fr",
