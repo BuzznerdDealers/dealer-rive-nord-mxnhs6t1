@@ -230,5 +230,41 @@
     "intent": "about",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "parts-catalogue",
+    "label": "Browse the parts catalogue",
+    "url": "/store/parts",
+    "style": "link",
+    "intent": "browse-parts",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "request-part",
+    "label": "Request a part",
+    "url": "#parts-request",
+    "style": "link",
+    "intent": "parts-enquiry",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "explore-service",
+    "label": "Explore service",
+    "url": "/en/#services",
+    "style": "link",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "contact-parts",
+    "label": "Request parts information",
+    "url": "#parts-request",
+    "style": "primary",
+    "intent": "parts-enquiry",
+    "newTab": false,
+    "active": true
   }
 ]

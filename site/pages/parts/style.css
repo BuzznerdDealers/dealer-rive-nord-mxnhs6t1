@@ -49,3 +49,19 @@
   [data-bz-node="parts-order-p1"] a,
   [data-bz-node="parts-order-p2"] a { transition: none }
 }
+
+/* Photo rows: the picture fills its half of the row, like the reference. */
+[data-bz-node="parts-online-media"] img,
+[data-bz-node="parts-svc-media"] img { display: block; width: 100%; height: 100%; min-height: 360px; object-fit: cover }
+[data-bz-node="parts-online-media"] .bz-figure,
+[data-bz-node="parts-online-media"] .bz-block,
+[data-bz-node="parts-svc-media"] .bz-figure,
+[data-bz-node="parts-svc-media"] .bz-block { height: 100% }
+[data-bz-node="parts-online-media"],
+[data-bz-node="parts-svc-media"] { background: #2a2a29 }
+
+[data-bz-node="parts-cta-call"] a { color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px }
+
+/* Questions and answers at reading size. */
+[data-bz-node="parts-faq-list"] .bz-faq summary { font-size: calc(var(--text-body) * .95); padding-block: 4px }
+[data-bz-node="parts-faq-list"] .bz-faq__a { font-size: var(--text-body); line-height: 1.65; color: #d9d9d6 }
