@@ -441,8 +441,8 @@
         {
           "id": "fc-service",
           "label": "Service",
-          "type": "url",
-          "url": "/en/#services"
+          "type": "page",
+          "ref": "service"
         },
         {
           "id": "fc-financing",
@@ -958,8 +958,8 @@
         {
           "id": "fc-service-fr",
           "label": "Service",
-          "type": "url",
-          "url": "/fr/#services"
+          "type": "page",
+          "ref": "service-fr"
         },
         {
           "id": "fc-financing-fr",
