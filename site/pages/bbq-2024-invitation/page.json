@@ -52,17 +52,21 @@
         "mobile": {
           "paddingTop": 160,
           "paddingBottom": 56,
-          "minHeight": 0
+          "minHeight": 560
         },
         "base": {
-          "minHeight": 460,
+          "minHeight": 520,
           "paddingTop": 150,
           "paddingBottom": 72,
           "background": "#141414",
           "textAlign": "center",
           "display": "flex",
           "flexDirection": "column",
-          "justifyContent": "center"
+          "justifyContent": "center",
+          "backgroundImage": "/bbq-2024/bbq-banner.webp",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center 35%",
+          "backgroundRepeat": "no-repeat"
         }
       }
     },
@@ -83,7 +87,7 @@
               "src": "/bbq-2024/bbq-invitation-banner.webp",
               "alt": "Invitation banner for the S13 Integrated Powertrain Customer Experience: the S13 logo with the line “Shift what’s possible”, the International Rive-Nord Laval logo, the date July 30, 2024, and the Barbecue Diner logo.",
               "width": 2976,
-              "height": 771
+              "height": 795
             }
           }
         }
@@ -91,7 +95,8 @@
       "styles": {
         "base": {
           "background": "#141414",
-          "paddingBottom": 8
+          "paddingBottom": 8,
+          "paddingTop": 40
         }
       }
     },
@@ -228,13 +233,17 @@
         {
           "id": "bbq-confirm-row",
           "type": "row",
-          "props": {},
+          "props": {
+            "gap": 6,
+            "stackOn": "mobile",
+            "align": "center"
+          },
           "children": [
             {
               "id": "bbq-confirm-col",
               "type": "column",
               "props": {
-                "span": 9
+                "span": 7
               },
               "children": [
                 {
@@ -265,6 +274,27 @@
                   }
                 }
               ]
+            },
+            {
+              "id": "bbq-confirm-media",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "bbq-graphic-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/bbq-2024/bbq-s13-engine.webp",
+                      "alt": "The International S13 engine with its aftertreatment unit, shown on a white and orange background.",
+                      "width": 1815,
+                      "height": 726
+                    }
+                  }
+                }
+              ]
             }
           ]
         }
@@ -272,35 +302,6 @@
       "styles": {
         "base": {
           "background": "#2a2a29"
-        }
-      }
-    },
-    {
-      "id": "bbq-graphic",
-      "type": "section",
-      "props": {
-        "width": "boxed",
-        "paddingY": 0,
-        "background": "none"
-      },
-      "children": [
-        {
-          "id": "bbq-graphic-img",
-          "type": "image",
-          "props": {
-            "image": {
-              "src": "/bbq-2024/bbq-s13-engine.webp",
-              "alt": "The International S13 engine with its aftertreatment unit, shown on a white and orange background.",
-              "width": 2973,
-              "height": 738
-            }
-          }
-        }
-      ],
-      "styles": {
-        "base": {
-          "background": "#141414",
-          "paddingTop": 8
         }
       }
     },

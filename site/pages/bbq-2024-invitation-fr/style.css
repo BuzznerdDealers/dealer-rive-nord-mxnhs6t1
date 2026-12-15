@@ -2,11 +2,23 @@
 
 [data-bz-node="bbq-hero-p"] { max-width: 62ch; margin-inline: auto; line-height: 1.6 }
 
-/* The invitation graphic is the dealer's own artwork: shown whole, never cropped, on its own dark band. */
-[data-bz-node="bbq-invite-img"], [data-bz-node="bbq-graphic-img"] { padding: 0 }
-[data-bz-node="bbq-invite-img"] .bz-container, [data-bz-node="bbq-graphic-img"] .bz-container { padding: 0 24px; max-width: 1200px }
-[data-bz-node="bbq-invite-img"] .bz-figure, [data-bz-node="bbq-graphic-img"] .bz-figure { margin: 0 }
-[data-bz-node="bbq-invite-img"] img, [data-bz-node="bbq-graphic-img"] img { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 12px 40px rgba(0, 0, 0, .45) }
+/* Banner: the photo is set on the block (cover, centred) and a dark overlay sits between it and the text,
+   so the headline, summary and buttons stay readable (white text needs about 4.5:1). */
+[data-bz-node="bbq-hero"] { position: relative; isolation: isolate; background-color: #141414 }
+[data-bz-node="bbq-hero"]::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(rgb(20 20 20 / 62%), rgb(20 20 20 / 62%)) }
+
+/* The invitation graphic is the dealer's own artwork: shown whole on a dark band, with a hairline frame
+   so its black edge reads against the page. */
+[data-bz-node="bbq-invite-img"] { padding: 0 }
+[data-bz-node="bbq-invite-img"] .bz-container { padding: 0 24px; max-width: 1200px }
+[data-bz-node="bbq-invite-img"] .bz-figure { margin: 0 }
+[data-bz-node="bbq-invite-img"] img { display: block; width: 100%; height: auto; border-radius: 3px; outline: 1px solid rgba(255, 255, 255, .14); outline-offset: -1px; box-shadow: 0 12px 40px rgba(0, 0, 0, .45) }
+
+/* The engine artwork sits beside the RSVP wording. */
+[data-bz-node="bbq-confirm-media"] { min-width: 0 }
+[data-bz-node="bbq-confirm-media"] .bz-container { padding: 0; max-width: none }
+[data-bz-node="bbq-confirm-media"] .bz-figure { margin: 0 }
+[data-bz-node="bbq-confirm-media"] img { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 12px 40px rgba(0, 0, 0, .45) }
 
 /* Date, time and place as three dark tiles, taken from the invitation. */
 [data-bz-node="bbq-stats"] { background: none; padding-block: 0 }
@@ -38,8 +50,9 @@
 /* A wide column gap times eleven gaps is wider than a phone: drop it when the columns stack. */
 @media (max-width: 640px) {
   [data-bz-node="bbq-details-row"] { column-gap: 0; row-gap: 32px }
-  [data-bz-node="bbq-invite-img"] .bz-container, [data-bz-node="bbq-graphic-img"] .bz-container { padding: 0 }
-  [data-bz-node="bbq-invite-img"] img, [data-bz-node="bbq-graphic-img"] img { border-radius: 0; box-shadow: none }
+  [data-bz-node="bbq-invite-img"] .bz-container { padding: 0 }
+  [data-bz-node="bbq-invite-img"] img { border-radius: 0; box-shadow: none; outline: 0 }
+  [data-bz-node="bbq-confirm-row"] { column-gap: 0; row-gap: 32px }
   [data-bz-node="bbq-hero"] h1 { font-size: 34px; line-height: 1.1 }
 }
 @media (prefers-reduced-motion: reduce) {
