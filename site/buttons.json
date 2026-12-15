@@ -304,7 +304,7 @@
     "active": true
   },
   {
-    "id": "book-service",
+    "id": "book-service-appointment",
     "label": "Book your service appointment",
     "url": "#service-request",
     "style": "primary",
@@ -387,6 +387,96 @@
   {
     "id": "call-unit-2",
     "label": "Call 514-266-3161",
+    "url": "tel:+15142663161",
+    "style": "link",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "book-service-fr",
+    "label": "Réserver votre rendez-vous de service",
+    "url": "#service-request",
+    "style": "primary",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "request-service-fr",
+    "label": "Demander un service",
+    "url": "#service-request",
+    "style": "link",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "see-alignment-fr",
+    "label": "Voir les prix d’alignement",
+    "url": "#alignment",
+    "style": "link",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "road-emergency-fr",
+    "label": "Numéros d’urgence routière",
+    "url": "#emergency",
+    "style": "link",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "book-inspection-fr",
+    "label": "Réserver une vérification",
+    "url": "#service-request",
+    "style": "link",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "book-alignment-fr",
+    "label": "Réserver un alignement",
+    "url": "#service-request",
+    "style": "link",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "call-service-fr",
+    "label": "Appeler le 450-625-2415",
+    "url": "tel:+14506252415",
+    "style": "primary",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "call-service-link-fr",
+    "label": "Appeler le 450-625-2415",
+    "url": "tel:+14506252415",
+    "style": "link",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "call-unit-1-fr",
+    "label": "Appeler le 514-968-5859",
+    "url": "tel:+15149685859",
+    "style": "link",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "call-unit-2-fr",
+    "label": "Appeler le 514-266-3161",
     "url": "tel:+15142663161",
     "style": "link",
     "intent": "call-dealer",

@@ -1,0 +1,753 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "svc-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "svc-title",
+          "type": "heading",
+          "props": {
+            "text": "Service",
+            "headingLevel": 1,
+            "eyebrow": "International Rive-Nord",
+            "align": "center"
+          }
+        },
+        {
+          "id": "svc-hero-p",
+          "type": "text",
+          "props": {
+            "text": "Entretien courant, alignement des roues et assistance routière offerts par des techniciens spécialisés dans les camions et leur exploitation.",
+            "align": "center",
+            "width": "full"
+          }
+        },
+        {
+          "id": "svc-hero-btn",
+          "type": "buttons",
+          "props": {
+            "items": [
+              {
+                "ctaId": "book-service-fr"
+              }
+            ],
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 150,
+          "paddingBottom": 56
+        },
+        "base": {
+          "minHeight": 460,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center"
+        }
+      }
+    },
+    {
+      "id": "svc-intro",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "svc-intro-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "svc-intro-col",
+              "type": "column",
+              "props": {
+                "span": 8
+              },
+              "children": [
+                {
+                  "id": "svc-intro-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Besoin d’une réparation pour votre camion? Les experts d’International Rive-Nord sont là pour vous offrir un service exceptionnel. Spécialistes des camions et de leur exploitation, nos techniciens peuvent assurer l’entretien courant et toutes les réparations dont votre véhicule a besoin."
+                  }
+                },
+                {
+                  "id": "svc-intro-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Nouveau service chez International Rive-Nord – concessionnaire de Laval. Nous offrons maintenant des <a href=\"#alignment\">services d’alignement des roues</a> directement sur place. Réservez votre rendez-vous dès aujourd’hui et profitez de nos <a href=\"#alignment\">promotions exclusives</a>, offertes pour une durée limitée."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "svc-stats",
+          "type": "statBand",
+          "props": {
+            "headingLevel": 2,
+            "stats": [
+              {
+                "value": "24 h",
+                "label": "Urgence routière, région métropolitaine et Nord"
+              },
+              {
+                "value": "2",
+                "label": "Unités de service pour l’assistance routière"
+              },
+              {
+                "value": "SAAQ",
+                "label": "Mandataire pour les vérifications obligatoires de véhicules"
+              }
+            ]
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "svc-offer",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "svc-offer-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "svc-offer-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "svc-offer-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Un service qui garde votre camion sur la route.",
+                    "headingLevel": 2,
+                    "eyebrow": "Nos services"
+                  }
+                },
+                {
+                  "id": "svc-offer-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Nos techniciens assurent l’entretien courant et toutes les réparations dont vous avez besoin, en plus de l’alignement des roues sur place, de l’assistance routière et des vérifications obligatoires de la SAAQ."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "svc-offer-grid",
+          "type": "serviceGrid",
+          "props": {
+            "headingLevel": 2,
+            "items": [
+              {
+                "label": "Entretien et réparations",
+                "desc": "L’entretien courant et toutes les réparations dont vous avez besoin, effectués par des techniciens spécialisés dans les camions et leur exploitation.",
+                "cta": {
+                  "ctaId": "request-service-fr"
+                }
+              },
+              {
+                "label": "Alignement de véhicules lourds",
+                "desc": "Alignement des roues sur place avec l’équipement Hunter HawkEye Elite, conçu pour les camions lourds.",
+                "cta": {
+                  "ctaId": "see-alignment-fr"
+                }
+              },
+              {
+                "label": "Urgence routière 24 heures",
+                "desc": "Assistance routière et remorquage dans la région métropolitaine et le Nord, avec des unités de service que vous pouvez joindre directement.",
+                "cta": {
+                  "ctaId": "road-emergency-fr"
+                }
+              },
+              {
+                "label": "Vérification SAAQ",
+                "desc": "La vérification périodique obligatoire de vos camions, avec les réparations nécessaires effectuées si vous le souhaitez.",
+                "cta": {
+                  "ctaId": "book-inspection-fr"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "svc-align",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "alignment"
+      },
+      "children": [
+        {
+          "id": "svc-align-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "svc-align-media",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "svc-align-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/service/alignment-promotion.webp",
+                      "alt": "Dépliant de promotion sur l’alignement de véhicules lourds, en anglais : un service de précision chez International Rive-Nord avec l’équipement Hunter HawkEye Elite, les avantages d’un bon alignement, une inspection gratuite de la direction et de la suspension à l’achat d’un alignement, et une liste de prix de 65 $ à 359 $.",
+                      "width": 832,
+                      "height": 1064
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "svc-align-copy",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "svc-align-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Alignement de véhicules lourds.",
+                    "headingLevel": 2,
+                    "eyebrow": "Alignement des roues"
+                  }
+                },
+                {
+                  "id": "svc-align-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "L’alignement des roues, aussi appelé réglage du parallélisme, assure que les pneus touchent la route selon le bon angle. Un bon alignement permet au camion de rouler droit, sans tirer d’un côté, et offre une conduite stable et sécuritaire."
+                  }
+                },
+                {
+                  "id": "svc-align-h2",
+                  "type": "heading",
+                  "props": {
+                    "text": "Avantages d’un bon alignement",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "svc-align-benefits",
+                  "type": "check-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Prolonge la durée de vie des pneus"
+                      },
+                      {
+                        "text": "Réduit la consommation de carburant"
+                      },
+                      {
+                        "text": "Améliore la stabilité et le confort"
+                      },
+                      {
+                        "text": "Protège la direction et la suspension"
+                      },
+                      {
+                        "text": "Augmente la sécurité"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "svc-align-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Chez International Rive-Nord, nos techniciens utilisent l’équipement Hunter HawkEye Elite, spécialement conçu pour les camions lourds. Cette technologie permet d’ajuster chaque essieu avec une précision millimétrique, selon les normes de fabrication d’International. Résultat : un alignement rapide, précis et durable."
+                  }
+                },
+                {
+                  "id": "svc-align-h3",
+                  "type": "heading",
+                  "props": {
+                    "text": "Quand faire aligner vos roues?",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "svc-align-p3",
+                  "type": "text",
+                  "props": {
+                    "text": "Nous recommandons de vérifier votre alignement après les 20 000 premiers kilomètres, ou au printemps, lorsque les routes ont été endommagées par l’hiver."
+                  }
+                },
+                {
+                  "id": "svc-align-h4",
+                  "type": "heading",
+                  "props": {
+                    "text": "Promotion en cours",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "svc-align-p4",
+                  "type": "text",
+                  "props": {
+                    "text": "À l’achat d’un service d’alignement, nous vous offrons une inspection gratuite de la direction et de la suspension."
+                  }
+                },
+                {
+                  "id": "svc-prices",
+                  "type": "price-table",
+                  "props": {
+                    "caption": "Prix des alignements",
+                    "serviceLabel": "Service",
+                    "priceLabel": "Prix",
+                    "items": [
+                      {
+                        "service": "Inspection de la direction et de la suspension",
+                        "price": "99 $"
+                      },
+                      {
+                        "service": "Alignement avant",
+                        "price": "199 $"
+                      },
+                      {
+                        "service": "Alignement tandem",
+                        "price": "199 $"
+                      },
+                      {
+                        "service": "Alignement complet",
+                        "price": "310 $"
+                      },
+                      {
+                        "service": "Alignement 12 roues",
+                        "price": "359 $"
+                      },
+                      {
+                        "service": "Centrage du volant",
+                        "price": "65 $"
+                      },
+                      {
+                        "service": "Correction de l’angle de chasse",
+                        "price": "95 $"
+                      },
+                      {
+                        "service": "Cale de chasse",
+                        "price": "69 $"
+                      },
+                      {
+                        "service": "Réglage de la butée de suspension",
+                        "price": "79 $"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "svc-align-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "book-alignment-fr"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "svc-emergency",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "emergency",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "svc-emergency-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "svc-emergency-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "svc-emergency-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Urgence routière 24 heures.",
+                    "headingLevel": 2,
+                    "eyebrow": "Urgence routière"
+                  }
+                },
+                {
+                  "id": "svc-emergency-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Région métropolitaine et Nord. Pour toute urgence sur la route, communiquez avec l’un de nos professionnels et bénéficiez d’une assistance routière ou d’un remorquage. En dehors des heures d’ouverture, appelez directement l’une de nos unités de service."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "svc-emergency-grid",
+          "type": "serviceGrid",
+          "props": {
+            "headingLevel": 2,
+            "items": [
+              {
+                "label": "Assistance routière et remorquage",
+                "desc": "Appelez notre équipe au 450-625-2415 pour une assistance routière ou un remorquage.",
+                "cta": {
+                  "ctaId": "call-service-link-fr"
+                }
+              },
+              {
+                "label": "Unité de service no 1",
+                "desc": "Antoine est à votre service. 514-968-5859",
+                "cta": {
+                  "ctaId": "call-unit-1-fr"
+                }
+              },
+              {
+                "label": "Unité de service no 2",
+                "desc": "Olivier est à votre service. 514-266-3161",
+                "cta": {
+                  "ctaId": "call-unit-2-fr"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "svc-saaq",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "inspection"
+      },
+      "children": [
+        {
+          "id": "svc-saaq-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "svc-saaq-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "svc-saaq-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/service/saaq-mandataire.webp",
+                      "alt": "Mandataire de la Société de l’assurance automobile du Québec (SAAQ) : vérification de véhicules routiers",
+                      "width": 1312,
+                      "height": 392
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "svc-saaq-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "svc-saaq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Mandataire de la SAAQ.",
+                    "headingLevel": 2,
+                    "eyebrow": "Vérification obligatoire"
+                  }
+                },
+                {
+                  "id": "svc-saaq-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "À titre de mandataire de la Société de l’assurance automobile du Québec (SAAQ), nous offrons un service de vérification pour la vérification périodique obligatoire de vos camions, et nous pouvons effectuer les réparations nécessaires si vous le souhaitez."
+                  }
+                },
+                {
+                  "id": "svc-saaq-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Communiquez avec nous pour prendre rendez-vous. Il nous fera plaisir de vous aider!"
+                  }
+                },
+                {
+                  "id": "svc-saaq-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "book-inspection-fr"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "svc-request",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "service-request"
+      },
+      "children": [
+        {
+          "id": "svc-request-form",
+          "type": "form",
+          "props": {
+            "formId": "service-information-request-fr",
+            "heading": "Demande d’information sur le service",
+            "headingLevel": 2,
+            "intro": "Vous avez une question ou souhaitez obtenir plus d’information sur nos produits ou nos services? Veuillez remplir le formulaire ci-dessous. Notre équipe vous répondra dès que possible. Les champs marqués d’un astérisque (*) sont obligatoires."
+          }
+        }
+      ]
+    },
+    {
+      "id": "svc-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "faq",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "svc-faq-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "svc-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "svc-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Questions fréquentes.",
+                    "headingLevel": 2,
+                    "eyebrow": "FAQ du département de service"
+                  }
+                },
+                {
+                  "id": "svc-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "Offrez-vous l’alignement des roues pour les camions lourds?",
+                          "a": "Oui. Nos techniciens utilisent l’équipement Hunter HawkEye Elite, spécialement conçu pour les camions lourds, pour ajuster chaque essieu avec une précision millimétrique selon les normes de fabrication d’International. Le résultat est un alignement rapide, précis et durable."
+                        },
+                        {
+                          "q": "Combien coûte un alignement des roues?",
+                          "a": "Un alignement avant ou tandem coûte 199 $, un alignement complet 310 $, un alignement 12 roues 359 $ et un centrage du volant 65 $. La liste complète des prix se trouve dans la section sur l’alignement de cette page."
+                        },
+                        {
+                          "q": "Quand dois-je faire vérifier mon alignement?",
+                          "a": "Nous recommandons de vérifier votre alignement après les 20 000 premiers kilomètres, ou au printemps, lorsque les routes ont été endommagées par l’hiver."
+                        },
+                        {
+                          "q": "Y a-t-il une promotion en cours sur les alignements?",
+                          "a": "Oui. À l’achat d’un service d’alignement, nous vous offrons une inspection gratuite de la direction et de la suspension. Nos promotions sont offertes pour une durée limitée."
+                        },
+                        {
+                          "q": "Que faire si mon camion tombe en panne sur la route?",
+                          "a": "Appelez-nous au 450-625-2415 pour une assistance routière ou un remorquage dans la région métropolitaine et le Nord. En dehors des heures d’ouverture, appelez directement une unité de service : Antoine au 514-968-5859 ou Olivier au 514-266-3161."
+                        },
+                        {
+                          "q": "Pouvez-vous effectuer la vérification obligatoire de la SAAQ?",
+                          "a": "Oui. À titre de mandataire de la SAAQ, nous offrons un service de vérification pour la vérification périodique obligatoire de vos camions, et nous pouvons effectuer les réparations nécessaires si vous le souhaitez. Communiquez avec nous pour prendre rendez-vous."
+                        },
+                        {
+                          "q": "Comment prendre un rendez-vous de service?",
+                          "a": "Remplissez le formulaire de demande de cette page, en indiquant jusqu’à deux dates qui vous conviennent, ou appelez-nous au 450-625-2415. Notre équipe vous répondra dès que possible."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "svc-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "svc-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "svc-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "svc-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Communiquez avec notre département de service.",
+                    "headingLevel": 2,
+                    "eyebrow": "Besoin d’aide?"
+                  }
+                },
+                {
+                  "id": "svc-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Appelez-nous ou envoyez une demande de rendez-vous, et notre équipe vous répondra dès que possible."
+                  }
+                },
+                {
+                  "id": "svc-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "call-service-fr"
+                      },
+                      {
+                        "ctaId": "book-service-fr"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2a29"
+        }
+      }
+    }
+  ]
+}

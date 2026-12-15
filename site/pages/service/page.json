@@ -35,7 +35,7 @@
           "props": {
             "items": [
               {
-                "ctaId": "book-service"
+                "ctaId": "book-service-appointment"
               }
             ],
             "align": "center"
@@ -733,7 +733,7 @@
                         "ctaId": "call-service"
                       },
                       {
-                        "ctaId": "book-service"
+                        "ctaId": "book-service-appointment"
                       }
                     ]
                   }
