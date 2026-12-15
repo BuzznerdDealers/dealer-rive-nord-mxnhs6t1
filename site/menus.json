@@ -319,8 +319,8 @@
                 {
                   "id": "ab-contact",
                   "label": "Contact Us",
-                  "type": "url",
-                  "url": "/en/#contact"
+                  "type": "page",
+                  "ref": "contact-us"
                 }
               ]
             }
@@ -476,9 +476,9 @@
         },
         {
           "id": "fc-contact",
-          "label": "Contact",
-          "type": "url",
-          "url": "/contact"
+          "label": "Contact Us",
+          "type": "page",
+          "ref": "contact-us"
         }
       ]
     },
@@ -854,8 +854,8 @@
                 {
                   "id": "ab-contact-fr",
                   "label": "Nous joindre",
-                  "type": "url",
-                  "url": "/fr/#contact"
+                  "type": "page",
+                  "ref": "contact-us-fr"
                 }
               ]
             }
@@ -1011,9 +1011,9 @@
         },
         {
           "id": "fc-contact-fr",
-          "label": "Contact",
-          "type": "url",
-          "url": "/contact"
+          "label": "Nous joindre",
+          "type": "page",
+          "ref": "contact-us-fr"
         }
       ]
     },
