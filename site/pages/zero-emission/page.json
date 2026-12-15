@@ -9,6 +9,26 @@
         "paddingY": 0,
         "align": "center"
       },
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 150,
+          "paddingBottom": 56
+        },
+        "base": {
+          "minHeight": 460,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/50/emv-image-titre.jpg"
+        }
+      },
       "children": [
         {
           "id": "zem-title",
@@ -44,26 +64,7 @@
             "align": "center"
           }
         }
-      ],
-      "styles": {
-        "tablet": {
-          "paddingTop": 120
-        },
-        "mobile": {
-          "paddingTop": 150,
-          "paddingBottom": 56
-        },
-        "base": {
-          "minHeight": 460,
-          "paddingTop": 150,
-          "paddingBottom": 72,
-          "background": "#141414",
-          "textAlign": "center",
-          "display": "flex",
-          "flexDirection": "column",
-          "justifyContent": "center"
-        }
-      }
+      ]
     },
     {
       "id": "zem-features",
@@ -73,6 +74,11 @@
         "paddingY": 8,
         "anchor": "key-features",
         "background": "none"
+      },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
       },
       "children": [
         {
@@ -191,12 +197,7 @@
             ]
           }
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#21211f"
-        }
-      }
+      ]
     },
     {
       "id": "zem-jobs-head",
@@ -364,6 +365,11 @@
         "anchor": "faq",
         "background": "none"
       },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      },
       "children": [
         {
           "id": "zem-faq-row",
@@ -426,6 +432,9 @@
                           "a": "It may be able to access certain roads and urban areas where diesel trucks are not permitted, and in some cases operate in places a diesel truck may not be appropriate, like a city park or inside a convention center."
                         }
                       ]
+                    },
+                    "snapshot": {
+                      "items": []
                     }
                   }
                 }
@@ -433,12 +442,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#21211f"
-        }
-      }
+      ]
     },
     {
       "id": "zem-cta",
@@ -447,6 +451,11 @@
         "width": "boxed",
         "paddingY": 8,
         "background": "none"
+      },
+      "styles": {
+        "base": {
+          "background": "#2a2a29"
+        }
       },
       "children": [
         {
@@ -492,12 +501,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#2a2a29"
-        }
-      }
+      ]
     }
   ]
 }
