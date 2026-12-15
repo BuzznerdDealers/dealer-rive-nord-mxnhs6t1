@@ -1,0 +1,610 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "s13-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "s13-title",
+          "type": "heading",
+          "props": {
+            "text": "International® S13 Integrated Powertrain",
+            "headingLevel": 1,
+            "align": "center",
+            "eyebrow": "International® S13"
+          }
+        },
+        {
+          "id": "s13-hero-p",
+          "type": "text",
+          "props": {
+            "text": "The S13 Engine, T14 Transmission and Dual Stage Aftertreatment system designed to work as one: simple, easy-to-service and delivering stellar performance with superior operating economy.",
+            "align": "center",
+            "width": "full"
+          }
+        },
+        {
+          "id": "s13-hero-btn",
+          "type": "buttons",
+          "props": {
+            "items": [
+              {
+                "ctaId": "request-s13-information"
+              },
+              {
+                "ctaId": "see-s13-specs"
+              }
+            ],
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 170,
+          "paddingBottom": 56,
+          "minHeight": 560
+        },
+        "base": {
+          "minHeight": 520,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "/s13/s13-banner.webp",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center 35%",
+          "backgroundRepeat": "no-repeat"
+        }
+      }
+    },
+    {
+      "id": "s13-intro",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "s13-intro-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "s13-intro-col",
+              "type": "column",
+              "props": {
+                "span": 8
+              },
+              "children": [
+                {
+                  "id": "s13-intro-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "A clean sheet of paper and decades of experience.",
+                    "headingLevel": 2,
+                    "eyebrow": "Engineered as one"
+                  }
+                },
+                {
+                  "id": "s13-intro-p",
+                  "type": "text",
+                  "props": {
+                    "text": "That’s what the engineering team started with when they began work on the International® S13 Integrated Powertrain. And this wasn’t just any team. This was a dream team of engineers located literally all over the world. Thanks to this spirit of collaboration between partner companies, the team was able to shift what’s possible and rethink, redesign and reinvent what an integrated powertrain can be. The result is the S13 Engine, T14 Transmission and Dual Stage Aftertreatment system designed to work as one that’s simple, easy-to-service and delivers stellar performance with superior operating economy."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s13-stats",
+          "type": "statBand",
+          "props": {
+            "headingLevel": 2,
+            "stats": [
+              {
+                "value": "Up to 15%",
+                "label": "More fuel efficient*"
+              },
+              {
+                "value": "14-speed",
+                "label": "T14 transmission"
+              },
+              {
+                "value": "1000 bar",
+                "label": "High-pressure fuel system"
+              }
+            ]
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "s13-fuel",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "s13-fuel-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "s13-fuel-col",
+              "type": "column",
+              "props": {
+                "span": 8
+              },
+              "children": [
+                {
+                  "id": "s13-fuel-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Up to 15% more fuel efficient*",
+                    "headingLevel": 2,
+                    "eyebrow": "Designed with fleets in mind"
+                  }
+                },
+                {
+                  "id": "s13-fuel-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "The International S13 Integrated Powertrain was designed with fleets in mind. Not only can fleets benefit from exceptional fuel economy but they also get extended service intervals to keep their equipment on the road, plus the largest service network in the industry for convenient access to white-glove treatment from ASE-Certified technicians."
+                  }
+                },
+                {
+                  "id": "s13-fuel-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Fleets can even order (if desired) the International Integrated Powertrain with a single, or dual PTO option installed directly at the factory."
+                  }
+                },
+                {
+                  "id": "s13-fuel-p3",
+                  "type": "text",
+                  "props": {
+                    "text": "The powertrain is also designed to work seamlessly with OnCommand® Connection Advanced Remote Diagnostics, which has helped some fleets reduce vehicle failures requiring a tow by up to 80%."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13-specs",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "specifications",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "s13-specs-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "s13-specs-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "s13-specs-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Powertrain specifications.",
+                    "headingLevel": 2,
+                    "eyebrow": "S13 engine and T14 transmission"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s13-specs-row",
+          "type": "row",
+          "props": {
+            "gap": 7,
+            "align": "start",
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "s13-specs-media",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "s13-specs-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/s13/s13-powertrain-diagram.webp",
+                      "alt": "Annotated diagram of the International S13 engine and T14 transmission, labelling the high-pressure fuel system, T14 transmission, 6-blade fan, oil filter, water pump, fuel filter, oil pan and air compressors. The same details are listed in the table.",
+                      "width": 1599,
+                      "height": 918
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "s13-specs-table",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "s13-specs-widget",
+                  "type": "spec-table",
+                  "props": {
+                    "caption": "What is in the diagram",
+                    "termLabel": "Component",
+                    "detailLabel": "Details",
+                    "rows": [
+                      {
+                        "term": "High-pressure fuel system",
+                        "detail": "Improved efficiency with less parasitic loss; 1000 bar"
+                      },
+                      {
+                        "term": "T14 transmission",
+                        "detail": "14-speed single countershaft geartrain transmission with a 26.7 overall ratio, designed for slow speed maneuverability as well as performance at highway speeds; electronic clutch actuator for smooth starting and fast shifting"
+                      },
+                      {
+                        "term": "6-blade fan",
+                        "detail": "Converted from a 10-blade to a 6-blade for additional efficiency improvement"
+                      },
+                      {
+                        "term": "Water pump",
+                        "detail": "Low displacement, low parasitic losses"
+                      },
+                      {
+                        "term": "Fuel filter",
+                        "detail": "Offered with industry leading systems"
+                      },
+                      {
+                        "term": "Oil pan",
+                        "detail": "Aluminum pan provides corrosion protection"
+                      },
+                      {
+                        "term": "Air compressors",
+                        "detail": "Single cylinder (iron); two cylinder (aluminum); two cylinder clutched (aluminum)"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "s13-demo",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "demonstrators"
+      },
+      "children": [
+        {
+          "id": "s13-demo-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "s13-demo-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "s13-demo-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "S13 demonstrators available at International Rive-Nord!",
+                    "headingLevel": 2,
+                    "eyebrow": "Try one today"
+                  }
+                },
+                {
+                  "id": "s13-demo-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Try one of our demonstrators with the new integrated S13 powertrain today by contacting our sales team:"
+                  }
+                },
+                {
+                  "id": "s13-demo-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "<strong>Telephone:</strong> <a href=\"tel:+14506252415\">450-625-2415</a><br><strong>Email:</strong> <a href=\"mailto:ventes@inter-rivenord.com\">ventes@inter-rivenord.com</a>"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "s13-demo-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "s13-demo-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/s13/s13-demonstrator.webp",
+                      "alt": "A white International truck with the S13 badge on the sleeper and “Démonstrateur” lettering on the door, parked in front of the International Rive-Nord dealership.",
+                      "width": 1677,
+                      "height": 1254
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13-brochures",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "brochure-gallery",
+        "values": {
+          "eyebrow": "S13 Integrated Powertrain",
+          "heading": "Brochures.",
+          "brochures": [
+            {
+              "label": "Série RH et LT",
+              "image": {
+                "src": "/s13/brochure-rh-lt.webp",
+                "alt": "Brochure cover: International S13 Integrated Powertrain for the International LT Series and RH Series, showing a close-up of the engine.",
+                "width": 489,
+                "height": 378
+              }
+            },
+            {
+              "label": "Série HX",
+              "image": {
+                "src": "/s13/brochure-hx.webp",
+                "alt": "Brochure cover: International S13 Integrated Powertrain for the International HX Series, showing the engine from above.",
+                "width": 489,
+                "height": 381
+              }
+            },
+            {
+              "label": "S13",
+              "image": {
+                "src": "/s13/brochure-s13.webp",
+                "alt": "Brochure cover: International S13 Integrated Powertrain, showing the top of the engine.",
+                "width": 489,
+                "height": 381
+              }
+            }
+          ]
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "s13-request",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "s13-request"
+      },
+      "children": [
+        {
+          "id": "s13-request-form",
+          "type": "form",
+          "props": {
+            "formId": "s13-information-request",
+            "heading": "Information request",
+            "headingLevel": 2,
+            "intro": "Do you have a question or do you want further information about our products or services? Please fill in the form below. Our team will answer you as soon as possible. Fields marked with an asterisk (*) are required."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s13-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "faq",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "s13-faq-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "s13-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "s13-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Common questions.",
+                    "headingLevel": 2,
+                    "eyebrow": "S13 Integrated Powertrain FAQ"
+                  }
+                },
+                {
+                  "id": "s13-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "What is the International S13 Integrated Powertrain?",
+                          "a": "It is the S13 Engine, T14 Transmission and Dual Stage Aftertreatment system designed to work as one that is simple, easy-to-service and delivers stellar performance with superior operating economy."
+                        },
+                        {
+                          "q": "How much more fuel efficient is it?",
+                          "a": "The page states up to 15% more fuel efficient*. Fleets also get extended service intervals to keep their equipment on the road."
+                        },
+                        {
+                          "q": "What does the T14 transmission offer?",
+                          "a": "It is a 14-speed single countershaft geartrain transmission with a 26.7 overall ratio, designed for slow speed maneuverability as well as performance at highway speeds. An electronic clutch actuator provides smooth starting and fast shifting."
+                        },
+                        {
+                          "q": "What is the fuel system pressure?",
+                          "a": "The high-pressure fuel system runs at 1000 bar, with improved efficiency and less parasitic loss."
+                        },
+                        {
+                          "q": "Can I order a PTO with the powertrain?",
+                          "a": "Yes, if desired. Fleets can order the International Integrated Powertrain with a single, or dual PTO option installed directly at the factory."
+                        },
+                        {
+                          "q": "Who services the S13 Integrated Powertrain?",
+                          "a": "Fleets get the largest service network in the industry, for convenient access to white-glove treatment from ASE-Certified technicians."
+                        },
+                        {
+                          "q": "What does OnCommand® Connection do?",
+                          "a": "The powertrain is designed to work seamlessly with OnCommand® Connection Advanced Remote Diagnostics, which has helped some fleets reduce vehicle failures requiring a tow by up to 80%."
+                        },
+                        {
+                          "q": "How can I try an S13 demonstrator?",
+                          "a": "Contact our sales team at 450-625-2415 or ventes@inter-rivenord.com to try one of our demonstrators with the new integrated S13 powertrain."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "s13-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "s13-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "s13-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "s13-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Try an S13 powertrain today.",
+                    "headingLevel": 2,
+                    "eyebrow": "S13 demonstrators"
+                  }
+                },
+                {
+                  "id": "s13-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Contact our sales team to try one of our demonstrators with the new integrated S13 powertrain."
+                  }
+                },
+                {
+                  "id": "s13-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "call-sales-s13"
+                      },
+                      {
+                        "ctaId": "request-s13-information"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2a29"
+        }
+      }
+    }
+  ]
+}

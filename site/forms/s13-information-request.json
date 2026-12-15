@@ -1,0 +1,71 @@
+{
+  "id": "s13-information-request",
+  "name": "Information request on the S13 Integrated Powertrain",
+  "status": "live",
+  "system": false,
+  "surfaces": [
+    "page"
+  ],
+  "intent": "request-info",
+  "submitLabel": "Submit",
+  "successMessage": "Thank you. Our team will answer you as soon as possible.",
+  "consent": {
+    "enabled": true,
+    "required": true,
+    "text": "I agree to be contacted about this enquiry by phone, text or email."
+  },
+  "fields": [
+    {
+      "id": "s13f-branch",
+      "name": "branch",
+      "type": "dropdown",
+      "label": "Branch",
+      "required": true,
+      "options": [
+        {
+          "value": "laval",
+          "label": "Laval"
+        },
+        {
+          "value": "gatineau",
+          "label": "Gatineau"
+        }
+      ]
+    },
+    {
+      "id": "s13f-name",
+      "type": "full_name",
+      "label": "Full name",
+      "required": true
+    },
+    {
+      "id": "s13f-email",
+      "type": "email",
+      "label": "Email",
+      "required": true
+    },
+    {
+      "id": "s13f-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false
+    },
+    {
+      "id": "s13f-comments",
+      "type": "paragraph",
+      "label": "Comments",
+      "required": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "s13f-default",
+      "name": "Sales team",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "sales-manager",
+      "scopeMode": "dynamic"
+    }
+  ]
+}

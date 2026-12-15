@@ -1,0 +1,116 @@
+/* S13 Integrated Powertrain page. Layout follows the Sun State pages; colours and type are the site's own tokens. */
+
+/* Banner: the photo is set on the block (cover, centred) and a dark overlay sits between it and the text,
+   so the headline, summary and buttons stay readable on the bright truck (white text needs about 4.5:1). */
+[data-bz-node="s13-hero"] { position: relative; isolation: isolate; background-color: #141414 }
+[data-bz-node="s13-hero"]::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(rgb(20 20 20 / 62%), rgb(20 20 20 / 62%)) }
+[data-bz-node="s13-hero-p"] { max-width: 60ch; margin-inline: auto }
+
+[data-bz-node="s13-intro-p"] p, [data-bz-node="s13-fuel-p1"] p, [data-bz-node="s13-fuel-p2"] p, [data-bz-node="s13-fuel-p3"] p { line-height: 1.75 }
+[data-bz-node="s13-fuel-p2"], [data-bz-node="s13-fuel-p3"] { margin-top: 12px }
+
+/* Three proof points as dark tiles, taken from the page's own figures. */
+[data-bz-node="s13-stats"] { background: none; padding-block: 56px 0 }
+[data-bz-node="s13-stats"] .bz-container { padding: 0; max-width: none }
+[data-bz-node="s13-stats"] .bz-band { display: block }
+[data-bz-node="s13-stats"] .bz-band > div:empty { display: none }
+[data-bz-node="s13-stats"] .bz-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px }
+[data-bz-node="s13-stats"] .bz-stat { border: 0; background: #141414; padding: 32px 28px; border-radius: 3px }
+[data-bz-node="s13-stats"] .bz-stat__v { font-size: var(--text-h2); color: #fff }
+[data-bz-node="s13-stats"] .bz-stat__l { margin-top: 14px; font-size: var(--text-eyebrow); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 255, 255, .72); line-height: 1.5 }
+
+/* Specifications: the dealer's annotated diagram on a framed panel, with its callouts repeated as a real table. */
+[data-bz-node="s13-specs-row"] { margin-top: 32px }
+[data-bz-node="s13-specs-media"], [data-bz-node="s13-specs-table"] { min-width: 0 }
+[data-bz-node="s13-specs-img"] .bz-container { padding: 0; max-width: none }
+[data-bz-node="s13-specs-img"] img { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 12px 40px rgba(0, 0, 0, .45); background: #fff }
+
+/* Demonstrators: the truck photograph fills its half of the row; the copy sits beside it. */
+[data-bz-node="s13-demo-media"] { position: relative; min-height: 460px; background: #141414 }
+[data-bz-node="s13-demo-img"] { position: absolute; inset: 0; padding: 0 }
+[data-bz-node="s13-demo-img"] .bz-container { padding: 0; max-width: none; height: 100% }
+[data-bz-node="s13-demo-img"] .bz-figure { margin: 0; height: 100% }
+[data-bz-node="s13-demo-img"] img { display: block; width: 100%; height: 100%; object-fit: cover }
+[data-bz-node="s13-demo-copy"] { padding-block: 72px; background: #21211f }
+[data-bz-node="s13-demo-copy"] .bz-block--text { margin-top: 20px }
+[data-bz-node="s13-demo-p2"] p { line-height: 1.9 }
+[data-bz-node="s13-demo-p2"] a { white-space: nowrap; color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-thickness .15s ease }
+[data-bz-node="s13-demo-p2"] a:hover { text-decoration-thickness: 2px }
+
+/* The request form is one wide panel: contact details on the left, comments on the right. */
+[data-bz-node="s13-request-form"] .bz-formblock { background: #2a2a29; padding: 56px 64px; border-radius: 3px }
+[data-bz-node="s13-request-form"] .bz-lede { max-width: 62ch; margin: 0 0 32px }
+[data-bz-node="s13-request-form"] .bz-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; row-gap: 14px; max-width: none; padding: 0; background: none; border: 0 }
+[data-bz-node="s13-request-form"] .bz-form__t { display: none }
+[data-bz-node="s13-request-form"] .bz-form > * { grid-column: 1 }
+[data-bz-node="s13-request-form"] .bz-field { width: auto; max-width: none; flex: none; min-width: 0 }
+[data-bz-node="s13-request-form"] .bz-field[data-bz-field="s13f-comments"] { grid-column: 2; grid-row: 1 / span 4; display: flex; flex-direction: column }
+[data-bz-node="s13-request-form"] .bz-field[data-bz-field="s13f-comments"] textarea { flex: 1; min-height: 150px; resize: vertical }
+[data-bz-node="s13-request-form"] .bz-field--consent { grid-column: 1 / -1; grid-row: 5; font-size: calc(var(--text-body) * .875); line-height: 1.5 }
+[data-bz-node="s13-request-form"] .bz-field--consent input[type="checkbox"] { width: 24px; height: 24px; flex: none }
+[data-bz-node="s13-request-form"] .bz-form > .bz-btn { grid-column: 1; grid-row: 6; align-self: end; min-height: 48px }
+[data-bz-node="s13-request-form"] .bz-form__status { grid-column: 1 / -1; grid-row: 7 }
+[data-bz-node="s13-request-form"] .bz-input { min-height: 48px; min-width: 0; max-width: 100% }
+
+@media (max-width: 1100px) {
+  [data-bz-node="s13-stats"] .bz-stats { grid-template-columns: 1fr }
+}
+@media (max-width: 860px) {
+  [data-bz-node="s13-demo-media"] { min-height: 380px }
+  [data-bz-node="s13-demo-copy"] { padding: 48px 32px }
+  [data-bz-node="s13-demo-copy"] .bz-block--heading h2 { font-size: 24px; line-height: 1.2 }
+  [data-bz-node="s13-request-form"] .bz-formblock { padding: 32px 20px }
+  [data-bz-node="s13-request-form"] .bz-form { grid-template-columns: minmax(0, 1fr) }
+  [data-bz-node="s13-request-form"] .bz-form > *,
+  [data-bz-node="s13-request-form"] .bz-field--consent,
+  [data-bz-node="s13-request-form"] .bz-field[data-bz-field="s13f-comments"],
+  [data-bz-node="s13-request-form"] .bz-form > .bz-btn,
+  [data-bz-node="s13-request-form"] .bz-form__status { grid-column: 1; grid-row: auto }
+}
+/* A wide column gap times eleven gaps is wider than a phone: drop it when the columns stack. */
+@media (max-width: 640px) {
+  [data-bz-node="s13-specs-row"] { column-gap: 0; row-gap: 32px }
+  [data-bz-node="s13-demo-media"] { min-height: 0; aspect-ratio: 4 / 3 }
+  [data-bz-node="s13-hero"] h1 { font-size: 34px; line-height: 1.1 }
+}
+@media (max-width: 520px) {
+  [data-bz-node="s13-request-form"] .bz-formblock h2 { font-size: 22px; line-height: 1.2 }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-bz-node="s13-demo-p2"] a { transition: none }
+}
+
+/* Questions and answers: an open list ruled by hairlines, each question a bold uppercase line with a
+   plus on the right that becomes a minus when it is open. It is still the platform's <details>, so it
+   keeps keyboard support, the FAQPage markup and the open/close behaviour; only its look is set here. */
+[data-bz-node="s13-faq-list"] .bz-faqs { gap: 0; border-bottom: 1px solid rgba(255, 255, 255, .2) }
+[data-bz-node="s13-faq-list"] .bz-faq { background: none; border: 0; border-radius: 0; padding: 0; border-top: 1px solid rgba(255, 255, 255, .2) }
+[data-bz-node="s13-faq-list"] .bz-faq summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  padding: 28px 0; list-style: none; cursor: pointer;
+  font-size: calc(var(--text-body) * 1.25); font-weight: 700; line-height: 1.3; letter-spacing: .01em; text-transform: uppercase;
+}
+[data-bz-node="s13-faq-list"] .bz-faq summary::-webkit-details-marker { display: none }
+[data-bz-node="s13-faq-list"] .bz-faq summary::marker { content: "" }
+[data-bz-node="s13-faq-list"] .bz-faq summary::after {
+  content: ""; flex: none; width: 16px; height: 16px;
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 100% no-repeat;
+  transition: background-size .2s ease;
+}
+[data-bz-node="s13-faq-list"] .bz-faq[open] summary::after {
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 0 no-repeat;
+}
+[data-bz-node="s13-faq-list"] .bz-faq summary:hover { color: #fff }
+[data-bz-node="s13-faq-list"] .bz-faq summary:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 2px }
+[data-bz-node="s13-faq-list"] .bz-faq__a { max-width: 760px; margin: 0; padding: 0 0 28px; font-size: var(--text-body); line-height: 1.65; color: #d9d9d6 }
+@media (max-width: 640px) {
+  [data-bz-node="s13-faq-list"] .bz-faq summary { padding: 22px 0; font-size: calc(var(--text-body) * 1.1) }
+  [data-bz-node="s13-faq-list"] .bz-faq__a { padding-bottom: 22px }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-bz-node="s13-faq-list"] .bz-faq summary::after { transition: none }
+}

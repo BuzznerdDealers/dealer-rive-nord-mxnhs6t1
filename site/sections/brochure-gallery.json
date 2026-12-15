@@ -1,0 +1,92 @@
+{
+  "version": 2,
+  "id": "brochure-gallery",
+  "name": "Brochure gallery",
+  "css": "[data-bz-node^=\"bg-pic\"] .bz-container { padding: 0; max-width: none }\n[data-bz-node^=\"bg-pic\"] img { display: block; width: 100%; max-width: 300px; height: auto; margin-inline: auto; border-radius: 2px; box-shadow: 0 10px 30px rgb(0 0 0 / 40%) }\n[data-bz-node^=\"bg-cell\"] { background: #2a2a29; padding: 32px 24px 28px; border-radius: 3px }\n[data-bz-node^=\"bg-label\"] p { margin: 18px 0 0; text-align: center; font: 700 var(--text-small) / 1.3 var(--font-heading); letter-spacing: .12em; text-transform: uppercase }\n[data-bz-node=\"bg-row\"] { margin-top: 32px }\n@media (max-width: 640px) { [data-bz-node=\"bg-row\"] { column-gap: 0; row-gap: 20px } [data-bz-node^=\"bg-cell\"] { padding: 24px 20px } }",
+  "props": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading"
+    },
+    {
+      "key": "brochures",
+      "type": "list",
+      "label": "Brochures",
+      "fields": [
+        {
+          "key": "image",
+          "type": "image",
+          "label": "Cover"
+        },
+        {
+          "key": "label",
+          "type": "text",
+          "label": "Name"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "bg",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "bg-head",
+          "type": "heading",
+          "props": {
+            "text": "{{heading}}",
+            "headingLevel": 2,
+            "eyebrow": "{{eyebrow}}"
+          }
+        },
+        {
+          "id": "bg-row",
+          "type": "row",
+          "props": {
+            "gap": 5,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "bg-cell",
+              "type": "column",
+              "props": {
+                "span": 4,
+                "repeat": "brochures",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "bg-pic",
+                  "type": "image",
+                  "props": {
+                    "image": "{{image}}"
+                  }
+                },
+                {
+                  "id": "bg-label",
+                  "type": "text",
+                  "props": {
+                    "text": "{{label}}"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
