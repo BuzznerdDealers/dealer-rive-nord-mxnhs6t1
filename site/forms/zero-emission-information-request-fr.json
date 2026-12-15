@@ -1,0 +1,72 @@
+{
+  "id": "zero-emission-information-request-fr",
+  "name": "Demande d’information sur les camions zéro émission",
+  "status": "live",
+  "system": false,
+  "surfaces": [
+    "page"
+  ],
+  "intent": "request-info",
+  "submitLabel": "Envoyer",
+  "successMessage": "Merci. Notre équipe vous répondra dès que possible.",
+  "consent": {
+    "enabled": true,
+    "required": true,
+    "text": "J’accepte d’être contacté au sujet de cette demande par téléphone, par texto ou par courriel."
+  },
+  "fields": [
+    {
+      "id": "zir-branch",
+      "name": "branch",
+      "type": "dropdown",
+      "label": "Succursale",
+      "required": true,
+      "options": [
+        {
+          "value": "laval",
+          "label": "Laval"
+        },
+        {
+          "value": "gatineau",
+          "label": "Gatineau"
+        }
+      ],
+      "placeholder": "Choisir…"
+    },
+    {
+      "id": "zir-name",
+      "type": "full_name",
+      "label": "Nom complet",
+      "required": true
+    },
+    {
+      "id": "zir-email",
+      "type": "email",
+      "label": "Courriel",
+      "required": true
+    },
+    {
+      "id": "zir-phone",
+      "type": "phone",
+      "label": "Téléphone",
+      "required": false
+    },
+    {
+      "id": "zir-comments",
+      "type": "paragraph",
+      "label": "Commentaires",
+      "required": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "zir-fr-default",
+      "name": "Équipe des ventes (français)",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "sales-manager",
+      "scopeMode": "dynamic"
+    }
+  ]
+}

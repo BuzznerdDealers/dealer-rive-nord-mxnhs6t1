@@ -229,5 +229,25 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "zero-emission-fr",
+    "title": "Zéro émission",
+    "description": "Le camion électrique de la série eMV d’International : autonomie typique de 217 km, 342 hp, freinage régénératif et entretien réduit par rapport au diesel.",
+    "path": "/fr/zero-emission",
+    "out": "fr/zero-emission/index.html",
+    "dir": "zero-emission-fr",
+    "group": "fr",
+    "status": "published",
+    "seo": {
+      "title": "Camions électriques zéro émission, série eMV d’International",
+      "ogImage": "/zero-emission/og-zero-emission.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]
