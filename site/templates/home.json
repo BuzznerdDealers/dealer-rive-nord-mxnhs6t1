@@ -1,7 +1,7 @@
 {
   "version": 2,
   "id": "home",
-  "name": "Header over hero (home, parts, service, training, zero emission and S13 pages)",
+  "name": "Header over hero (home, parts, service, training, zero emission, S13 and BBQ 2024 pages)",
   "conditions": [
     {
       "type": "page",
@@ -26,6 +26,10 @@
     {
       "type": "page",
       "ref": "s13-integrated-powertrain"
+    },
+    {
+      "type": "page",
+      "ref": "bbq-2024-invitation"
     }
   ],
   "css": "[data-bz-section=\"site-header\"]{position:absolute;top:0;left:0;right:0;z-index:60;background:linear-gradient(180deg,rgb(0 0 0 / 30%),rgb(0 0 0 / 0%))!important;border-bottom:0!important}\n[data-bz-section=\"site-header\"] [data-bz-node=\"hdr\"]{background:transparent!important}",
