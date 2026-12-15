@@ -174,7 +174,7 @@
         {
           "id": "parts",
           "label": "Parts",
-          "type": "inventory",
+          "type": "page",
           "children": [
             {
               "id": "pt-shop",
