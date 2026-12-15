@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "post",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "post-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "post-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "post-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Bienvenue sur notre nouveau site",
+                    "headingLevel": 1,
+                    "eyebrow": "1 août 2026"
+                  }
+                },
+                {
+                  "id": "post-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Nous avons reconstruit notre site Web autour de l'inventaire en direct. Chaque camion, remorque et pièce que vous voyez est réellement sur le terrain, mis à jour directement à partir de notre système."
+                  }
+                },
+                {
+                  "id": "post-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Parcourez ce qui est en stock ou communiquez avec nous, et nous vous aiderons à trouver la bonne unité."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

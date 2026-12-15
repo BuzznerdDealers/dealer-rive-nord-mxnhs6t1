@@ -14,7 +14,7 @@
       "key": "intro",
       "type": "textarea",
       "label": "Intro",
-      "default": "Ready to visit? Find an Rive-Nord location near you. Our network of stores makes it easy to get the trucks, trailers, parts, and service you need, wherever your business operates."
+      "default": "Ready to visit? Find a Rive-Nord location near you. Our network of stores makes it easy to get the trucks, trailers, parts, and service you need, wherever your business operates."
     },
     {
       "key": "locations",
@@ -62,6 +62,18 @@
           "label": "Directions link"
         }
       ]
+    },
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow",
+      "default": "Find a location"
+    },
+    {
+      "key": "directionsLabel",
+      "type": "text",
+      "label": "\"Directions\" button label",
+      "default": "Directions"
     }
   ],
   "nodes": [
@@ -94,7 +106,7 @@
                   "props": {
                     "text": "{{heading}}",
                     "headingLevel": 2,
-                    "eyebrow": "Find a location"
+                    "eyebrow": "{{eyebrow}}"
                   }
                 },
                 {
@@ -223,7 +235,7 @@
                   "props": {
                     "items": [
                       {
-                        "label": "Directions",
+                        "label": "{{directionsLabel}}",
                         "url": "{{mapUrl}}",
                         "style": "link"
                       }

@@ -3,8 +3,8 @@
     "slug": "home",
     "title": "Home",
     "description": "Shop new and used International trucks, Capacity yard trucks, Hyundai Translead and Globe trailers, plus parts, service and financing, in Tampa, FL.",
-    "path": "/",
-    "out": "index.html",
+    "path": "/en/",
+    "out": "en/index.html",
     "dir": "home",
     "status": "published",
     "seo": {
@@ -17,5 +17,81 @@
       "utilityNav": null
     },
     "pageType": "Home"
+  },
+  {
+    "slug": "accueil",
+    "title": "Accueil",
+    "description": "Magasinez des camions International neufs et d'occasion, des camions de cour Capacity, des remorques Hyundai Translead et Globe, ainsi que des pièces, du service et du financement, à Tampa, en Floride.",
+    "path": "/fr/",
+    "out": "fr/index.html",
+    "dir": "home-fr",
+    "group": "fr",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Home"
+  },
+  {
+    "slug": "nouvelles",
+    "title": "Nouvelles et mises à jour",
+    "description": "Nouvelles du concessionnaire, conseils d'entretien et nouveaux arrivages.",
+    "path": "/fr/nouvelles/",
+    "out": "fr/nouvelles/index.html",
+    "dir": "nouvelles",
+    "group": "fr",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
+  },
+  {
+    "slug": "bienvenue",
+    "title": "Bienvenue sur notre nouveau site",
+    "description": "Un site plus rapide, un inventaire en direct et des moyens plus simples de joindre le bon service.",
+    "path": "/fr/nouvelles/bienvenue",
+    "out": "fr/nouvelles/bienvenue/index.html",
+    "dir": "bienvenue",
+    "group": "fr",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
+  },
+  {
+    "slug": "language",
+    "title": "Rive-Nord — English | Français",
+    "description": "Choose your language. Choisissez votre langue.",
+    "path": "/",
+    "out": "index.html",
+    "dir": "language",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": true
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]

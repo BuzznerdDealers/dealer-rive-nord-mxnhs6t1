@@ -76,25 +76,25 @@
                   "id": "bf-config",
                   "label": "Truck Configurator",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 },
                 {
                   "id": "bf-s13",
                   "label": "S13 Integrated",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 },
                 {
                   "id": "bf-power",
                   "label": "Powertrain & Brochures",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 },
                 {
                   "id": "bf-fin",
                   "label": "Financing & Credit",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 }
               ]
             }
@@ -139,13 +139,13 @@
                   "id": "tr-hyundai",
                   "label": "Hyundai Translead",
                   "type": "url",
-                  "url": "/#brands"
+                  "url": "/en/#brands"
                 },
                 {
                   "id": "tr-globe",
                   "label": "Globe Trailers",
                   "type": "url",
-                  "url": "/#brands"
+                  "url": "/en/#brands"
                 }
               ]
             },
@@ -158,13 +158,13 @@
                   "id": "tr-rental",
                   "label": "Trailer Rentals",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 },
                 {
                   "id": "tr-fin",
                   "label": "Financing & Credit",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 }
               ]
             }
@@ -204,13 +204,13 @@
                   "id": "pt-order",
                   "label": "Order Parts",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 },
                 {
                   "id": "pt-contact",
                   "label": "Contact Us",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 }
               ]
             }
@@ -231,13 +231,13 @@
                   "id": "sv-schedule",
                   "label": "Schedule Service",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 },
                 {
                   "id": "sv-overview",
                   "label": "Service Overview",
                   "type": "url",
-                  "url": "/#services"
+                  "url": "/en/#services"
                 }
               ]
             },
@@ -250,18 +250,18 @@
                   "id": "sv-parts",
                   "label": "Order Parts",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 },
                 {
                   "id": "sv-fin",
                   "label": "Financing & Credit",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 }
               ]
             }
           ],
-          "url": "/#services"
+          "url": "/en/#services"
         },
         {
           "id": "about",
@@ -277,13 +277,13 @@
                   "id": "ab-us",
                   "label": "About Us",
                   "type": "url",
-                  "url": "/#about"
+                  "url": "/en/#about"
                 },
                 {
                   "id": "ab-brands",
                   "label": "Our Brands",
                   "type": "url",
-                  "url": "/#brands"
+                  "url": "/en/#brands"
                 }
               ]
             },
@@ -296,18 +296,18 @@
                   "id": "ab-careers",
                   "label": "Careers",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 },
                 {
                   "id": "ab-contact",
                   "label": "Contact Us",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 }
               ]
             }
           ],
-          "url": "/#about"
+          "url": "/en/#about"
         },
         {
           "id": "locations",
@@ -323,66 +323,66 @@
                   "id": "lc-find-a",
                   "label": "Find a Location",
                   "type": "url",
-                  "url": "/#locations"
+                  "url": "/en/#locations"
                 },
                 {
                   "id": "lc-contact",
                   "label": "Contact Us",
                   "type": "url",
-                  "url": "/#contact"
+                  "url": "/en/#contact"
                 }
               ]
             }
           ],
-          "url": "/#locations"
+          "url": "/en/#locations"
         }
       ]
     },
     {
       "id": "footer-brands",
-      "name": "Footer \u2014 Brands",
+      "name": "Footer — Brands",
       "items": [
         {
           "id": "fb-intl",
           "label": "International",
           "type": "url",
-          "url": "/#brands"
+          "url": "/en/#brands"
         },
         {
           "id": "fb-capacity",
           "label": "Capacity Yard Trucks",
           "type": "url",
-          "url": "/#brands"
+          "url": "/en/#brands"
         },
         {
           "id": "fb-idealease",
           "label": "Idealease",
           "type": "url",
-          "url": "/#brands"
+          "url": "/en/#brands"
         },
         {
           "id": "fb-fleetrite",
           "label": "Fleetrite",
           "type": "url",
-          "url": "/#brands"
+          "url": "/en/#brands"
         },
         {
           "id": "fb-hyundai",
           "label": "Hyundai Translead",
           "type": "url",
-          "url": "/#brands"
+          "url": "/en/#brands"
         },
         {
           "id": "fb-globe",
           "label": "Globe Trailers",
           "type": "url",
-          "url": "/#brands"
+          "url": "/en/#brands"
         }
       ]
     },
     {
       "id": "footer-shop",
-      "name": "Footer \u2014 Shop",
+      "name": "Footer — Shop",
       "items": [
         {
           "id": "fs-new-trucks",
@@ -418,37 +418,37 @@
           "id": "fs-rentals",
           "label": "Rentals",
           "type": "url",
-          "url": "/#services"
+          "url": "/en/#services"
         }
       ]
     },
     {
       "id": "footer-company",
-      "name": "Footer \u2014 Company",
+      "name": "Footer — Company",
       "items": [
         {
           "id": "fc-about",
           "label": "About Us",
           "type": "url",
-          "url": "/#about"
+          "url": "/en/#about"
         },
         {
           "id": "fc-locations",
           "label": "Locations",
           "type": "url",
-          "url": "/#locations"
+          "url": "/en/#locations"
         },
         {
           "id": "fc-service",
           "label": "Service",
           "type": "url",
-          "url": "/#services"
+          "url": "/en/#services"
         },
         {
           "id": "fc-financing",
           "label": "Financing",
           "type": "url",
-          "url": "/#services"
+          "url": "/en/#services"
         },
         {
           "id": "fc-careers",
@@ -515,6 +515,575 @@
           "label": "Globe Trailers",
           "type": "inventory",
           "ref": "inventory"
+        }
+      ]
+    },
+    {
+      "id": "main-fr",
+      "name": "Menu principal",
+      "items": [
+        {
+          "id": "trucks-fr",
+          "label": "Camions",
+          "type": "inventory",
+          "ref": "inventory",
+          "children": [
+            {
+              "id": "shop-trucks-fr",
+              "label": "Acheter des camions",
+              "type": "label",
+              "children": [
+                {
+                  "id": "st-all-fr",
+                  "label": "Tout l'inventaire de camions",
+                  "type": "inventory",
+                  "ref": "inventory"
+                },
+                {
+                  "id": "st-new-fr",
+                  "label": "Camions neufs",
+                  "type": "inventory",
+                  "ref": "inventory?condition=new"
+                },
+                {
+                  "id": "st-used-fr",
+                  "label": "Camions d'occasion",
+                  "type": "inventory",
+                  "ref": "inventory?condition=used"
+                },
+                {
+                  "id": "st-cy-fr",
+                  "label": "Capacity Yard",
+                  "type": "inventory",
+                  "ref": "inventory"
+                },
+                {
+                  "id": "st-intl-fr",
+                  "label": "International",
+                  "type": "inventory",
+                  "ref": "inventory"
+                }
+              ]
+            },
+            {
+              "id": "shop-brands-fr",
+              "label": "Acheter par marque",
+              "type": "label",
+              "children": [
+                {
+                  "id": "sb-intl-fr",
+                  "label": "International",
+                  "type": "inventory",
+                  "ref": "inventory"
+                },
+                {
+                  "id": "sb-cy-fr",
+                  "label": "Capacity Yard",
+                  "type": "inventory",
+                  "ref": "inventory"
+                }
+              ]
+            },
+            {
+              "id": "build-finance-fr",
+              "label": "Concevoir et financer",
+              "type": "label",
+              "children": [
+                {
+                  "id": "bf-config-fr",
+                  "label": "Configurateur de camion",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                },
+                {
+                  "id": "bf-s13-fr",
+                  "label": "S13 Integrated",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                },
+                {
+                  "id": "bf-power-fr",
+                  "label": "Groupe motopropulseur et brochures",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                },
+                {
+                  "id": "bf-fin-fr",
+                  "label": "Financement et crédit",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trailers-fr",
+          "label": "Remorques",
+          "type": "inventory",
+          "children": [
+            {
+              "id": "tr-shop-fr",
+              "label": "Acheter des remorques",
+              "type": "label",
+              "children": [
+                {
+                  "id": "tr-all-fr",
+                  "label": "Tout l'inventaire de remorques",
+                  "type": "inventory",
+                  "ref": "inventory"
+                },
+                {
+                  "id": "tr-new-fr",
+                  "label": "Remorques neuves",
+                  "type": "inventory",
+                  "ref": "inventory?condition=new"
+                },
+                {
+                  "id": "tr-used-fr",
+                  "label": "Remorques d'occasion",
+                  "type": "inventory",
+                  "ref": "inventory?condition=used"
+                }
+              ]
+            },
+            {
+              "id": "tr-brands-fr",
+              "label": "Acheter par marque",
+              "type": "label",
+              "children": [
+                {
+                  "id": "tr-hyundai-fr",
+                  "label": "Hyundai Translead",
+                  "type": "url",
+                  "url": "/fr/#brands"
+                },
+                {
+                  "id": "tr-globe-fr",
+                  "label": "Globe Trailers",
+                  "type": "url",
+                  "url": "/fr/#brands"
+                }
+              ]
+            },
+            {
+              "id": "tr-rent-fr",
+              "label": "Location et financement",
+              "type": "label",
+              "children": [
+                {
+                  "id": "tr-rental-fr",
+                  "label": "Location de remorques",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                },
+                {
+                  "id": "tr-fin-fr",
+                  "label": "Financement et crédit",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                }
+              ]
+            }
+          ],
+          "ref": "inventory"
+        },
+        {
+          "id": "parts-fr",
+          "label": "Pièces",
+          "type": "inventory",
+          "children": [
+            {
+              "id": "pt-shop-fr",
+              "label": "Acheter des pièces",
+              "type": "label",
+              "children": [
+                {
+                  "id": "pt-cat-fr",
+                  "label": "Catalogue de pièces",
+                  "type": "inventory",
+                  "ref": "parts"
+                },
+                {
+                  "id": "pt-search-fr",
+                  "label": "Rechercher dans l'inventaire",
+                  "type": "inventory",
+                  "ref": "search"
+                }
+              ]
+            },
+            {
+              "id": "pt-help-fr",
+              "label": "Aide pour les pièces",
+              "type": "label",
+              "children": [
+                {
+                  "id": "pt-order-fr",
+                  "label": "Commander des pièces",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                },
+                {
+                  "id": "pt-contact-fr",
+                  "label": "Nous joindre",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                }
+              ]
+            }
+          ],
+          "ref": "parts"
+        },
+        {
+          "id": "service-fr",
+          "label": "Service",
+          "type": "url",
+          "children": [
+            {
+              "id": "sv-svc-fr",
+              "label": "Service",
+              "type": "label",
+              "children": [
+                {
+                  "id": "sv-schedule-fr",
+                  "label": "Planifier un service",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                },
+                {
+                  "id": "sv-overview-fr",
+                  "label": "Aperçu du service",
+                  "type": "url",
+                  "url": "/fr/#services"
+                }
+              ]
+            },
+            {
+              "id": "sv-more-fr",
+              "label": "Autres",
+              "type": "label",
+              "children": [
+                {
+                  "id": "sv-parts-fr",
+                  "label": "Commander des pièces",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                },
+                {
+                  "id": "sv-fin-fr",
+                  "label": "Financement et crédit",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                }
+              ]
+            }
+          ],
+          "url": "/fr/#services"
+        },
+        {
+          "id": "about-fr",
+          "label": "À propos",
+          "type": "url",
+          "children": [
+            {
+              "id": "ab-co-fr",
+              "label": "À propos de Rive-Nord",
+              "type": "label",
+              "children": [
+                {
+                  "id": "ab-us-fr",
+                  "label": "À propos de nous",
+                  "type": "url",
+                  "url": "/fr/#about"
+                },
+                {
+                  "id": "ab-brands-fr",
+                  "label": "Nos marques",
+                  "type": "url",
+                  "url": "/fr/#brands"
+                }
+              ]
+            },
+            {
+              "id": "ab-more-fr",
+              "label": "Restons en contact",
+              "type": "label",
+              "children": [
+                {
+                  "id": "ab-careers-fr",
+                  "label": "Carrières",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                },
+                {
+                  "id": "ab-contact-fr",
+                  "label": "Nous joindre",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                }
+              ]
+            }
+          ],
+          "url": "/fr/#about"
+        },
+        {
+          "id": "locations-fr",
+          "label": "Emplacements",
+          "type": "url",
+          "children": [
+            {
+              "id": "lc-find-fr",
+              "label": "Nous trouver",
+              "type": "label",
+              "children": [
+                {
+                  "id": "lc-find-a-fr",
+                  "label": "Trouver un emplacement",
+                  "type": "url",
+                  "url": "/fr/#locations"
+                },
+                {
+                  "id": "lc-contact-fr",
+                  "label": "Nous joindre",
+                  "type": "url",
+                  "url": "/fr/#contact"
+                }
+              ]
+            }
+          ],
+          "url": "/fr/#locations"
+        }
+      ]
+    },
+    {
+      "id": "footer-brands-fr",
+      "name": "Pied de page — Marques",
+      "items": [
+        {
+          "id": "fb-intl-fr",
+          "label": "International",
+          "type": "url",
+          "url": "/fr/#brands"
+        },
+        {
+          "id": "fb-capacity-fr",
+          "label": "Capacity Yard Trucks",
+          "type": "url",
+          "url": "/fr/#brands"
+        },
+        {
+          "id": "fb-idealease-fr",
+          "label": "Idealease",
+          "type": "url",
+          "url": "/fr/#brands"
+        },
+        {
+          "id": "fb-fleetrite-fr",
+          "label": "Fleetrite",
+          "type": "url",
+          "url": "/fr/#brands"
+        },
+        {
+          "id": "fb-hyundai-fr",
+          "label": "Hyundai Translead",
+          "type": "url",
+          "url": "/fr/#brands"
+        },
+        {
+          "id": "fb-globe-fr",
+          "label": "Globe Trailers",
+          "type": "url",
+          "url": "/fr/#brands"
+        }
+      ]
+    },
+    {
+      "id": "footer-shop-fr",
+      "name": "Pied de page — Boutique",
+      "items": [
+        {
+          "id": "fs-new-trucks-fr",
+          "label": "Camions neufs",
+          "type": "inventory",
+          "ref": "inventory?condition=new"
+        },
+        {
+          "id": "fs-used-trucks-fr",
+          "label": "Camions d'occasion",
+          "type": "inventory",
+          "ref": "inventory?condition=used"
+        },
+        {
+          "id": "fs-new-trailers-fr",
+          "label": "Remorques neuves",
+          "type": "inventory",
+          "ref": "inventory?condition=new"
+        },
+        {
+          "id": "fs-used-trailers-fr",
+          "label": "Remorques d'occasion",
+          "type": "inventory",
+          "ref": "inventory?condition=used"
+        },
+        {
+          "id": "fs-parts-fr",
+          "label": "Pièces",
+          "type": "inventory",
+          "ref": "parts"
+        },
+        {
+          "id": "fs-rentals-fr",
+          "label": "Location",
+          "type": "url",
+          "url": "/fr/#services"
+        }
+      ]
+    },
+    {
+      "id": "footer-company-fr",
+      "name": "Pied de page — Entreprise",
+      "items": [
+        {
+          "id": "fc-about-fr",
+          "label": "À propos de nous",
+          "type": "url",
+          "url": "/fr/#about"
+        },
+        {
+          "id": "fc-locations-fr",
+          "label": "Emplacements",
+          "type": "url",
+          "url": "/fr/#locations"
+        },
+        {
+          "id": "fc-service-fr",
+          "label": "Service",
+          "type": "url",
+          "url": "/fr/#services"
+        },
+        {
+          "id": "fc-financing-fr",
+          "label": "Financement",
+          "type": "url",
+          "url": "/fr/#services"
+        },
+        {
+          "id": "fc-careers-fr",
+          "label": "Carrières",
+          "type": "url",
+          "url": "/contact"
+        },
+        {
+          "id": "fc-contact-fr",
+          "label": "Contact",
+          "type": "url",
+          "url": "/contact"
+        }
+      ]
+    },
+    {
+      "id": "legal-fr",
+      "name": "Mentions légales",
+      "items": [
+        {
+          "id": "privacy-fr",
+          "label": "Confidentialité",
+          "type": "url",
+          "url": "/privacy"
+        },
+        {
+          "id": "terms-fr",
+          "label": "Conditions générales",
+          "type": "url",
+          "url": "/terms"
+        },
+        {
+          "id": "cookies-fr",
+          "label": "Témoins (cookies)",
+          "type": "url",
+          "url": "#cookie-settings"
+        }
+      ]
+    },
+    {
+      "id": "hero-brands-fr",
+      "name": "Liens des marques",
+      "items": [
+        {
+          "id": "hb-intl-fr",
+          "label": "International",
+          "type": "inventory",
+          "ref": "inventory"
+        },
+        {
+          "id": "hb-capacity-fr",
+          "label": "Capacity Yard Truck",
+          "type": "inventory",
+          "ref": "inventory"
+        },
+        {
+          "id": "hb-hyundai-fr",
+          "label": "Hyundai Translead",
+          "type": "inventory",
+          "ref": "inventory"
+        },
+        {
+          "id": "hb-globe-fr",
+          "label": "Globe Trailers",
+          "type": "inventory",
+          "ref": "inventory"
+        }
+      ]
+    },
+    {
+      "id": "lang-en",
+      "name": "Language",
+      "items": [
+        {
+          "id": "lang-en-top",
+          "label": "EN",
+          "type": "url",
+          "url": "/en/",
+          "children": [
+            {
+              "id": "lang-en-en",
+              "label": "English",
+              "type": "url",
+              "url": "/en/"
+            },
+            {
+              "id": "lang-en-fr",
+              "label": "Français",
+              "type": "url",
+              "url": "/fr/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lang-fr",
+      "name": "Langue",
+      "items": [
+        {
+          "id": "lang-fr-top",
+          "label": "FR",
+          "type": "url",
+          "url": "/fr/",
+          "children": [
+            {
+              "id": "lang-fr-en",
+              "label": "English",
+              "type": "url",
+              "url": "/en/"
+            },
+            {
+              "id": "lang-fr-fr",
+              "label": "Français",
+              "type": "url",
+              "url": "/fr/"
+            }
+          ]
         }
       ]
     }

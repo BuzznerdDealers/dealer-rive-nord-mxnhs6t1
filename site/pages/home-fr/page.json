@@ -1,0 +1,534 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "hero-band",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center",
+        "minHeight": "full"
+      },
+      "children": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "props": {
+            "headingLevel": 1,
+            "headline": "Votre partenaire de confiance pour les camions, les remorques et plus encore.",
+            "showSearch": true,
+            "eyebrow": "Fiers de célébrer 25 ans · Tampa · Davenport · Sarasota · Brooksville, FL"
+          }
+        },
+        {
+          "id": "hero-links",
+          "type": "menu",
+          "props": {
+            "menuId": "hero-brands-fr",
+            "layout": "horizontal",
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 170
+        },
+        "base": {
+          "paddingTop": 120,
+          "paddingBottom": 58,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/e2/b0748a14-4462-464a-93ad-b6f32b534225.avif",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center"
+        }
+      }
+    },
+    {
+      "id": "about",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "about"
+      },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      },
+      "children": [
+        {
+          "id": "about-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "about-copy",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center",
+                "padding": 7
+              },
+              "styles": {
+                "base": {
+                  "background": "#21211f",
+                  "paddingTop": 72,
+                  "paddingBottom": 72,
+                  "paddingLeft": 72,
+                  "paddingRight": 48
+                },
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              },
+              "children": [
+                {
+                  "id": "about-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Plus qu'un concessionnaire.",
+                    "headingLevel": 2,
+                    "eyebrow": "Plus qu'un concessionnaire"
+                  }
+                },
+                {
+                  "id": "about-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Chez Rive-Nord Dealership, nous sommes bien plus qu'un simple concessionnaire : nous sommes un partenaire de solutions pour les flottes commerciales de toutes tailles. Des camions neufs et d'occasion à la location, au service, aux pièces et au financement, notre équipe s'engage à garder votre entreprise en mouvement. Depuis plus de 20 ans, Rive-Nord est un partenaire de confiance pour les flottes de la région."
+                  }
+                },
+                {
+                  "id": "about-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "read-more-fr"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "about-media",
+              "type": "column",
+              "props": {
+                "span": 7
+              },
+              "styles": {
+                "base": {
+                  "background": "#2a2a29",
+                  "minHeight": 480
+                }
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brands-band",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "brand-carousel",
+        "values": {
+          "heading": "Choisissez une marque à explorer",
+          "brands": [
+            {
+              "name": "International",
+              "url": "/store/inventory",
+              "logo": {
+                "src": "/brands/international-light.png",
+                "alt": "International",
+                "width": 760,
+                "height": 680
+              },
+              "logoDark": {
+                "src": "/brands/international.png",
+                "alt": "International",
+                "width": 760,
+                "height": 680
+              }
+            },
+            {
+              "name": "Capacity Yard Trucks",
+              "url": "/store/inventory",
+              "logo": {
+                "src": "/brands/capacity-light.png",
+                "alt": "Capacity",
+                "width": 600,
+                "height": 160
+              },
+              "logoDark": {
+                "src": "/brands/capacity.png",
+                "alt": "Capacity",
+                "width": 600,
+                "height": 160
+              }
+            },
+            {
+              "name": "Idealease",
+              "url": "/store/inventory",
+              "logo": {
+                "src": "/brands/idealease-light.png",
+                "alt": "Idealease",
+                "width": 440,
+                "height": 100
+              },
+              "logoDark": {
+                "src": "/brands/idealease.png",
+                "alt": "Idealease",
+                "width": 440,
+                "height": 100
+              }
+            },
+            {
+              "name": "Fleetrite",
+              "url": "/store/inventory",
+              "logo": {
+                "src": "/brands/fleetrite-light.svg",
+                "alt": "Fleetrite",
+                "width": 312,
+                "height": 44
+              },
+              "logoDark": {
+                "src": "/brands/fleetrite.svg",
+                "alt": "Fleetrite",
+                "width": 312,
+                "height": 44
+              }
+            }
+          ],
+          "viewLabel": "Voir maintenant"
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "inv-band",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "inventory"
+      },
+      "styles": {
+        "base": {
+          "background": "#1c1c1c"
+        }
+      },
+      "children": [
+        {
+          "id": "inv-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "inv-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "inv-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Annonces en vedette",
+                    "headingLevel": 2,
+                    "eyebrow": "Inventaire"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "inv-list",
+          "type": "widget",
+          "props": {
+            "widget": "inventory-carousel",
+            "config": {},
+            "snapshot": {
+              "listings": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "loc-band",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "location-rail",
+        "values": {
+          "heading": "Trouver un emplacement",
+          "locations": {
+            "source": "locations",
+            "config": {
+              "pagePathPrefix": "/locations"
+            }
+          },
+          "eyebrow": "Trouver un emplacement",
+          "directionsLabel": "Itinéraire",
+          "intro": "Prêt à nous rendre visite? Trouvez un emplacement Rive-Nord près de chez vous. Notre réseau de succursales facilite l'accès aux camions, remorques, pièces et services dont vous avez besoin, où que votre entreprise exerce ses activités."
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "svc-band",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "service-list",
+        "values": {
+          "heading": "Tout pour vous garder en mouvement.",
+          "services": [
+            {
+              "num": "01",
+              "title": "Camions",
+              "desc": "Parcourez un vaste choix de camions neufs et d'occasion conçus pour répondre aux besoins de votre entreprise.",
+              "ctaLabel": "Parcourir les camions",
+              "ctaUrl": "/store/inventory"
+            },
+            {
+              "num": "02",
+              "title": "Remorques",
+              "desc": "Découvrez notre inventaire de remorques fourgons, réfrigérées, plateformes, bennes et plus encore, de fabricants de confiance comme Hyundai Translead et Globe Trailers.",
+              "ctaLabel": "Parcourir les remorques",
+              "ctaUrl": "/store/inventory"
+            },
+            {
+              "num": "03",
+              "title": "Location",
+              "desc": "Gardez vos activités en mouvement grâce à des locations de camions et de remorques à court et à long terme, flexibles.",
+              "ctaLabel": "Louer maintenant",
+              "ctaUrl": "/fr/#contact"
+            },
+            {
+              "num": "04",
+              "title": "Capacity Yard Trucks",
+              "desc": "Obtenez des camions de cour conçus pour la fiabilité et la performance dans les environnements exigeants.",
+              "ctaLabel": "Explorer les modèles",
+              "ctaUrl": "/store/inventory"
+            },
+            {
+              "num": "05",
+              "title": "Service",
+              "desc": "De l'entretien courant aux réparations majeures, nos techniciens certifiés maintiennent votre équipement au meilleur de sa forme.",
+              "ctaLabel": "Planifier un service",
+              "ctaUrl": "/fr/#contact"
+            },
+            {
+              "num": "06",
+              "title": "Pièces",
+              "desc": "Trouvez les pièces dont vous avez besoin, quand vous en avez besoin, grâce à un grand inventaire en stock et à une commande rapide.",
+              "ctaLabel": "Commander des pièces",
+              "ctaUrl": "/store/parts"
+            },
+            {
+              "num": "07",
+              "title": "Financement",
+              "desc": "Obtenez des options de financement flexibles adaptées à votre entreprise, avec des conditions conçues pour les flottes commerciales.",
+              "ctaLabel": "En savoir plus",
+              "ctaUrl": "/fr/#contact"
+            }
+          ],
+          "eyebrow": "Nos services",
+          "intro": "Nous simplifions la recherche du bon équipement et du bon soutien. Avec une gamme complète de solutions de camions et de remorques, un service spécialisé et un financement flexible, Rive-Nord a les ressources pour garder votre entreprise sur la route."
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "trailers-band",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "feature-image-right",
+        "values": {
+          "eyebrow": "Remorques neuves et d'occasion",
+          "heading": "Les mêmes remorques, à chaque fois.",
+          "body": "Chez Rive-Nord Trucks, le service à la clientèle est notre priorité. Nous inspectons, préparons et livrons chaque remorque selon vos besoins d'exploitation. Avec un vaste choix de remorques neuves et d'occasion des meilleurs fabricants, vous trouverez l'équipement idéal en toute confiance.",
+          "ctaLabel": "Voir ce qui est disponible maintenant",
+          "ctaUrl": "/store/inventory",
+          "image": {
+            "src": "https://vendure.buzznerdrv.com/assets/source/df/service.jpg",
+            "alt": "service.jpg"
+          }
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "leaders-band",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "feature-image-left",
+        "values": {
+          "eyebrow": "À propos de Rive-Nord",
+          "heading": "Bâti par des leaders de l'industrie.",
+          "body": "Rive-Nord Trucks est bâti par une équipe qui possède une vaste expérience de l'industrie et un engagement commun à garder les flottes commerciales en mouvement. Nous allions connaissances du terrain, souci du service, fiabilité et partenariats à long terme.",
+          "ctaLabel": "Nos marques",
+          "ctaUrl": "/fr/#brands",
+          "image": {
+            "src": "https://vendure.buzznerdrv.com/assets/source/2f/parts.jpg",
+            "alt": "parts.jpg"
+          }
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "proof",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "styles": {
+        "base": {
+          "background": "#1c1c1c"
+        }
+      },
+      "children": [
+        {
+          "id": "proof-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "proof-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "proof-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Ce que disent nos clients.",
+                    "headingLevel": 2,
+                    "eyebrow": "Témoignages"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "proof-items",
+          "type": "testimonials",
+          "props": {
+            "items": [
+              {
+                "quote": "Le service à la clientèle est exceptionnel. L'équipe de Rive-Nord est toujours réactive et agréable à côtoyer.",
+                "name": "Mark R."
+              },
+              {
+                "quote": "Nous sommes partenaires de Rive-Nord depuis plusieurs années. Leur sélection, leur service et leur soutien sont de première classe.",
+                "name": "Lisa T."
+              },
+              {
+                "quote": "L'une des meilleures expériences que nous ayons vécues avec un concessionnaire. Un personnel compétent, une excellente communication et le souci de garder notre flotte en marche.",
+                "name": "James P."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "contact"
+      },
+      "styles": {
+        "base": {
+          "background": "#252623",
+          "textAlign": "center"
+        }
+      },
+      "children": [
+        {
+          "id": "cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "cta-col",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Prêt à prendre la route?",
+                    "headingLevel": 2,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Communiquez avec nous pour explorer nos camions et remorques, planifier un service ou obtenir une soumission de financement.",
+                    "align": "center",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "contact-us-fr"
+                      }
+                    ],
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "cta-call",
+                  "type": "text",
+                  "props": {
+                    "text": "Appelez-nous dès aujourd'hui : 800-735-7368",
+                    "align": "center",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
