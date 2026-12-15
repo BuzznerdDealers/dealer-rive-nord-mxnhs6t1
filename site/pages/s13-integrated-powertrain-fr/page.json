@@ -1,0 +1,610 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "s13-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "s13-title",
+          "type": "heading",
+          "props": {
+            "text": "Groupe motopropulseur intégré S13 d’International®",
+            "headingLevel": 1,
+            "align": "center",
+            "eyebrow": "International® S13"
+          }
+        },
+        {
+          "id": "s13-hero-p",
+          "type": "text",
+          "props": {
+            "text": "Le moteur S13, la transmission T14 et le système de post-traitement à deux étages sont conçus pour fonctionner comme un tout : simple, facile à entretenir et offrant un rendement remarquable avec une économie d’exploitation supérieure.",
+            "align": "center",
+            "width": "full"
+          }
+        },
+        {
+          "id": "s13-hero-btn",
+          "type": "buttons",
+          "props": {
+            "items": [
+              {
+                "ctaId": "request-s13-information-fr"
+              },
+              {
+                "ctaId": "see-s13-specs-fr"
+              }
+            ],
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 170,
+          "paddingBottom": 56,
+          "minHeight": 560
+        },
+        "base": {
+          "minHeight": 520,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "/s13/s13-banner.webp",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center 35%",
+          "backgroundRepeat": "no-repeat"
+        }
+      }
+    },
+    {
+      "id": "s13-intro",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "s13-intro-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "s13-intro-col",
+              "type": "column",
+              "props": {
+                "span": 8
+              },
+              "children": [
+                {
+                  "id": "s13-intro-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Une feuille blanche et des décennies d’expérience.",
+                    "headingLevel": 2,
+                    "eyebrow": "Conçu comme un tout"
+                  }
+                },
+                {
+                  "id": "s13-intro-p",
+                  "type": "text",
+                  "props": {
+                    "text": "C’est le point de départ de l’équipe d’ingénierie lorsqu’elle a entrepris de concevoir le groupe motopropulseur intégré S13 d’International®. Et ce n’était pas une équipe ordinaire. C’était une équipe de rêve d’ingénieurs établis littéralement partout dans le monde. Grâce à cet esprit de collaboration entre les entreprises partenaires, l’équipe a pu repousser les limites du possible et repenser, redessiner et réinventer ce qu’un groupe motopropulseur intégré peut être. Le résultat : le moteur S13, la transmission T14 et le système de post-traitement à deux étages, conçus pour fonctionner comme un tout, simples, faciles à entretenir et offrant un rendement remarquable avec une économie d’exploitation supérieure."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s13-stats",
+          "type": "statBand",
+          "props": {
+            "headingLevel": 2,
+            "stats": [
+              {
+                "value": "Jusqu’à 15 %",
+                "label": "Plus économe en carburant*"
+              },
+              {
+                "value": "14 vitesses",
+                "label": "Transmission T14"
+              },
+              {
+                "value": "1000 bar",
+                "label": "Système de carburant haute pression"
+              }
+            ]
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "s13-fuel",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "s13-fuel-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "s13-fuel-col",
+              "type": "column",
+              "props": {
+                "span": 8
+              },
+              "children": [
+                {
+                  "id": "s13-fuel-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Jusqu’à 15 % plus économe en carburant*",
+                    "headingLevel": 2,
+                    "eyebrow": "Pensé pour les flottes"
+                  }
+                },
+                {
+                  "id": "s13-fuel-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Le groupe motopropulseur intégré S13 d’International a été conçu en pensant aux flottes. Non seulement les flottes profitent d’une consommation de carburant exceptionnelle, mais elles bénéficient aussi d’intervalles d’entretien prolongés pour garder leur équipement sur la route, en plus du plus grand réseau de service de l’industrie, qui leur donne facilement accès à un service de première qualité offert par des techniciens certifiés ASE."
+                  }
+                },
+                {
+                  "id": "s13-fuel-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Les flottes peuvent même commander (au besoin) le groupe motopropulseur intégré International avec une prise de force (PTO) simple ou double installée directement à l’usine."
+                  }
+                },
+                {
+                  "id": "s13-fuel-p3",
+                  "type": "text",
+                  "props": {
+                    "text": "Le groupe motopropulseur est aussi conçu pour fonctionner de façon transparente avec les diagnostics à distance avancés OnCommand® Connection, qui ont aidé certaines flottes à réduire jusqu’à 80 % les pannes de véhicule nécessitant un remorquage."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13-specs",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "specifications",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "s13-specs-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "s13-specs-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "s13-specs-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Spécifications du groupe motopropulseur.",
+                    "headingLevel": 2,
+                    "eyebrow": "Moteur S13 et transmission T14"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s13-specs-row",
+          "type": "row",
+          "props": {
+            "gap": 7,
+            "align": "start",
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "s13-specs-media",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "s13-specs-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/s13/s13-powertrain-diagram.webp",
+                      "alt": "Schéma annoté du moteur S13 et de la transmission T14 d’International, identifiant le système de carburant haute pression, la transmission T14, le ventilateur à 6 pales, le filtre à huile, la pompe à eau, le filtre à carburant, le carter d’huile et les compresseurs d’air. Les mêmes détails figurent dans le tableau.",
+                      "width": 1599,
+                      "height": 918
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "s13-specs-table",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "start"
+              },
+              "children": [
+                {
+                  "id": "s13-specs-widget",
+                  "type": "spec-table",
+                  "props": {
+                    "caption": "Ce que montre le schéma",
+                    "termLabel": "Composant",
+                    "detailLabel": "Détails",
+                    "rows": [
+                      {
+                        "term": "Système de carburant haute pression",
+                        "detail": "Efficacité améliorée avec moins de pertes parasites; 1000 bar"
+                      },
+                      {
+                        "term": "Transmission T14",
+                        "detail": "Transmission à 14 vitesses à train d’engrenages à arbre intermédiaire unique, avec un rapport global de 26,7, conçue pour la maniabilité à basse vitesse comme pour la performance à vitesse de route; actionneur d’embrayage électronique pour des départs en douceur et des changements de vitesse rapides"
+                      },
+                      {
+                        "term": "Ventilateur à 6 pales",
+                        "detail": "Passage de 10 pales à 6 pales pour une amélioration supplémentaire de l’efficacité"
+                      },
+                      {
+                        "term": "Pompe à eau",
+                        "detail": "Faible cylindrée, faibles pertes parasites"
+                      },
+                      {
+                        "term": "Filtre à carburant",
+                        "detail": "Offert avec des systèmes de pointe de l’industrie"
+                      },
+                      {
+                        "term": "Carter d’huile",
+                        "detail": "Le carter en aluminium protège contre la corrosion"
+                      },
+                      {
+                        "term": "Compresseurs d’air",
+                        "detail": "Un cylindre (fonte); deux cylindres (aluminium); deux cylindres à embrayage (aluminium)"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "s13-demo",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "demonstrators"
+      },
+      "children": [
+        {
+          "id": "s13-demo-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "s13-demo-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "s13-demo-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Des démonstrateurs S13 sont offerts chez International Rive-Nord!",
+                    "headingLevel": 2,
+                    "eyebrow": "Essayez-en un dès aujourd’hui"
+                  }
+                },
+                {
+                  "id": "s13-demo-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Essayez dès aujourd’hui l’un de nos démonstrateurs équipés du nouveau groupe motopropulseur intégré S13 en communiquant avec notre équipe des ventes :"
+                  }
+                },
+                {
+                  "id": "s13-demo-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "<strong>Téléphone :</strong> <a href=\"tel:+14506252415\">450-625-2415</a><br><strong>Courriel :</strong> <a href=\"mailto:ventes@inter-rivenord.com\">ventes@inter-rivenord.com</a>"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "s13-demo-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "s13-demo-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/s13/s13-demonstrator.webp",
+                      "alt": "Camion International blanc portant l’écusson S13 sur la couchette et l’inscription « Démonstrateur » sur la porte, stationné devant le concessionnaire International Rive-Nord.",
+                      "width": 1677,
+                      "height": 1254
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13-brochures",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "brochure-gallery",
+        "values": {
+          "eyebrow": "Groupe motopropulseur intégré S13",
+          "heading": "Brochures.",
+          "brochures": [
+            {
+              "label": "Série RH et LT",
+              "image": {
+                "src": "/s13/brochure-rh-lt.webp",
+                "alt": "Couverture de brochure : groupe motopropulseur intégré S13 d’International pour les séries International LT et RH, avec un gros plan du moteur.",
+                "width": 489,
+                "height": 378
+              }
+            },
+            {
+              "label": "Série HX",
+              "image": {
+                "src": "/s13/brochure-hx.webp",
+                "alt": "Couverture de brochure : groupe motopropulseur intégré S13 d’International pour la série International HX, avec une vue du moteur par-dessus.",
+                "width": 489,
+                "height": 381
+              }
+            },
+            {
+              "label": "S13",
+              "image": {
+                "src": "/s13/brochure-s13.webp",
+                "alt": "Couverture de brochure : groupe motopropulseur intégré S13 d’International, avec le dessus du moteur.",
+                "width": 489,
+                "height": 381
+              }
+            }
+          ]
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "s13-request",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "s13-request"
+      },
+      "children": [
+        {
+          "id": "s13-request-form",
+          "type": "form",
+          "props": {
+            "formId": "s13-information-request-fr",
+            "heading": "Demande d’information",
+            "headingLevel": 2,
+            "intro": "Vous avez une question ou souhaitez obtenir plus d’information sur nos produits ou nos services? Veuillez remplir le formulaire ci-dessous. Notre équipe vous répondra dès que possible. Les champs marqués d’un astérisque (*) sont obligatoires."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s13-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "faq",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "s13-faq-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "s13-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "s13-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Questions fréquentes.",
+                    "headingLevel": 2,
+                    "eyebrow": "FAQ sur le groupe motopropulseur intégré S13"
+                  }
+                },
+                {
+                  "id": "s13-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "Qu’est-ce que le groupe motopropulseur intégré S13 d’International?",
+                          "a": "Il s’agit du moteur S13, de la transmission T14 et du système de post-traitement à deux étages, conçus pour fonctionner comme un tout, simples, faciles à entretenir et offrant un rendement remarquable avec une économie d’exploitation supérieure."
+                        },
+                        {
+                          "q": "Quelle est l’économie de carburant?",
+                          "a": "La page indique jusqu’à 15 % plus économe en carburant*. Les flottes bénéficient aussi d’intervalles d’entretien prolongés pour garder leur équipement sur la route."
+                        },
+                        {
+                          "q": "Qu’offre la transmission T14?",
+                          "a": "Il s’agit d’une transmission à 14 vitesses à train d’engrenages à arbre intermédiaire unique, avec un rapport global de 26,7, conçue pour la maniabilité à basse vitesse comme pour la performance à vitesse de route. Un actionneur d’embrayage électronique assure des départs en douceur et des changements de vitesse rapides."
+                        },
+                        {
+                          "q": "Quelle est la pression du système de carburant?",
+                          "a": "Le système de carburant haute pression fonctionne à 1000 bar, avec une efficacité améliorée et moins de pertes parasites."
+                        },
+                        {
+                          "q": "Puis-je commander une prise de force avec le groupe motopropulseur?",
+                          "a": "Oui, au besoin. Les flottes peuvent commander le groupe motopropulseur intégré International avec une prise de force (PTO) simple ou double installée directement à l’usine."
+                        },
+                        {
+                          "q": "Qui assure l’entretien du groupe motopropulseur intégré S13?",
+                          "a": "Les flottes bénéficient du plus grand réseau de service de l’industrie, qui leur donne facilement accès à un service de première qualité offert par des techniciens certifiés ASE."
+                        },
+                        {
+                          "q": "À quoi sert OnCommand® Connection?",
+                          "a": "Le groupe motopropulseur est conçu pour fonctionner de façon transparente avec les diagnostics à distance avancés OnCommand® Connection, qui ont aidé certaines flottes à réduire jusqu’à 80 % les pannes de véhicule nécessitant un remorquage."
+                        },
+                        {
+                          "q": "Comment essayer un démonstrateur S13?",
+                          "a": "Communiquez avec notre équipe des ventes au 450-625-2415 ou à ventes@inter-rivenord.com pour essayer l’un de nos démonstrateurs équipés du nouveau groupe motopropulseur intégré S13."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "s13-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "s13-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "s13-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "s13-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Essayez un groupe motopropulseur S13 dès aujourd’hui.",
+                    "headingLevel": 2,
+                    "eyebrow": "Démonstrateurs S13"
+                  }
+                },
+                {
+                  "id": "s13-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Communiquez avec notre équipe des ventes pour essayer l’un de nos démonstrateurs équipés du nouveau groupe motopropulseur intégré S13."
+                  }
+                },
+                {
+                  "id": "s13-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "call-sales-s13-fr"
+                      },
+                      {
+                        "ctaId": "request-s13-information-fr"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2a29"
+        }
+      }
+    }
+  ]
+}
