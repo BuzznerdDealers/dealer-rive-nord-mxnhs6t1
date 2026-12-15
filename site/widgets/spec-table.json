@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "id": "spec-table",
+  "label": "Spec table",
+  "description": "A two-column table of components and their details, drawn as a real table.",
+  "category": "content",
+  "origin": "user",
+  "props": [
+    {
+      "key": "caption",
+      "type": "text",
+      "label": "Table title",
+      "default": "Specifications"
+    },
+    {
+      "key": "termLabel",
+      "type": "text",
+      "label": "First column heading",
+      "default": "Component"
+    },
+    {
+      "key": "detailLabel",
+      "type": "text",
+      "label": "Second column heading",
+      "default": "Details"
+    },
+    {
+      "key": "rows",
+      "type": "list",
+      "label": "Rows",
+      "fields": [
+        {
+          "key": "term",
+          "type": "text",
+          "label": "Component"
+        },
+        {
+          "key": "detail",
+          "type": "text",
+          "label": "Details"
+        }
+      ],
+      "default": [
+        {
+          "term": "First component",
+          "detail": "First detail"
+        },
+        {
+          "term": "Second component",
+          "detail": "Second detail"
+        }
+      ]
+    }
+  ],
+  "html": "<table class=\"st\"><caption>{{caption}}</caption><thead><tr><th scope=\"col\">{{termLabel}}</th><th scope=\"col\">{{detailLabel}}</th></tr></thead><tbody>{{#each rows}}<tr><th scope=\"row\">{{term}}</th><td>{{detail}}</td></tr>{{/each}}</tbody></table>",
+  "css": ".st { width: 100%; border-collapse: collapse; font-size: calc(var(--text-body) * .9375) }\n.st caption { text-align: left; padding: 0 0 14px; font: 700 calc(var(--text-body) * 1.25) / 1.3 var(--font-heading); text-transform: uppercase; letter-spacing: .01em }\n.st thead th { padding: 0 0 10px; text-align: left; font: 700 var(--text-eyebrow) / 1.2 var(--font-heading); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid rgba(255,255,255,.35) }\n.st tbody th, .st tbody td { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.18); text-align: left; vertical-align: top; line-height: 1.5 }\n.st tbody th { font-weight: 700; padding-right: 20px; width: 34% }\n.st tbody td { font-weight: 400; color: rgba(255,255,255,.85) }"
+}

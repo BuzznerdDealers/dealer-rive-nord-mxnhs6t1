@@ -191,6 +191,25 @@
     }
   },
   {
+    "slug": "s13-integrated-powertrain",
+    "title": "S13 Integrated Powertrain",
+    "description": "The International S13 Integrated Powertrain: S13 engine, T14 transmission and dual stage aftertreatment working as one. Demonstrators available.",
+    "path": "/en/s13-integrated-powertrain",
+    "out": "en/s13-integrated-powertrain/index.html",
+    "dir": "s13-integrated-powertrain",
+    "status": "published",
+    "seo": {
+      "title": "International S13 Integrated Powertrain",
+      "ogImage": "/s13/og-s13.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
+  },
+  {
     "slug": "service-fr",
     "title": "Service",
     "description": "Entretien, réparations, alignement des roues de camions lourds sur place, urgence routière 24 heures et vérification SAAQ chez International Rive-Nord.",

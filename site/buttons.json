@@ -554,5 +554,32 @@
     "intent": "about",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "request-s13-information",
+    "label": "Request information",
+    "url": "#s13-request",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "see-s13-specs",
+    "label": "See the specifications",
+    "url": "#specifications",
+    "style": "link",
+    "intent": "about",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "call-sales-s13",
+    "label": "Call 450-625-2415",
+    "url": "tel:+14506252415",
+    "style": "primary",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
   }
 ]
