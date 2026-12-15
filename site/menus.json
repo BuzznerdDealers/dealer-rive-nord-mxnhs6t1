@@ -91,6 +91,12 @@
                   "url": "/en/#contact"
                 },
                 {
+                  "id": "bf-zero",
+                  "label": "Zero Emission",
+                  "type": "page",
+                  "ref": "zero-emission"
+                },
+                {
                   "id": "bf-fin",
                   "label": "Financing & Credit",
                   "type": "url",
@@ -612,6 +618,12 @@
                   "label": "Groupe motopropulseur et brochures",
                   "type": "url",
                   "url": "/fr/#contact"
+                },
+                {
+                  "id": "bf-zero-fr",
+                  "label": "Zéro émission",
+                  "type": "page",
+                  "ref": "zero-emission-fr"
                 },
                 {
                   "id": "bf-fin-fr",
