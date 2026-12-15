@@ -1,0 +1,385 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "bbq-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "bbq-title",
+          "type": "heading",
+          "props": {
+            "text": "Invitation BBQ 2024",
+            "headingLevel": 1,
+            "eyebrow": "Expérience client du groupe motopropulseur intégré S13",
+            "align": "center"
+          }
+        },
+        {
+          "id": "bbq-hero-p",
+          "type": "text",
+          "props": {
+            "text": "Ne manquez pas la visite du groupe motopropulseur intégré S13 d’International®, qui nous rendra visite chez International Rive-Nord le mardi 30 juillet 2024, entre 11 h 30 et 15 h!",
+            "align": "center",
+            "width": "full"
+          }
+        },
+        {
+          "id": "bbq-hero-btn",
+          "type": "buttons",
+          "props": {
+            "items": [
+              {
+                "ctaId": "confirm-bbq-presence-fr"
+              },
+              {
+                "ctaId": "see-bbq-details-fr"
+              }
+            ],
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 160,
+          "paddingBottom": 56,
+          "minHeight": 0
+        },
+        "base": {
+          "minHeight": 460,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center"
+        }
+      }
+    },
+    {
+      "id": "bbq-invite",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "bbq-invite-img",
+          "type": "image",
+          "props": {
+            "image": {
+              "src": "/bbq-2024/bbq-invitation-banner.webp",
+              "alt": "Bannière d’invitation à l’expérience client du groupe motopropulseur intégré S13 : le logo S13 avec la mention « Shift what’s possible », le logo International Rive-Nord Laval, la date du 30 juillet 2024 et le logo Barbecue Diner.",
+              "width": 2976,
+              "height": 771
+            }
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#141414",
+          "paddingBottom": 8
+        }
+      }
+    },
+    {
+      "id": "bbq-glance",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 6,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "bbq-stats",
+          "type": "statBand",
+          "props": {
+            "headingLevel": 2,
+            "stats": [
+              {
+                "value": "30 juillet 2024",
+                "label": "Mardi"
+              },
+              {
+                "value": "11 h 30 – 15 h",
+                "label": "Heure"
+              },
+              {
+                "value": "Laval (Québec)",
+                "label": "International Rive-Nord"
+              }
+            ]
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "bbq-details",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none",
+        "anchor": "details"
+      },
+      "children": [
+        {
+          "id": "bbq-details-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "bbq-where-col",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "bbq-where-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Lieu de l’événement",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "bbq-where-p",
+                  "type": "text",
+                  "props": {
+                    "text": "<strong>International Rive-Nord</strong><br>2700 Étienne-Lenoir<br>Laval (Québec) H7R 0A3<br><a href=\"tel:+14506252415\">450 625-2415</a>"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bbq-about-col",
+              "type": "column",
+              "props": {
+                "span": 7
+              },
+              "children": [
+                {
+                  "id": "bbq-about-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Expérience client du groupe motopropulseur intégré S13",
+                    "headingLevel": 2,
+                    "eyebrow": "Changez ce qui est possible"
+                  }
+                },
+                {
+                  "id": "bbq-about-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Voici le tout nouveau groupe motopropulseur S13 d’International – un système évolué qui combine le moteur S13, la transmission T14 et le système de post-traitement à deux étages pour offrir une économie d’exploitation supérieure, une performance exceptionnelle, la simplicité et la facilité d’entretien. Ces trois composants fonctionnent ensemble de façon transparente comme une seule unité, ce qui en fait la solution idéale pour tous vos besoins de transport."
+                  }
+                },
+                {
+                  "id": "bbq-about-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Profitez de l’occasion pour venir voir la remorque promotionnelle et le centre d’information S13 et T14, qui seront sur place avec nos experts produits! Nous aurons aussi des camions en exposition qui pourront être essayés avec nos représentants des ventes de camions, des promotions sur les pièces, le tout couronné d’un lunch BBQ. <strong>Au menu : porc effiloché, hamburgers, saucisses italiennes, hot-dogs, salades, desserts et plus encore</strong>. Notez la date à votre calendrier et joignez-vous à nous pour cette expérience inoubliable. Nous espérons vous y voir!"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "bbq-confirm",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none",
+        "anchor": "confirm"
+      },
+      "children": [
+        {
+          "id": "bbq-confirm-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "bbq-confirm-col",
+              "type": "column",
+              "props": {
+                "span": 9
+              },
+              "children": [
+                {
+                  "id": "bbq-confirm-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Veuillez confirmer votre présence",
+                    "headingLevel": 2,
+                    "eyebrow": "RSVP"
+                  }
+                },
+                {
+                  "id": "bbq-confirm-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Veuillez confirmer votre présence, ainsi que le nombre de personnes qui participeront à l’événement, à l’adresse courriel <a href=\"mailto:info@inter-rivenord.com\">info@inter-rivenord.com</a>."
+                  }
+                },
+                {
+                  "id": "bbq-confirm-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "confirm-bbq-presence-fr"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2a29"
+        }
+      }
+    },
+    {
+      "id": "bbq-graphic",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "bbq-graphic-img",
+          "type": "image",
+          "props": {
+            "image": {
+              "src": "/bbq-2024/bbq-s13-engine.webp",
+              "alt": "Le moteur S13 d’International avec son unité de post-traitement, sur un fond blanc et orange.",
+              "width": 2973,
+              "height": 738
+            }
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#141414",
+          "paddingTop": 8
+        }
+      }
+    },
+    {
+      "id": "bbq-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none",
+        "anchor": "faq"
+      },
+      "children": [
+        {
+          "id": "bbq-faq-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "bbq-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "bbq-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Questions fréquentes.",
+                    "headingLevel": 2,
+                    "eyebrow": "FAQ sur le BBQ 2024"
+                  }
+                },
+                {
+                  "id": "bbq-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "Quand a lieu l’événement BBQ 2024?",
+                          "a": "Le mardi 30 juillet 2024, entre 11 h 30 et 15 h."
+                        },
+                        {
+                          "q": "Où l’événement a-t-il lieu?",
+                          "a": "Chez International Rive-Nord, 2700 Étienne-Lenoir, Laval (Québec) H7R 0A3. Vous pouvez joindre le concessionnaire au 450 625-2415."
+                        },
+                        {
+                          "q": "Qu’est-ce que l’expérience client du groupe motopropulseur intégré S13?",
+                          "a": "C’est une visite du groupe motopropulseur intégré S13 d’International®, un système évolué qui combine le moteur S13, la transmission T14 et le système de post-traitement à deux étages pour offrir une économie d’exploitation supérieure, une performance exceptionnelle, la simplicité et la facilité d’entretien."
+                        },
+                        {
+                          "q": "Que trouvera-t-on à l’événement?",
+                          "a": "La remorque promotionnelle et le centre d’information S13 et T14 seront sur place avec des experts produits. Des camions seront en exposition et pourront être essayés avec les représentants des ventes de camions, en plus de promotions sur les pièces et d’un lunch BBQ."
+                        },
+                        {
+                          "q": "Qu’y a-t-il au menu?",
+                          "a": "Porc effiloché, hamburgers, saucisses italiennes, hot-dogs, salades, desserts et plus encore."
+                        },
+                        {
+                          "q": "Comment confirmer ma présence?",
+                          "a": "Envoyez un courriel à info@inter-rivenord.com pour confirmer votre présence et indiquer le nombre de personnes qui participeront."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    }
+  ]
+}

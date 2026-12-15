@@ -198,6 +198,12 @@
                   "label": "Search Inventory",
                   "type": "inventory",
                   "ref": "search"
+                },
+                {
+                  "id": "pt-bbq",
+                  "label": "BBQ 2024 Invitation",
+                  "type": "page",
+                  "ref": "bbq-2024-invitation"
                 }
               ]
             },
@@ -727,6 +733,12 @@
                   "label": "Rechercher dans l'inventaire",
                   "type": "inventory",
                   "ref": "search"
+                },
+                {
+                  "id": "pt-bbq-fr",
+                  "label": "Invitation BBQ 2024",
+                  "type": "page",
+                  "ref": "bbq-2024-invitation-fr"
                 }
               ]
             },

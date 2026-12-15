@@ -1,0 +1,91 @@
+/* BBQ 2024 Invitation page. Layout follows the Sun State pages; colours and type are the site's own tokens. */
+
+[data-bz-node="bbq-hero-p"] { max-width: 62ch; margin-inline: auto; line-height: 1.6 }
+
+/* The invitation graphic is the dealer's own artwork: shown whole, never cropped, on its own dark band. */
+[data-bz-node="bbq-invite-img"], [data-bz-node="bbq-graphic-img"] { padding: 0 }
+[data-bz-node="bbq-invite-img"] .bz-container, [data-bz-node="bbq-graphic-img"] .bz-container { padding: 0 24px; max-width: 1200px }
+[data-bz-node="bbq-invite-img"] .bz-figure, [data-bz-node="bbq-graphic-img"] .bz-figure { margin: 0 }
+[data-bz-node="bbq-invite-img"] img, [data-bz-node="bbq-graphic-img"] img { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 12px 40px rgba(0, 0, 0, .45) }
+
+/* Date, time and place as three dark tiles, taken from the invitation. */
+[data-bz-node="bbq-stats"] { background: none; padding-block: 0 }
+[data-bz-node="bbq-stats"] .bz-container { padding: 0; max-width: none }
+[data-bz-node="bbq-stats"] .bz-band { display: block }
+[data-bz-node="bbq-stats"] .bz-band > div:empty { display: none }
+[data-bz-node="bbq-stats"] .bz-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px }
+[data-bz-node="bbq-stats"] .bz-stat { border: 0; background: #141414; padding: 32px 28px; border-radius: 3px }
+[data-bz-node="bbq-stats"] .bz-stat__v { font-size: calc(var(--text-h2) * .8); color: #fff; line-height: 1.15 }
+[data-bz-node="bbq-stats"] .bz-stat__l { margin-top: 14px; font-size: var(--text-eyebrow); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 255, 255, .72); line-height: 1.5 }
+
+/* Event location: the invitation's address box, as a card with the brand accent on top. */
+[data-bz-node="bbq-where-col"] { min-width: 0; align-self: start; background: #141414; border-top: 4px solid var(--accent); border-radius: 3px; padding: 40px 36px }
+[data-bz-node="bbq-where-p"] p { line-height: 1.8; font-size: calc(var(--text-body) * 1.125) }
+[data-bz-node="bbq-about-col"] { min-width: 0 }
+[data-bz-node="bbq-about-p1"], [data-bz-node="bbq-about-p2"] { margin-top: 12px }
+[data-bz-node="bbq-about-p1"] p, [data-bz-node="bbq-about-p2"] p, [data-bz-node="bbq-confirm-p"] p { line-height: 1.75 }
+
+[data-bz-node="bbq-where-p"] a, [data-bz-node="bbq-confirm-p"] a { white-space: nowrap; color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-thickness .15s ease }
+[data-bz-node="bbq-where-p"] a:hover, [data-bz-node="bbq-confirm-p"] a:hover { text-decoration-thickness: 2px }
+[data-bz-node="bbq-confirm-btn"] { margin-top: 24px }
+
+@media (max-width: 1100px) {
+  [data-bz-node="bbq-stats"] .bz-stats { grid-template-columns: 1fr }
+}
+@media (max-width: 860px) {
+  [data-bz-node="bbq-where-col"] { padding: 32px 24px }
+}
+/* A wide column gap times eleven gaps is wider than a phone: drop it when the columns stack. */
+@media (max-width: 640px) {
+  [data-bz-node="bbq-details-row"] { column-gap: 0; row-gap: 32px }
+  [data-bz-node="bbq-invite-img"] .bz-container, [data-bz-node="bbq-graphic-img"] .bz-container { padding: 0 }
+  [data-bz-node="bbq-invite-img"] img, [data-bz-node="bbq-graphic-img"] img { border-radius: 0; box-shadow: none }
+  [data-bz-node="bbq-hero"] h1 { font-size: 34px; line-height: 1.1 }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-bz-node="bbq-where-p"] a, [data-bz-node="bbq-confirm-p"] a { transition: none }
+}
+
+/* Questions and answers: an open list ruled by hairlines, each question a bold uppercase line with a
+   plus on the right that becomes a minus when it is open. It is still the platform's <details>, so it
+   keeps keyboard support, the FAQPage markup and the open/close behaviour; only its look is set here. */
+[data-bz-node="bbq-faq-list"] .bz-faqs { gap: 0; border-bottom: 1px solid rgba(255, 255, 255, .2) }
+[data-bz-node="bbq-faq-list"] .bz-faq { background: none; border: 0; border-radius: 0; padding: 0; border-top: 1px solid rgba(255, 255, 255, .2) }
+[data-bz-node="bbq-faq-list"] .bz-faq summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  padding: 28px 0; list-style: none; cursor: pointer;
+  font-size: calc(var(--text-body) * 1.25); font-weight: 700; line-height: 1.3; letter-spacing: .01em; text-transform: uppercase;
+}
+[data-bz-node="bbq-faq-list"] .bz-faq summary::-webkit-details-marker { display: none }
+[data-bz-node="bbq-faq-list"] .bz-faq summary::marker { content: "" }
+[data-bz-node="bbq-faq-list"] .bz-faq summary::after {
+  content: ""; flex: none; width: 16px; height: 16px;
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 100% no-repeat;
+  transition: background-size .2s ease;
+}
+[data-bz-node="bbq-faq-list"] .bz-faq[open] summary::after {
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 0 no-repeat;
+}
+[data-bz-node="bbq-faq-list"] .bz-faq summary:hover { color: #fff }
+[data-bz-node="bbq-faq-list"] .bz-faq summary:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 2px }
+[data-bz-node="bbq-faq-list"] .bz-faq__a { max-width: 760px; margin: 0; padding: 0 0 28px; font-size: var(--text-body); line-height: 1.65; color: #d9d9d6 }
+@media (max-width: 640px) {
+  [data-bz-node="bbq-faq-list"] .bz-faq summary { padding: 22px 0; font-size: calc(var(--text-body) * 1.1) }
+  [data-bz-node="bbq-faq-list"] .bz-faq__a { padding-bottom: 22px }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-bz-node="bbq-faq-list"] .bz-faq summary::after { transition: none }
+}
+
+/* French words are longer than their English counterparts ("l’événement", "motopropulseur"): the
+   narrow location card and phone headings step down so they wrap between words, not inside one. */
+@media (max-width: 1100px) {
+  [data-bz-node="bbq-where-col"] h2 { font-size: 28px; line-height: 1.2 }
+}
+@media (max-width: 520px) {
+  main .bz-headingblock h2 { font-size: 26px; line-height: 1.15 }
+}
