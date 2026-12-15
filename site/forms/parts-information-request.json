@@ -1,0 +1,68 @@
+{
+  "id": "parts-information-request",
+  "name": "Information request on parts",
+  "status": "live",
+  "system": false,
+  "surfaces": [
+    "page"
+  ],
+  "intent": "parts-enquiry",
+  "submitLabel": "Submit",
+  "successMessage": "Thank you. Our team will answer you as soon as possible.",
+  "consent": {
+    "enabled": true,
+    "required": true,
+    "text": "I agree to be contacted about this enquiry by phone, text or email."
+  },
+  "fields": [
+    {
+      "id": "pir-name",
+      "type": "full_name",
+      "label": "Full name",
+      "required": true
+    },
+    {
+      "id": "pir-email",
+      "type": "email",
+      "label": "Email",
+      "required": true
+    },
+    {
+      "id": "pir-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false
+    },
+    {
+      "id": "pir-make",
+      "name": "vehicleMake",
+      "type": "single_line",
+      "label": "Make",
+      "required": false
+    },
+    {
+      "id": "pir-model",
+      "name": "vehicleModel",
+      "type": "single_line",
+      "label": "Model",
+      "required": false
+    },
+    {
+      "id": "pir-comments",
+      "type": "paragraph",
+      "label": "Comments",
+      "required": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "pir-default",
+      "name": "Parts desk",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "parts-manager",
+      "scopeMode": "dynamic"
+    }
+  ]
+}
