@@ -500,5 +500,23 @@
     "intent": "call-dealer",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "request-training-fr",
+    "label": "Demander de l’information",
+    "url": "#training-request",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "call-trainer-fr",
+    "label": "Appeler le 438 406-7894",
+    "url": "tel:+14384067894",
+    "style": "primary",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
   }
 ]
