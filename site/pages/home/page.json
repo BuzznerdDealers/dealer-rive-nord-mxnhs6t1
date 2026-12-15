@@ -10,27 +10,6 @@
         "align": "center",
         "minHeight": "full"
       },
-      "children": [
-        {
-          "id": "hero",
-          "type": "hero",
-          "props": {
-            "headingLevel": 1,
-            "headline": "Your trusted partner for trucks, trailers, and more.",
-            "showSearch": true,
-            "eyebrow": "Celebrating 25 years · Tampa · Davenport · Sarasota · Brooksville, FL"
-          }
-        },
-        {
-          "id": "hero-links",
-          "type": "menu",
-          "props": {
-            "menuId": "hero-brands",
-            "layout": "horizontal",
-            "align": "center"
-          }
-        }
-      ],
       "styles": {
         "tablet": {
           "paddingTop": 120
@@ -50,7 +29,27 @@
           "backgroundSize": "cover",
           "backgroundPosition": "center"
         }
-      }
+      },
+      "children": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "props": {
+            "headingLevel": 1,
+            "headline": "Your trusted partner for trucks, trailers, and more.",
+            "showSearch": true
+          }
+        },
+        {
+          "id": "hero-links",
+          "type": "menu",
+          "props": {
+            "menuId": "hero-brands",
+            "layout": "horizontal",
+            "align": "center"
+          }
+        }
+      ]
     },
     {
       "id": "about",
@@ -136,7 +135,8 @@
               "styles": {
                 "base": {
                   "background": "#2a2a29",
-                  "minHeight": 480
+                  "minHeight": 480,
+                  "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/6f/version-3.1-a-visuel-liquidation-demonstrateurs-english-1563x658.png"
                 }
               },
               "children": []
