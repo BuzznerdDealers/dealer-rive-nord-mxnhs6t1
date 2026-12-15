@@ -319,8 +319,8 @@
                 {
                   "id": "ab-contact",
                   "label": "Contact Us",
-                  "type": "url",
-                  "url": "/en/#contact"
+                  "type": "page",
+                  "ref": "contact-us"
                 }
               ]
             }
@@ -854,8 +854,8 @@
                 {
                   "id": "ab-contact-fr",
                   "label": "Nous joindre",
-                  "type": "url",
-                  "url": "/fr/#contact"
+                  "type": "page",
+                  "ref": "contact-us-fr"
                 }
               ]
             }
