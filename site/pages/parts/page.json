@@ -115,6 +115,78 @@
       ]
     },
     {
+      "id": "parts-offer",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "parts-offer-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "parts-offer-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "parts-offer-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "What our parts department offers",
+                    "headingLevel": 2,
+                    "eyebrow": "Parts"
+                  }
+                },
+                {
+                  "id": "parts-offer-p",
+                  "type": "text",
+                  "props": {
+                    "text": "From everyday wear items to the parts that keep a truck on the road, our team can help you find the right part and get it to you quickly."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "parts-offer-grid",
+          "type": "serviceGrid",
+          "props": {
+            "headingLevel": 2,
+            "items": [
+              {
+                "label": "Truck and fleet parts",
+                "desc": "Wheels, brake drums, clutch components, filters and more, from a large inventory of quality parts.",
+                "cta": {
+                  "ctaId": "parts-catalogue"
+                }
+              },
+              {
+                "label": "Accessories and electrical",
+                "desc": "Warning lights, lighting, batteries and other accessories to equip and maintain your vehicles.",
+                "cta": {
+                  "ctaId": "request-part"
+                }
+              },
+              {
+                "label": "Maintenance and repair",
+                "desc": "Our team ensures the maintenance and repair of your vehicles, so the right part is fitted with the right service.",
+                "cta": {
+                  "ctaId": "explore-service"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "parts-order",
       "type": "section",
       "props": {
@@ -190,6 +262,183 @@
       ]
     },
     {
+      "id": "parts-online",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "parts-online-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "parts-online-copy",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center",
+                "padding": 7
+              },
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              },
+              "children": [
+                {
+                  "id": "parts-online-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Browse parts online, anytime.",
+                    "headingLevel": 2,
+                    "eyebrow": "Online parts catalogue"
+                  }
+                },
+                {
+                  "id": "parts-online-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Search our online catalogue to see the parts we carry before you call or visit. If you cannot find the part you need, or you do not have a part number, send us a request with the form on this page and our team will take it from there."
+                  }
+                },
+                {
+                  "id": "parts-online-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "parts-catalogue"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "parts-online-media",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "parts-online-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "https://vendure.buzznerdrv.com/assets/source/2f/parts.jpg",
+                      "alt": "The parts department"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "parts-svc",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "parts-svc-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "parts-svc-media",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "parts-svc-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "https://vendure.buzznerdrv.com/assets/source/df/service.jpg",
+                      "alt": "The service department"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "parts-svc-copy",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center",
+                "padding": 7
+              },
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              },
+              "children": [
+                {
+                  "id": "parts-svc-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Need help fitting the part?",
+                    "headingLevel": 2,
+                    "eyebrow": "Parts and service"
+                  }
+                },
+                {
+                  "id": "parts-svc-p",
+                  "type": "text",
+                  "props": {
+                    "text": "From routine maintenance to major repairs, our certified technicians keep your equipment running at its best. Ask about service when you order your part, and we will help you plan both."
+                  }
+                },
+                {
+                  "id": "parts-svc-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "explore-service"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "parts-request",
       "type": "section",
       "props": {
@@ -207,6 +456,169 @@
             "headingLevel": 2,
             "intro": "Do you have a question or do you want further information about our products or services? Please fill in the form below. Our team will answer you as soon as possible. Fields marked with an asterisk (*) are required."
           }
+        }
+      ]
+    },
+    {
+      "id": "parts-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "faq"
+      },
+      "children": [
+        {
+          "id": "parts-faq-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "parts-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "parts-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Common questions",
+                    "headingLevel": 2,
+                    "eyebrow": "Parts department FAQ"
+                  }
+                },
+                {
+                  "id": "parts-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "What kinds of parts do you carry?",
+                          "a": "We carry a large inventory of quality parts and accessories for your vehicles, including wheels, brake drums, clutch components, filters, lighting and batteries."
+                        },
+                        {
+                          "q": "How do I order a part?",
+                          "a": "Contact us by phone at 800-735-7368 or send a request with the online form on this page. Tell us the part you need and your vehicle's make and model, and our team will get the part to you in the best delays."
+                        },
+                        {
+                          "q": "Can you help me find a part if I do not have the part number?",
+                          "a": "Yes. Send us your vehicle's make and model and a short description of what you need, in the form on this page or by phone, and our parts team will help you identify the right part."
+                        },
+                        {
+                          "q": "Can I browse parts online?",
+                          "a": "Yes. Our online parts catalogue lets you search and browse parts. For anything you cannot find there, send us a request and we will help."
+                        },
+                        {
+                          "q": "Do you offer delivery?",
+                          "a": "Delivery options depend on the part and your location. Call the parts team or send a request, and we will confirm what is available for you."
+                        },
+                        {
+                          "q": "Where can I get my parts?",
+                          "a": "You can order by phone or online, or visit one of our locations. The addresses, phone numbers and directions for each location are listed on this page."
+                        },
+                        {
+                          "q": "Do you also sell trucks and trailers?",
+                          "a": "Yes. Browse our new and used trucks and trailers in the online inventory, or contact us to talk about your next unit."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "parts-loc",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "location-rail",
+        "values": {
+          "heading": "Find a location near you",
+          "locations": {
+            "source": "locations",
+            "config": {
+              "pagePathPrefix": "/locations"
+            }
+          },
+          "eyebrow": "Our locations"
+        }
+      }
+    },
+    {
+      "id": "parts-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "parts-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "parts-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "parts-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Ready to get on the road?",
+                    "headingLevel": 2,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "parts-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Contact us to find the parts you need, explore our trucks and trailers, or get a financing quote.",
+                    "align": "center",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "parts-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "contact-parts"
+                      }
+                    ],
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "parts-cta-call",
+                  "type": "text",
+                  "props": {
+                    "text": "Call us today: <a href=\"tel:+18007357368\">800-735-7368</a>",
+                    "align": "center",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
         }
       ]
     }
