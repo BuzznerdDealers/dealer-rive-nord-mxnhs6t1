@@ -1,0 +1,54 @@
+{
+  "id": "training-information-request",
+  "name": "Information request on training",
+  "status": "live",
+  "system": false,
+  "surfaces": [
+    "page"
+  ],
+  "intent": "request-info",
+  "submitLabel": "Submit",
+  "successMessage": "Thank you. Our team will answer you as soon as possible.",
+  "consent": {
+    "enabled": true,
+    "required": true,
+    "text": "I agree to be contacted about this enquiry by phone, text or email."
+  },
+  "fields": [
+    {
+      "id": "tir-name",
+      "type": "full_name",
+      "label": "Full name",
+      "required": true
+    },
+    {
+      "id": "tir-email",
+      "type": "email",
+      "label": "Email",
+      "required": true
+    },
+    {
+      "id": "tir-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false
+    },
+    {
+      "id": "tir-comments",
+      "type": "paragraph",
+      "label": "Comments",
+      "required": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "tir-default",
+      "name": "Service desk",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "service-advisor",
+      "scopeMode": "dynamic"
+    }
+  ]
+}
