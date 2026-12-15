@@ -1,0 +1,71 @@
+{
+  "id": "zero-emission-information-request",
+  "name": "Information request on zero emission trucks",
+  "status": "live",
+  "system": false,
+  "surfaces": [
+    "page"
+  ],
+  "intent": "request-info",
+  "submitLabel": "Submit",
+  "successMessage": "Thank you. Our team will answer you as soon as possible.",
+  "consent": {
+    "enabled": true,
+    "required": true,
+    "text": "I agree to be contacted about this enquiry by phone, text or email."
+  },
+  "fields": [
+    {
+      "id": "zir-branch",
+      "name": "branch",
+      "type": "dropdown",
+      "label": "Branch",
+      "required": true,
+      "options": [
+        {
+          "value": "laval",
+          "label": "Laval"
+        },
+        {
+          "value": "gatineau",
+          "label": "Gatineau"
+        }
+      ]
+    },
+    {
+      "id": "zir-name",
+      "type": "full_name",
+      "label": "Full name",
+      "required": true
+    },
+    {
+      "id": "zir-email",
+      "type": "email",
+      "label": "Email",
+      "required": true
+    },
+    {
+      "id": "zir-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false
+    },
+    {
+      "id": "zir-comments",
+      "type": "paragraph",
+      "label": "Comments",
+      "required": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "zir-default",
+      "name": "Sales team",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "sales-manager",
+      "scopeMode": "dynamic"
+    }
+  ]
+}

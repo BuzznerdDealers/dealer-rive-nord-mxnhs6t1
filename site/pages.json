@@ -172,6 +172,25 @@
     }
   },
   {
+    "slug": "zero-emission",
+    "title": "Zero Emission",
+    "description": "The International eMV Series electric truck: 217 km typical range, 342 hp, regenerative braking and lower maintenance than diesel.",
+    "path": "/en/zero-emission",
+    "out": "en/zero-emission/index.html",
+    "dir": "zero-emission",
+    "status": "published",
+    "seo": {
+      "title": "International eMV Series Zero Emission Electric Trucks",
+      "ogImage": "/zero-emission/og-zero-emission.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
+  },
+  {
     "slug": "service-fr",
     "title": "Service",
     "description": "Entretien, réparations, alignement des roues de camions lourds sur place, urgence routière 24 heures et vérification SAAQ chez International Rive-Nord.",
