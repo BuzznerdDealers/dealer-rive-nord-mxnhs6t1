@@ -518,5 +518,23 @@
     "intent": "call-dealer",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "request-emv-information",
+    "label": "Request information",
+    "url": "#zero-emission-request",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "see-emv-features",
+    "label": "See key features",
+    "url": "#key-features",
+    "style": "link",
+    "intent": "about",
+    "newTab": false,
+    "active": true
   }
 ]

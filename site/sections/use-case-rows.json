@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "id": "use-case-rows",
+  "name": "Use-case rows",
+  "css": "[data-bz-node^=\"uc-row\"] { padding-block: 40px; border-top: 1px solid rgb(255 255 255 / 14%) }\n[data-bz-node^=\"uc-row\"]:first-child { border-top: 0 }\n[data-bz-node^=\"uc-img\"] .bz-container { padding: 0; max-width: none }\n[data-bz-node^=\"uc-img\"] img { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 12px 40px rgb(0 0 0 / 45%) }\n[data-bz-node^=\"uc-title\"] h3 { font-size: var(--text-h3); line-height: 1.15; margin: 0 0 16px }\n[data-bz-node^=\"uc-text\"] p { margin: 0; max-width: 46ch; line-height: 1.7; color: rgb(255 255 255 / 82%) }\n@media (min-width: 641px) { [data-bz-node^=\"uc-row\"]:nth-child(even) > .bz-col:first-child { order: 2 } }\n@media (max-width: 640px) { [data-bz-node^=\"uc-row\"] { padding-block: 28px } [data-bz-node^=\"uc-title\"] h3 { font-size: 24px } }\n@media (max-width: 640px) { [data-bz-node^=\"uc-row\"] { column-gap: 0; row-gap: 28px } }",
+  "props": [
+    {
+      "key": "cases",
+      "type": "list",
+      "label": "Use cases",
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "label": "Title"
+        },
+        {
+          "key": "text",
+          "type": "textarea",
+          "label": "Description"
+        },
+        {
+          "key": "image",
+          "type": "image",
+          "label": "Photo"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "uc",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0
+      },
+      "children": [
+        {
+          "id": "uc-row",
+          "type": "row",
+          "props": {
+            "gap": 7,
+            "align": "center",
+            "stackOn": "mobile",
+            "repeat": "cases"
+          },
+          "children": [
+            {
+              "id": "uc-media",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "uc-img",
+                  "type": "image",
+                  "props": {
+                    "image": "{{image}}"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc-copy",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "uc-title",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{title}}",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "uc-text",
+                  "type": "text",
+                  "props": {
+                    "text": "{{text}}"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

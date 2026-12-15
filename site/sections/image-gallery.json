@@ -1,0 +1,80 @@
+{
+  "version": 2,
+  "id": "image-gallery",
+  "name": "Image gallery",
+  "css": "[data-bz-node^=\"ig-pic\"] .bz-container { padding: 0; max-width: none }\n[data-bz-node^=\"ig-pic\"] img { display: block; width: 100%; max-width: 320px; height: auto; margin-inline: auto; border-radius: 2px; box-shadow: 0 10px 30px rgb(0 0 0 / 40%) }\n[data-bz-node^=\"ig-cell\"] { background: #2a2a29; padding: 32px 24px; border-radius: 3px }\n[data-bz-node=\"ig-row\"] { margin-top: 32px }\n@media (max-width: 640px) { [data-bz-node^=\"ig-cell\"] { padding: 24px 20px } }\n@media (max-width: 640px) { [data-bz-node=\"ig-row\"] { column-gap: 0; row-gap: 28px } }",
+  "props": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading"
+    },
+    {
+      "key": "pictures",
+      "type": "list",
+      "label": "Pictures",
+      "fields": [
+        {
+          "key": "image",
+          "type": "image",
+          "label": "Picture"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ig",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "ig-head",
+          "type": "heading",
+          "props": {
+            "text": "{{heading}}",
+            "headingLevel": 2,
+            "eyebrow": "{{eyebrow}}"
+          }
+        },
+        {
+          "id": "ig-row",
+          "type": "row",
+          "props": {
+            "gap": 5,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "ig-cell",
+              "type": "column",
+              "props": {
+                "span": 4,
+                "repeat": "pictures",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "ig-pic",
+                  "type": "image",
+                  "props": {
+                    "image": "{{image}}"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

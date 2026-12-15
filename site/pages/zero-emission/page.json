@@ -1,0 +1,503 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "zem-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "zem-title",
+          "type": "heading",
+          "props": {
+            "text": "eMV™ Series – Zero Emission",
+            "headingLevel": 1,
+            "align": "center",
+            "eyebrow": "International® eMV™ Series"
+          }
+        },
+        {
+          "id": "zem-hero-p",
+          "type": "text",
+          "props": {
+            "text": "A typical range of 217 km, acceleration equal to or better than diesel and lower maintenance than diesel, with turn-key charging solutions from the International® Zero Emissions Team.",
+            "align": "center",
+            "width": "full"
+          }
+        },
+        {
+          "id": "zem-hero-btn",
+          "type": "buttons",
+          "props": {
+            "items": [
+              {
+                "ctaId": "request-emv-information"
+              },
+              {
+                "ctaId": "see-emv-features"
+              }
+            ],
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 150,
+          "paddingBottom": 56
+        },
+        "base": {
+          "minHeight": 460,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center"
+        }
+      }
+    },
+    {
+      "id": "zem-features",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "key-features",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "zem-features-row",
+          "type": "row",
+          "props": {
+            "gap": 7,
+            "align": "center",
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "zem-features-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "zem-features-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "International® eMV™ Series key features.",
+                    "headingLevel": 2,
+                    "eyebrow": "Key features"
+                  }
+                },
+                {
+                  "id": "zem-features-list",
+                  "type": "check-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Typical range: 217 km*"
+                      },
+                      {
+                        "text": "Peak power: 342 hp (210 kWh Lithium Iron Phosphate (LFP) Battery)**"
+                      },
+                      {
+                        "text": "3 levels of regenerative braking"
+                      },
+                      {
+                        "text": "Acceleration equal to or better than diesel"
+                      },
+                      {
+                        "text": "Battery Thermal Management System (BTMS) using standard red coolant"
+                      },
+                      {
+                        "text": "Lower maintenance compared to diesel"
+                      },
+                      {
+                        "text": "Available turn-key charging solutions from International® Zero Emissions Team"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "zem-note1",
+                  "type": "text",
+                  "props": {
+                    "text": "*Actual range is based on environmental conditions, driving behaviors, diminishing loads and maximum use of regenerative braking, etc."
+                  }
+                },
+                {
+                  "id": "zem-note2",
+                  "type": "text",
+                  "props": {
+                    "text": "**210 kWh powertrain battery option with 12% held for base charge protection. Actual range is based on environmental conditions, driving behaviors, etc."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "zem-features-media",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "zem-features-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/zero-emission/emv-series-hero.webp",
+                      "alt": "Three International eMV Series electric trucks parked side by side: a white service truck, a red dump truck and a blue box truck.",
+                      "width": 1137,
+                      "height": 549
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zem-stats",
+          "type": "statBand",
+          "props": {
+            "headingLevel": 2,
+            "stats": [
+              {
+                "value": "217 km",
+                "label": "Typical range*"
+              },
+              {
+                "value": "342 hp",
+                "label": "Peak power**"
+              },
+              {
+                "value": "3",
+                "label": "Levels of regenerative braking"
+              }
+            ]
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "zem-jobs-head",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "applications"
+      },
+      "children": [
+        {
+          "id": "zem-jobs-head-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "zem-jobs-head-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "zem-jobs-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Getting the job done.",
+                    "headingLevel": 2,
+                    "eyebrow": "The eMV™ Series at work"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zem-jobs",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "use-case-rows",
+        "values": {
+          "cases": [
+            {
+              "title": "Delivery",
+              "text": "Need to make local deliveries? You can count on the eMV™ Series to get the goods from point A to point B and anywhere in between. Plus the eMV™ Series may be able to access certain roads and urban areas where diesel trucks are not permitted, opening even more business opportunities.",
+              "image": {
+                "src": "/zero-emission/delivery.webp",
+                "alt": "An International eMV Series box truck making a local delivery outside a restaurant at dusk.",
+                "width": 1062,
+                "height": 444
+              }
+            },
+            {
+              "title": "Service",
+              "text": "Thanks to an advanced ePTO system available from the factory, a wide range of service bodies can be mounted. The near-silent power means operators in a bucket can now easily communicate with those below, enhancing both safety and productivity at the jobsite.",
+              "image": {
+                "src": "/zero-emission/service-body.webp",
+                "alt": "An International eMV Series service truck with a raised bucket working beside a building, with traffic cones around it.",
+                "width": 1062,
+                "height": 438
+              }
+            },
+            {
+              "title": "Landscaping",
+              "text": "Landscaping jobs require the transportation of a wide variety of tools and equipment while leaving room for the removal of branches, leaves and whatever else needs to go. This means a stake body is the preferred truck. The eMV™ Series stake body truck can handle whatever the job requires while driving in neighborhoods and municipalities without creating emissions or noise.",
+              "image": {
+                "src": "/zero-emission/landscaping.webp",
+                "alt": "An International eMV Series stake body truck on a gravel path at a garden centre.",
+                "width": 1062,
+                "height": 441
+              }
+            },
+            {
+              "title": "Construction",
+              "text": "Construction takes both skill and capability. The eMV™ Series dump truck is ready to get to work on the jobsite. Offering all the toughness the diesel MV Series is known for, the eMV™ Series can haul, transport, and dump quietly and efficiently. In some cases, the eMV™ Series may be able to operate in places a diesel truck may not be appropriate, like a city park or inside a convention center.",
+              "image": {
+                "src": "/zero-emission/construction.webp",
+                "alt": "A red International eMV Series dump truck on a jobsite at sunset.",
+                "width": 1062,
+                "height": 441
+              }
+            },
+            {
+              "title": "Refrigerated",
+              "text": "Equipped with the ePower feature, the eMV™ Series refrigerated truck gets power directly from the vehicle’s battery pack, which provides the electricity needed to keep cargo at optimal temperatures.",
+              "image": {
+                "src": "/zero-emission/refrigerated.webp",
+                "alt": "A blue International eMV Series refrigerated truck driving along a bridge.",
+                "width": 1062,
+                "height": 441
+              }
+            }
+          ]
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "zem-brochure",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "image-gallery",
+        "values": {
+          "eyebrow": "eMV™ Series",
+          "heading": "Brochure.",
+          "pictures": [
+            {
+              "image": {
+                "src": "/zero-emission/brochure-1.webp",
+                "alt": "International MV Series brochure page showing a blue refrigerated eMV Series truck on a road.",
+                "width": 315,
+                "height": 249
+              }
+            },
+            {
+              "image": {
+                "src": "/zero-emission/brochure-2.webp",
+                "alt": "International MV Series brochure page showing a red eMV Series truck at a gravel site with a worker in a safety vest.",
+                "width": 315,
+                "height": 249
+              }
+            },
+            {
+              "image": {
+                "src": "/zero-emission/brochure-3.webp",
+                "alt": "International eMV Series brochure page showing a white bucket truck and a worker in a hard hat and safety vest.",
+                "width": 318,
+                "height": 249
+              }
+            }
+          ]
+        }
+      },
+      "children": []
+    },
+    {
+      "id": "zem-request",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "zero-emission-request"
+      },
+      "children": [
+        {
+          "id": "zem-request-form",
+          "type": "form",
+          "props": {
+            "formId": "zero-emission-information-request",
+            "heading": "Information request",
+            "headingLevel": 2,
+            "intro": "Do you have a question or do you want further information about our products or services? Please fill in the form below. Our team will answer you as soon as possible. Fields marked with an asterisk (*) are required."
+          }
+        }
+      ]
+    },
+    {
+      "id": "zem-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "faq",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "zem-faq-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "zem-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "zem-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Common questions.",
+                    "headingLevel": 2,
+                    "eyebrow": "eMV™ Series FAQ"
+                  }
+                },
+                {
+                  "id": "zem-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "What is the typical range of the International eMV Series?",
+                          "a": "The typical range is 217 km. Actual range is based on environmental conditions, driving behaviors, diminishing loads and maximum use of regenerative braking, etc."
+                        },
+                        {
+                          "q": "How much power does the eMV Series have?",
+                          "a": "Peak power is 342 hp, with a 210 kWh Lithium Iron Phosphate (LFP) battery. The 210 kWh powertrain battery option has 12% held for base charge protection. Actual range is based on environmental conditions, driving behaviors, etc."
+                        },
+                        {
+                          "q": "Does the eMV Series have regenerative braking?",
+                          "a": "Yes. It has 3 levels of regenerative braking."
+                        },
+                        {
+                          "q": "How does the eMV Series accelerate compared with a diesel truck?",
+                          "a": "Acceleration is equal to or better than diesel."
+                        },
+                        {
+                          "q": "Is maintenance lower than on a diesel truck?",
+                          "a": "Yes. The eMV Series has lower maintenance compared to diesel. Its Battery Thermal Management System (BTMS) uses standard red coolant."
+                        },
+                        {
+                          "q": "Are charging solutions available?",
+                          "a": "Yes. Turn-key charging solutions are available from the International® Zero Emissions Team."
+                        },
+                        {
+                          "q": "What jobs can the eMV Series do?",
+                          "a": "It is shown at work in delivery, service, landscaping, construction and refrigerated applications. An ePTO system available from the factory lets a wide range of service bodies be mounted, and the ePower feature powers a refrigerated body directly from the vehicle’s battery pack."
+                        },
+                        {
+                          "q": "Can the eMV Series go where diesel trucks are not permitted?",
+                          "a": "It may be able to access certain roads and urban areas where diesel trucks are not permitted, and in some cases operate in places a diesel truck may not be appropriate, like a city park or inside a convention center."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "zem-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "zem-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "zem-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "zem-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Request information on the eMV™ Series.",
+                    "headingLevel": 2,
+                    "eyebrow": "Zero emission"
+                  }
+                },
+                {
+                  "id": "zem-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Send us your questions and our team will answer you as soon as possible."
+                  }
+                },
+                {
+                  "id": "zem-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "request-emv-information"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2a29"
+        }
+      }
+    }
+  ]
+}
