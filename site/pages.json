@@ -153,6 +153,25 @@
     }
   },
   {
+    "slug": "training-centre",
+    "title": "Training Centre",
+    "description": "Technician training on International trucks at our Dorval centre with a Navistar Accredited Trainer: engines, electrical, diagnostics and an apprentice course.",
+    "path": "/en/training-centre",
+    "out": "en/training-centre/index.html",
+    "dir": "training-centre",
+    "status": "published",
+    "seo": {
+      "title": "Training Centre for International Trucks",
+      "ogImage": "/training/og-training.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
+  },
+  {
     "slug": "service-fr",
     "title": "Service",
     "description": "Entretien, réparations, alignement des roues de camions lourds sur place, urgence routière 24 heures et vérification SAAQ chez International Rive-Nord.",

@@ -1,0 +1,444 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "trn-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "trn-title",
+          "type": "heading",
+          "props": {
+            "text": "Training Centre",
+            "headingLevel": 1,
+            "align": "center",
+            "eyebrow": "International Rive-Nord"
+          }
+        },
+        {
+          "id": "trn-hero-p",
+          "type": "text",
+          "props": {
+            "text": "Do you need training for your technicians? We have a training centre at our Service Location in Dorval with a Navistar Accredited Trainer.",
+            "align": "center",
+            "width": "full"
+          }
+        },
+        {
+          "id": "trn-hero-btn",
+          "type": "buttons",
+          "props": {
+            "items": [
+              {
+                "ctaId": "request-training"
+              }
+            ],
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 150,
+          "paddingBottom": 56
+        },
+        "base": {
+          "minHeight": 460,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center"
+        }
+      }
+    },
+    {
+      "id": "trn-offer",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "training"
+      },
+      "children": [
+        {
+          "id": "trn-offer-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "trn-offer-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "trn-offer-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/training/workshop.webp",
+                      "alt": "The Dorval training centre: a blue International tractor and a silver truck chassis with engine and electrical training stands on the workshop floor.",
+                      "width": 1238,
+                      "height": 926
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "trn-offer-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "trn-offer-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Training on International products.",
+                    "headingLevel": 2,
+                    "eyebrow": "What we teach"
+                  }
+                },
+                {
+                  "id": "trn-offer-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "We offer training on International products:"
+                  }
+                },
+                {
+                  "id": "trn-offer-list",
+                  "type": "check-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Engines"
+                      },
+                      {
+                        "text": "Electrical"
+                      },
+                      {
+                        "text": "All International diagnostic software"
+                      },
+                      {
+                        "text": "Aftertreatment"
+                      },
+                      {
+                        "text": "Air conditioning system"
+                      },
+                      {
+                        "text": "And more"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "trn-offer-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "We can provide you with tailor-made training according to your needs."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trn-course",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "apprentices"
+      },
+      "children": [
+        {
+          "id": "trn-course-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "trn-course-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "trn-course-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Apprentice training course.",
+                    "headingLevel": 2,
+                    "eyebrow": "Three-day course"
+                  }
+                },
+                {
+                  "id": "trn-course-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "We have set up a three day training course for apprentices which includes:"
+                  }
+                },
+                {
+                  "id": "trn-course-list",
+                  "type": "check-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Technical information search"
+                      },
+                      {
+                        "text": "Brake adjustment"
+                      },
+                      {
+                        "text": "Clutch adjustment"
+                      },
+                      {
+                        "text": "Fifth wheel adjustment"
+                      },
+                      {
+                        "text": "Basic electrical"
+                      },
+                      {
+                        "text": "Basic diagnosis for cranking and charging system"
+                      },
+                      {
+                        "text": "And more"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "trn-course-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "There is also the possibility of renting classrooms for your training needs."
+                  }
+                },
+                {
+                  "id": "trn-course-p3",
+                  "type": "text",
+                  "props": {
+                    "text": "For more information you can reach our trainer Michel Poissant at <a href=\"tel:+14384067894\">438 406-7894</a> or by <a href=\"#training-request\">filling out the form</a> below."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "trn-course-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "trn-course-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/training/classroom.webp",
+                      "alt": "A training classroom with desks, orange office chairs and a wall-mounted screen at the front of the room.",
+                      "width": 1238,
+                      "height": 928
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trn-request",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "training-request"
+      },
+      "children": [
+        {
+          "id": "trn-request-form",
+          "type": "form",
+          "props": {
+            "formId": "training-information-request",
+            "heading": "Information request on training",
+            "headingLevel": 2,
+            "intro": "Do you have a question about our training or want to rent a classroom? Please fill in the form below. Our team will answer you as soon as possible. Fields marked with an asterisk (*) are required."
+          }
+        }
+      ]
+    },
+    {
+      "id": "trn-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "faq",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "trn-faq-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "trn-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "trn-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Common questions.",
+                    "headingLevel": 2,
+                    "eyebrow": "Training centre FAQ"
+                  }
+                },
+                {
+                  "id": "trn-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "Where is the training centre?",
+                          "a": "Our training centre is at our Service Location in Dorval, with a Navistar Accredited Trainer."
+                        },
+                        {
+                          "q": "What training do you offer?",
+                          "a": "We offer training on International products: engines, electrical, all International diagnostic software, aftertreatment, the air conditioning system and more."
+                        },
+                        {
+                          "q": "Can the training be tailored to my needs?",
+                          "a": "Yes. We can provide you with tailor-made training according to your needs."
+                        },
+                        {
+                          "q": "Is there a course for apprentices?",
+                          "a": "Yes. We have set up a three day training course for apprentices which includes technical information search, brake adjustment, clutch adjustment, fifth wheel adjustment, basic electrical, basic diagnosis for the cranking and charging system, and more."
+                        },
+                        {
+                          "q": "Can I rent a classroom for my own training?",
+                          "a": "Yes. There is also the possibility of renting classrooms for your training needs."
+                        },
+                        {
+                          "q": "Who do I contact for more information?",
+                          "a": "You can reach our trainer Michel Poissant at 438 406-7894 or fill out the information request form on this page."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "trn-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "trn-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "trn-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "trn-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Contact our trainer.",
+                    "headingLevel": 2,
+                    "eyebrow": "Need training?"
+                  }
+                },
+                {
+                  "id": "trn-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Call Michel Poissant or send an information request, and our team will answer you as soon as possible."
+                  }
+                },
+                {
+                  "id": "trn-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "call-trainer"
+                      },
+                      {
+                        "ctaId": "request-training"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2a29"
+        }
+      }
+    }
+  ]
+}

@@ -482,5 +482,23 @@
     "intent": "call-dealer",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "request-training",
+    "label": "Request training information",
+    "url": "#training-request",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "call-trainer",
+    "label": "Call 438 406-7894",
+    "url": "tel:+14384067894",
+    "style": "primary",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
   }
 ]

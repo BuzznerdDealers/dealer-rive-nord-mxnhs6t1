@@ -1,0 +1,93 @@
+/* Training Centre page. Layout follows the Sun State service pages; colours and type are the site's own tokens. */
+
+[data-bz-node="trn-hero"] { background: radial-gradient(ellipse 70% 120% at 50% 0%, #2a2a29 0%, #141414 70%) }
+[data-bz-node="trn-hero-p"] { max-width: 56ch; margin-inline: auto }
+
+/* Links inside the copy are told apart from the text around them without relying on colour. */
+[data-bz-node="trn-course-p3"] a { white-space: nowrap; color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-thickness .15s ease }
+[data-bz-node="trn-course-p3"] a:hover { text-decoration-thickness: 2px }
+
+/* The two photographs fill their half of the row edge to edge; the copy sits on a dark panel beside them. */
+[data-bz-node="trn-offer-media"], [data-bz-node="trn-course-media"] { position: relative; min-height: 460px; background: #141414 }
+[data-bz-node="trn-offer-img"], [data-bz-node="trn-course-img"] { position: absolute; inset: 0; padding: 0 }
+[data-bz-node="trn-offer-img"] .bz-figure, [data-bz-node="trn-course-img"] .bz-figure { margin: 0; height: 100% }
+[data-bz-node="trn-offer-img"] .bz-container, [data-bz-node="trn-course-img"] .bz-container { padding: 0; max-width: none; height: 100% }
+[data-bz-node="trn-offer-img"] img, [data-bz-node="trn-course-img"] img { display: block; width: 100%; height: 100%; object-fit: cover }
+[data-bz-node="trn-offer-copy"], [data-bz-node="trn-course-copy"] { padding-block: 72px }
+[data-bz-node="trn-offer-copy"] .bz-block--text, [data-bz-node="trn-course-copy"] .bz-block--text { margin-top: 20px }
+[data-bz-node="trn-offer-list"], [data-bz-node="trn-course-list"] { margin-top: 20px }
+[data-bz-node="trn-offer-copy"] .bz-block--heading, [data-bz-node="trn-course-copy"] .bz-block--heading { margin-bottom: 4px }
+[data-bz-node="trn-course"] { background: #21211f }
+
+/* The request form is one wide panel: contact details on the left, comments on the right. */
+[data-bz-node="trn-request-form"] .bz-formblock { background: #2a2a29; padding: 56px 64px; border-radius: 3px }
+[data-bz-node="trn-request-form"] .bz-lede { max-width: 62ch; margin: 0 0 32px }
+[data-bz-node="trn-request-form"] .bz-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; row-gap: 14px; max-width: none; padding: 0; background: none; border: 0 }
+[data-bz-node="trn-request-form"] .bz-form__t { display: none }
+[data-bz-node="trn-request-form"] .bz-form > * { grid-column: 1 }
+[data-bz-node="trn-request-form"] .bz-field { width: auto; max-width: none; flex: none; min-width: 0 }
+[data-bz-node="trn-request-form"] .bz-field[data-bz-field="tir-comments"] { grid-column: 2; grid-row: 1 / span 3; display: flex; flex-direction: column }
+[data-bz-node="trn-request-form"] .bz-field[data-bz-field="tir-comments"] textarea { flex: 1; min-height: 150px; resize: vertical }
+[data-bz-node="trn-request-form"] .bz-field--consent { grid-column: 1 / -1; grid-row: 4; font-size: calc(var(--text-body) * .875); line-height: 1.5 }
+[data-bz-node="trn-request-form"] .bz-field--consent input[type="checkbox"] { width: 24px; height: 24px; flex: none }
+[data-bz-node="trn-request-form"] .bz-form > .bz-btn { grid-column: 1; grid-row: 5; align-self: end; min-height: 48px }
+[data-bz-node="trn-request-form"] .bz-form__status { grid-column: 1 / -1; grid-row: 6 }
+[data-bz-node="trn-request-form"] .bz-input { min-height: 48px; min-width: 0; max-width: 100% }
+
+@media (max-width: 860px) {
+  [data-bz-node="trn-offer-media"], [data-bz-node="trn-course-media"] { min-height: 380px }
+  [data-bz-node="trn-offer-copy"], [data-bz-node="trn-course-copy"] { padding: 48px 32px }
+  /* Narrow columns: keep "International" on one line rather than breaking it mid-word. */
+  [data-bz-node="trn-offer-copy"] .bz-block--heading h2, [data-bz-node="trn-course-copy"] .bz-block--heading h2 { font-size: 22px; line-height: 1.2 }
+  [data-bz-node="trn-request-form"] .bz-formblock { padding: 32px 20px }
+  [data-bz-node="trn-request-form"] .bz-form { grid-template-columns: minmax(0, 1fr) }
+  [data-bz-node="trn-request-form"] .bz-form > *,
+  [data-bz-node="trn-request-form"] .bz-field--consent,
+  [data-bz-node="trn-request-form"] .bz-field[data-bz-field="tir-comments"],
+  [data-bz-node="trn-request-form"] .bz-form > .bz-btn,
+  [data-bz-node="trn-request-form"] .bz-form__status { grid-column: 1; grid-row: auto }
+}
+/* The rows stack at 640px: each photograph then sits above or below its copy at its own proportions. */
+@media (max-width: 640px) {
+  [data-bz-node="trn-offer-media"], [data-bz-node="trn-course-media"] { min-height: 0; aspect-ratio: 4 / 3 }
+  [data-bz-node="trn-offer-copy"] .bz-block--heading h2, [data-bz-node="trn-course-copy"] .bz-block--heading h2 { font-size: 24px }
+  [data-bz-node="trn-request-form"] .bz-formblock h2 { font-size: 22px; line-height: 1.2 }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-bz-node="trn-course-p3"] a { transition: none }
+}
+
+/* Questions and answers: an open list ruled by hairlines, each question a bold uppercase line with a
+   plus on the right that becomes a minus when it is open. It is still the platform's <details>, so it
+   keeps keyboard support, the FAQPage markup and the open/close behaviour; only its look is set here. */
+[data-bz-node="trn-faq-list"] .bz-faqs { gap: 0; border-bottom: 1px solid rgba(255, 255, 255, .2) }
+[data-bz-node="trn-faq-list"] .bz-faq { background: none; border: 0; border-radius: 0; padding: 0; border-top: 1px solid rgba(255, 255, 255, .2) }
+[data-bz-node="trn-faq-list"] .bz-faq summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  padding: 28px 0; list-style: none; cursor: pointer;
+  font-size: calc(var(--text-body) * 1.25); font-weight: 700; line-height: 1.3; letter-spacing: .01em; text-transform: uppercase;
+}
+[data-bz-node="trn-faq-list"] .bz-faq summary::-webkit-details-marker { display: none }
+[data-bz-node="trn-faq-list"] .bz-faq summary::marker { content: "" }
+[data-bz-node="trn-faq-list"] .bz-faq summary::after {
+  content: ""; flex: none; width: 16px; height: 16px;
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 100% no-repeat;
+  transition: background-size .2s ease;
+}
+[data-bz-node="trn-faq-list"] .bz-faq[open] summary::after {
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 0 no-repeat;
+}
+[data-bz-node="trn-faq-list"] .bz-faq summary:hover { color: #fff }
+[data-bz-node="trn-faq-list"] .bz-faq summary:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 2px }
+[data-bz-node="trn-faq-list"] .bz-faq__a { max-width: 760px; margin: 0; padding: 0 0 28px; font-size: var(--text-body); line-height: 1.65; color: #d9d9d6 }
+@media (max-width: 640px) {
+  [data-bz-node="trn-faq-list"] .bz-faq summary { padding: 22px 0; font-size: calc(var(--text-body) * 1.1) }
+  [data-bz-node="trn-faq-list"] .bz-faq__a { padding-bottom: 22px }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-bz-node="trn-faq-list"] .bz-faq summary::after { transition: none }
+}
