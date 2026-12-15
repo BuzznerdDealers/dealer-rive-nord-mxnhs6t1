@@ -221,6 +221,55 @@
       }
     },
     {
+      "id": "inv-band",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "inventory"
+      },
+      "children": [
+        {
+          "id": "inv-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "inv-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "inv-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Featured listings",
+                    "headingLevel": 2,
+                    "eyebrow": "Inventory"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "inv-list",
+          "type": "widget",
+          "props": {
+            "widget": "inventory-carousel",
+            "config": {}
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#1c1c1c"
+        }
+      }
+    },
+    {
       "id": "loc-band",
       "type": "sharedSection",
       "props": {
