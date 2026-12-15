@@ -32,15 +32,15 @@
       ],
       "styles": {
         "tablet": {
-          "paddingTop": 150
+          "paddingTop": 120
         },
         "mobile": {
-          "paddingTop": 300
+          "paddingTop": 170
         },
         "base": {
-          "minHeight": 757,
-          "paddingTop": 150,
-          "paddingBottom": 72,
+          "minHeight": 606,
+          "paddingTop": 120,
+          "paddingBottom": 58,
           "background": "#141414",
           "textAlign": "center",
           "display": "flex",
@@ -58,7 +58,8 @@
       "props": {
         "width": "full",
         "paddingY": 0,
-        "background": "none"
+        "background": "none",
+        "anchor": "about"
       },
       "children": [
         {
@@ -493,6 +494,13 @@
                     "text": "Call us today: 800-735-7368",
                     "align": "center",
                     "width": "full"
+                  }
+                },
+                {
+                  "id": "cta-form",
+                  "type": "form",
+                  "props": {
+                    "formId": "request-info"
                   }
                 }
               ]
