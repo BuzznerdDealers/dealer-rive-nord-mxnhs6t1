@@ -26,7 +26,10 @@
           "display": "flex",
           "flexDirection": "column",
           "justifyContent": "center",
-          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/50/emv-image-titre.jpg"
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/50/emv-image-titre.jpg",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center",
+          "backgroundRepeat": "no-repeat"
         }
       },
       "children": [

@@ -1,6 +1,9 @@
 /* Zero Emission page. Layout follows the Sun State zero-emission page; colours and type are the site's own tokens. */
 
-[data-bz-node="zem-hero"] { background: radial-gradient(ellipse 70% 120% at 50% 0%, #2a2a29 0%, #141414 70%) }
+/* The banner photo is set on the block in the dashboard. It fills the band, and a dark overlay sits between it
+   and the text so the headline, summary and buttons stay readable on any photo (white text needs about 4.5:1). */
+[data-bz-node="zem-hero"] { position: relative; isolation: isolate; background-color: #141414 }
+[data-bz-node="zem-hero"]::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(rgb(20 20 20 / 62%), rgb(20 20 20 / 62%)) }
 [data-bz-node="zem-hero-p"] { max-width: 56ch; margin-inline: auto }
 
 /* Key features: the list beside the three-truck photograph on a framed panel, like the reference's intro. */
