@@ -779,7 +779,7 @@
           "label": "Idealease",
           "type": "url",
           "ref": null,
-          "url": null,
+          "url": "#",
           "newTab": false,
           "icon": null,
           "children": []
@@ -789,7 +789,7 @@
           "label": "Fleetrite",
           "type": "url",
           "ref": null,
-          "url": null,
+          "url": "#",
           "newTab": false,
           "icon": null,
           "children": []
