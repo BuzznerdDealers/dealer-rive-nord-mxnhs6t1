@@ -2,7 +2,7 @@
   "version": 2,
   "id": "feature-image-right",
   "name": "Feature — photo right",
-  "css": "[data-bz-node=\"feature-image-right-p\"] p{font-size:14px;line-height:1.8;color:rgb(255 255 255 / 80%);max-width:480px}\n[data-bz-node=\"feature-image-right-btn\"] .bz-btn{background:transparent;color:#fff;border:1px solid rgb(255 255 255 / 70%);border-radius:2px;min-height:0;padding:14px 22px;font:700 11px/1 var(--font-heading);letter-spacing:.06em;text-transform:uppercase}\n[data-bz-node=\"feature-image-right-mediacol\"]{background:#2a2a29;min-height:230px}\n[data-bz-node=\"feature-image-right-img\"] img{width:100%;height:100%;object-fit:cover}",
+  "css": "[data-bz-node=\"feature-image-right-p\"] p{font-size:var(--text-body);line-height:1.8;color:rgb(255 255 255 / 80%);max-width:480px}\n[data-bz-node=\"feature-image-right-btn\"] .bz-btn{background:transparent;color:#fff;border:1px solid rgb(255 255 255 / 70%);border-radius:2px;min-height:0;padding:14px 22px;font:700 var(--text-small)/1 var(--font-heading);letter-spacing:.06em;text-transform:uppercase}\n[data-bz-node=\"feature-image-right-mediacol\"]{background:#2a2a29;min-height:230px}\n[data-bz-node=\"feature-image-right-img\"] img{width:100%;height:100%;object-fit:cover}\n@media (max-width:640px){[data-bz-node=\"feature-image-right-row\"]{column-gap:0;row-gap:24px}}",
   "props": [
     {
       "key": "eyebrow",
