@@ -1,0 +1,145 @@
+{
+  "id": "service-information-request",
+  "name": "Information request on service",
+  "status": "live",
+  "system": false,
+  "surfaces": [
+    "page"
+  ],
+  "intent": "book-service",
+  "submitLabel": "Submit",
+  "successMessage": "Thank you. Our team will answer you as soon as possible.",
+  "consent": {
+    "enabled": true,
+    "required": true,
+    "text": "I agree to be contacted about this enquiry by phone, text or email."
+  },
+  "fields": [
+    {
+      "id": "sir-branch",
+      "name": "branch",
+      "type": "dropdown",
+      "label": "Branch",
+      "required": true,
+      "options": [
+        {
+          "value": "laval",
+          "label": "Laval"
+        },
+        {
+          "value": "gatineau",
+          "label": "Gatineau"
+        }
+      ]
+    },
+    {
+      "id": "sir-name",
+      "type": "full_name",
+      "label": "Full name",
+      "required": true
+    },
+    {
+      "id": "sir-email",
+      "type": "email",
+      "label": "Email",
+      "required": true
+    },
+    {
+      "id": "sir-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false
+    },
+    {
+      "id": "sir-make",
+      "name": "vehicleMake",
+      "type": "single_line",
+      "label": "Make",
+      "required": false
+    },
+    {
+      "id": "sir-model",
+      "name": "vehicleModel",
+      "type": "single_line",
+      "label": "Model",
+      "required": false
+    },
+    {
+      "id": "sir-date1",
+      "name": "appointmentDate1",
+      "type": "date",
+      "label": "1st choice: date",
+      "required": false,
+      "width": "half"
+    },
+    {
+      "id": "sir-time1",
+      "name": "appointmentTime1",
+      "type": "dropdown",
+      "label": "1st choice: time",
+      "required": false,
+      "width": "half",
+      "options": [
+        {
+          "value": "morning",
+          "label": "Morning"
+        },
+        {
+          "value": "midday",
+          "label": "Midday"
+        },
+        {
+          "value": "afternoon",
+          "label": "Afternoon"
+        }
+      ]
+    },
+    {
+      "id": "sir-date2",
+      "name": "appointmentDate2",
+      "type": "date",
+      "label": "2nd choice: date",
+      "required": false,
+      "width": "half"
+    },
+    {
+      "id": "sir-time2",
+      "name": "appointmentTime2",
+      "type": "dropdown",
+      "label": "2nd choice: time",
+      "required": false,
+      "width": "half",
+      "options": [
+        {
+          "value": "morning",
+          "label": "Morning"
+        },
+        {
+          "value": "midday",
+          "label": "Midday"
+        },
+        {
+          "value": "afternoon",
+          "label": "Afternoon"
+        }
+      ]
+    },
+    {
+      "id": "sir-comments",
+      "type": "paragraph",
+      "label": "Comments",
+      "required": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "sir-default",
+      "name": "Service desk",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "service-advisor",
+      "scopeMode": "dynamic"
+    }
+  ]
+}

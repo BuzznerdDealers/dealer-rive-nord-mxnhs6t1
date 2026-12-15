@@ -1,0 +1,753 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "svc-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "svc-title",
+          "type": "heading",
+          "props": {
+            "text": "Service",
+            "headingLevel": 1,
+            "eyebrow": "International Rive-Nord",
+            "align": "center"
+          }
+        },
+        {
+          "id": "svc-hero-p",
+          "type": "text",
+          "props": {
+            "text": "Routine maintenance, wheel alignment and roadside assistance from technicians who specialise in trucks and their operation.",
+            "align": "center",
+            "width": "full"
+          }
+        },
+        {
+          "id": "svc-hero-btn",
+          "type": "buttons",
+          "props": {
+            "items": [
+              {
+                "ctaId": "book-service"
+              }
+            ],
+            "align": "center"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 150,
+          "paddingBottom": 56
+        },
+        "base": {
+          "minHeight": 460,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center"
+        }
+      }
+    },
+    {
+      "id": "svc-intro",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "svc-intro-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "svc-intro-col",
+              "type": "column",
+              "props": {
+                "span": 8
+              },
+              "children": [
+                {
+                  "id": "svc-intro-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Do you need a repair for your truck? The experts at International Rive-Nord are there to offer you an exceptional service. Specialists in trucks and their operation, our technicians are able to provide routine maintenance and any repairs you may need on your vehicle."
+                  }
+                },
+                {
+                  "id": "svc-intro-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "New Service at International Rive-Nord – Laval Dealership. We now offer <a href=\"#alignment\">wheel alignment services</a> directly on site. Book your appointment today and take advantage of our <a href=\"#alignment\">exclusive promotions</a>, available for a limited time."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "svc-stats",
+          "type": "statBand",
+          "props": {
+            "headingLevel": 2,
+            "stats": [
+              {
+                "value": "24 h",
+                "label": "Road emergency, metropolitan region and North"
+              },
+              {
+                "value": "2",
+                "label": "Service units for roadside assistance"
+              },
+              {
+                "value": "SAAQ",
+                "label": "Mandated for mandatory vehicle inspections"
+              }
+            ]
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "svc-offer",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "svc-offer-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "svc-offer-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "svc-offer-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Service that keeps your truck on the road.",
+                    "headingLevel": 2,
+                    "eyebrow": "What we service"
+                  }
+                },
+                {
+                  "id": "svc-offer-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Our technicians provide routine maintenance and any repairs you may need, plus wheel alignment on site, roadside assistance and mandatory SAAQ inspections."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "svc-offer-grid",
+          "type": "serviceGrid",
+          "props": {
+            "headingLevel": 2,
+            "items": [
+              {
+                "label": "Maintenance and repairs",
+                "desc": "Routine maintenance and any repairs you may need, carried out by technicians who specialise in trucks and their operation.",
+                "cta": {
+                  "ctaId": "request-service"
+                }
+              },
+              {
+                "label": "Heavy vehicle alignment",
+                "desc": "On-site wheel alignment with Hunter HawkEye Elite equipment, designed for heavy trucks.",
+                "cta": {
+                  "ctaId": "see-alignment"
+                }
+              },
+              {
+                "label": "24-hour road emergency",
+                "desc": "Roadside assistance and towing in the metropolitan region and the North, with service units you can call directly.",
+                "cta": {
+                  "ctaId": "road-emergency"
+                }
+              },
+              {
+                "label": "SAAQ vehicle inspection",
+                "desc": "Your trucks’ mandatory periodic inspection, with the necessary repairs carried out if you so choose.",
+                "cta": {
+                  "ctaId": "book-inspection"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "svc-align",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "alignment"
+      },
+      "children": [
+        {
+          "id": "svc-align-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "svc-align-media",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "svc-align-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/service/alignment-promotion.webp",
+                      "alt": "Heavy vehicle alignment promotion flyer: a precision service at International Rive-Nord using Hunter HawkEye Elite equipment, the benefits of good alignment, a free steering and suspension inspection with an alignment, and a price list from $65 to $359.",
+                      "width": 832,
+                      "height": 1064
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "svc-align-copy",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "svc-align-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Heavy vehicle alignment.",
+                    "headingLevel": 2,
+                    "eyebrow": "Wheel alignment"
+                  }
+                },
+                {
+                  "id": "svc-align-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Wheel alignment, also called parallelism adjustment, ensures that the tires touch the road at the correct angle. Proper alignment allows the truck to drive straight without pulling to one side and provides stable, safe handling."
+                  }
+                },
+                {
+                  "id": "svc-align-h2",
+                  "type": "heading",
+                  "props": {
+                    "text": "Benefits of good alignment",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "svc-align-benefits",
+                  "type": "check-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Extends tire life"
+                      },
+                      {
+                        "text": "Reduces fuel consumption"
+                      },
+                      {
+                        "text": "Improves stability and comfort"
+                      },
+                      {
+                        "text": "Protects steering and suspension"
+                      },
+                      {
+                        "text": "Increases safety"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "svc-align-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "At International Rive-Nord, our technicians use Hunter HawkEye Elite equipment, specially designed for heavy trucks. This technology allows each axle to be adjusted with millimetric precision according to International’s manufacturing standards. Result: fast, precise and durable alignment."
+                  }
+                },
+                {
+                  "id": "svc-align-h3",
+                  "type": "heading",
+                  "props": {
+                    "text": "When should you get an alignment?",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "svc-align-p3",
+                  "type": "text",
+                  "props": {
+                    "text": "We recommend checking your alignment after the first 20,000 kilometers, or in the spring, when roads have been damaged by winter."
+                  }
+                },
+                {
+                  "id": "svc-align-h4",
+                  "type": "heading",
+                  "props": {
+                    "text": "Current promotion",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "svc-align-p4",
+                  "type": "text",
+                  "props": {
+                    "text": "With the purchase of an alignment service, we offer you a free steering and suspension inspection."
+                  }
+                },
+                {
+                  "id": "svc-prices",
+                  "type": "price-table",
+                  "props": {
+                    "caption": "Alignment prices",
+                    "serviceLabel": "Service",
+                    "priceLabel": "Price",
+                    "items": [
+                      {
+                        "service": "Steering and suspension inspection",
+                        "price": "$99"
+                      },
+                      {
+                        "service": "Front alignment",
+                        "price": "$199"
+                      },
+                      {
+                        "service": "Tandem alignment",
+                        "price": "$199"
+                      },
+                      {
+                        "service": "Complete alignment",
+                        "price": "$310"
+                      },
+                      {
+                        "service": "12-wheel alignment",
+                        "price": "$359"
+                      },
+                      {
+                        "service": "Steering wheel centering",
+                        "price": "$65"
+                      },
+                      {
+                        "service": "Caster correction",
+                        "price": "$95"
+                      },
+                      {
+                        "service": "Caster shim",
+                        "price": "$69"
+                      },
+                      {
+                        "service": "Bump stop adjustment",
+                        "price": "$79"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "svc-align-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "book-alignment"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "svc-emergency",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "emergency",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "svc-emergency-head",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "svc-emergency-headcol",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "svc-emergency-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "24-hour road emergency.",
+                    "headingLevel": 2,
+                    "eyebrow": "Road emergency"
+                  }
+                },
+                {
+                  "id": "svc-emergency-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Metropolitan region and North. For any emergency on the road, contact one of our professionals and benefit from roadside assistance or towing. During closing hours, call one of our service units directly."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "svc-emergency-grid",
+          "type": "serviceGrid",
+          "props": {
+            "headingLevel": 2,
+            "items": [
+              {
+                "label": "Roadside assistance and towing",
+                "desc": "Call our team at 450-625-2415 for roadside assistance or towing.",
+                "cta": {
+                  "ctaId": "call-service-link"
+                }
+              },
+              {
+                "label": "Service unit #1",
+                "desc": "Antoine is at your service. 514-968-5859",
+                "cta": {
+                  "ctaId": "call-unit-1"
+                }
+              },
+              {
+                "label": "Service unit #2",
+                "desc": "Olivier is at your service. 514-266-3161",
+                "cta": {
+                  "ctaId": "call-unit-2"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "svc-saaq",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "inspection"
+      },
+      "children": [
+        {
+          "id": "svc-saaq-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "svc-saaq-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "svc-saaq-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/service/saaq-mandataire.webp",
+                      "alt": "Mandataire de la Société de l’assurance automobile du Québec (SAAQ): vérification de véhicules routiers",
+                      "width": 1312,
+                      "height": 392
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "svc-saaq-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "svc-saaq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Mandated by the SAAQ.",
+                    "headingLevel": 2,
+                    "eyebrow": "Mandatory inspection"
+                  }
+                },
+                {
+                  "id": "svc-saaq-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "As a representative of the Société de l’assurance automobile du Québec (SAAQ), we offer an inspection service for your trucks for your mandatory periodic inspection and we can carry out the necessary repairs if you so choose."
+                  }
+                },
+                {
+                  "id": "svc-saaq-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Contact us to make an appointment. We will be happy to help you!"
+                  }
+                },
+                {
+                  "id": "svc-saaq-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "book-inspection"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "svc-request",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "service-request"
+      },
+      "children": [
+        {
+          "id": "svc-request-form",
+          "type": "form",
+          "props": {
+            "formId": "service-information-request",
+            "heading": "Information request on service",
+            "headingLevel": 2,
+            "intro": "Do you have a question or do you want further information about our products or services? Please fill in the form below. Our team will answer you as soon as possible. Fields marked with an asterisk (*) are required."
+          }
+        }
+      ]
+    },
+    {
+      "id": "svc-faq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "faq",
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "svc-faq-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "svc-faq-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "svc-faq-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Common questions.",
+                    "headingLevel": 2,
+                    "eyebrow": "Service department FAQ"
+                  }
+                },
+                {
+                  "id": "svc-faq-list",
+                  "type": "widget",
+                  "props": {
+                    "widget": "faq",
+                    "config": {
+                      "items": [
+                        {
+                          "q": "Do you offer wheel alignment for heavy trucks?",
+                          "a": "Yes. Our technicians use Hunter HawkEye Elite equipment, specially designed for heavy trucks, to adjust each axle with millimetric precision according to International’s manufacturing standards. The result is a fast, precise and durable alignment."
+                        },
+                        {
+                          "q": "How much does a wheel alignment cost?",
+                          "a": "A front or tandem alignment is $199, a complete alignment is $310, a 12-wheel alignment is $359 and a steering wheel centering is $65. The full price list is in the alignment section of this page."
+                        },
+                        {
+                          "q": "When should I get my alignment checked?",
+                          "a": "We recommend checking your alignment after the first 20,000 kilometers, or in the spring, when roads have been damaged by winter."
+                        },
+                        {
+                          "q": "Is there a current promotion on alignments?",
+                          "a": "Yes. With the purchase of an alignment service, we offer you a free steering and suspension inspection. Our promotions are available for a limited time."
+                        },
+                        {
+                          "q": "What should I do if my truck breaks down on the road?",
+                          "a": "Call us at 450-625-2415 for roadside assistance or towing in the metropolitan region and the North. During closing hours, call a service unit directly: Antoine at 514-968-5859 or Olivier at 514-266-3161."
+                        },
+                        {
+                          "q": "Can you carry out my SAAQ mandatory inspection?",
+                          "a": "Yes. As a representative of the SAAQ, we offer an inspection service for your trucks for your mandatory periodic inspection, and we can carry out the necessary repairs if you so choose. Contact us to make an appointment."
+                        },
+                        {
+                          "q": "How do I book a service appointment?",
+                          "a": "Fill in the request form on this page, with up to two preferred dates, or call us at 450-625-2415. Our team will answer you as soon as possible."
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      }
+    },
+    {
+      "id": "svc-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "svc-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "svc-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "svc-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Contact our service department.",
+                    "headingLevel": 2,
+                    "eyebrow": "Need help?"
+                  }
+                },
+                {
+                  "id": "svc-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Call us or send an appointment request, and our team will answer you as soon as possible."
+                  }
+                },
+                {
+                  "id": "svc-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "call-service"
+                      },
+                      {
+                        "ctaId": "book-service"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2a29"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "id": "price-table",
+  "label": "Price table",
+  "description": "Two columns: a service and its price. Draws a real table so the rows are read out in pairs.",
+  "category": "content",
+  "origin": "user",
+  "props": [
+    {
+      "key": "caption",
+      "type": "text",
+      "label": "Table title",
+      "default": "Prices"
+    },
+    {
+      "key": "serviceLabel",
+      "type": "text",
+      "label": "First column heading",
+      "default": "Service"
+    },
+    {
+      "key": "priceLabel",
+      "type": "text",
+      "label": "Second column heading",
+      "default": "Price"
+    },
+    {
+      "key": "items",
+      "type": "list",
+      "label": "Rows",
+      "fields": [
+        {
+          "key": "service",
+          "type": "text",
+          "label": "Service"
+        },
+        {
+          "key": "price",
+          "type": "text",
+          "label": "Price"
+        }
+      ],
+      "default": [
+        {
+          "service": "First service",
+          "price": "$0"
+        },
+        {
+          "service": "Second service",
+          "price": "$0"
+        }
+      ]
+    }
+  ],
+  "html": "<table class=\"pt\"><caption>{{caption}}</caption><thead><tr><th scope=\"col\">{{serviceLabel}}</th><th scope=\"col\" class=\"pt-p\">{{priceLabel}}</th></tr></thead><tbody>{{#each items}}<tr><th scope=\"row\">{{service}}</th><td class=\"pt-p\">{{price}}</td></tr>{{/each}}</tbody></table>",
+  "css": ".pt { width: 100%; border-collapse: collapse; font-size: var(--text-body) }\n.pt caption { text-align: left; padding: 0 0 14px; font: 700 calc(var(--text-body) * 1.25) / 1.3 var(--font-heading); text-transform: uppercase; letter-spacing: .01em }\n.pt thead th { padding: 0 0 10px; text-align: left; font: 700 var(--text-eyebrow) / 1.2 var(--font-heading); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid rgba(255,255,255,.35) }\n.pt tbody th, .pt tbody td { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.18); text-align: left; font-weight: 400; line-height: 1.4 }\n.pt .pt-p { text-align: right; white-space: nowrap; padding-left: 24px }\n.pt tbody td.pt-p { font-weight: 700; font-variant-numeric: tabular-nums }"
+}

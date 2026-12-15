@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "check-list",
+  "label": "Check list",
+  "description": "A short list of points, each with a check mark.",
+  "category": "content",
+  "origin": "user",
+  "props": [
+    {
+      "key": "items",
+      "type": "list",
+      "label": "Points",
+      "fields": [
+        {
+          "key": "text",
+          "type": "text",
+          "label": "Point"
+        }
+      ],
+      "default": [
+        {
+          "text": "First point"
+        },
+        {
+          "text": "Second point"
+        }
+      ]
+    }
+  ],
+  "html": "<ul class=\"cl\">{{#each items}}<li>{{text}}</li>{{/each}}</ul>",
+  "css": ".cl { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px }\n.cl li { position: relative; padding-left: 32px; font-size: var(--text-body); line-height: 1.5 }\n.cl li::before { content: \"\"; position: absolute; left: 2px; top: .4em; width: 14px; height: 7px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg) }"
+}
