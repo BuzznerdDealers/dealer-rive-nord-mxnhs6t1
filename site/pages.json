@@ -132,5 +132,24 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "service",
+    "title": "Service",
+    "description": "Routine maintenance, repairs, on-site heavy truck wheel alignment, 24-hour road emergency and SAAQ inspection at International Rive-Nord.",
+    "path": "/en/service",
+    "out": "en/service/index.html",
+    "dir": "service",
+    "status": "published",
+    "seo": {
+      "title": "Truck Service, Repair and Wheel Alignment",
+      "ogImage": "/service/og-service.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]

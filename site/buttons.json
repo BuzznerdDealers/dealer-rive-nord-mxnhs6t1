@@ -302,5 +302,95 @@
     "intent": "parts-enquiry",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "book-service",
+    "label": "Book your service appointment",
+    "url": "#service-request",
+    "style": "primary",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "request-service",
+    "label": "Request a service",
+    "url": "#service-request",
+    "style": "link",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "see-alignment",
+    "label": "See alignment prices",
+    "url": "#alignment",
+    "style": "link",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "road-emergency",
+    "label": "Road emergency numbers",
+    "url": "#emergency",
+    "style": "link",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "book-inspection",
+    "label": "Book an inspection",
+    "url": "#service-request",
+    "style": "link",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "book-alignment",
+    "label": "Book an alignment",
+    "url": "#service-request",
+    "style": "link",
+    "intent": "book-service",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "call-service",
+    "label": "Call 450-625-2415",
+    "url": "tel:+14506252415",
+    "style": "primary",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "call-service-link",
+    "label": "Call 450-625-2415",
+    "url": "tel:+14506252415",
+    "style": "link",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "call-unit-1",
+    "label": "Call 514-968-5859",
+    "url": "tel:+15149685859",
+    "style": "link",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "call-unit-2",
+    "label": "Call 514-266-3161",
+    "url": "tel:+15142663161",
+    "style": "link",
+    "intent": "call-dealer",
+    "newTab": false,
+    "active": true
   }
 ]
