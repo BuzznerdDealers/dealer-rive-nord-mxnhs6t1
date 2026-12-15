@@ -268,5 +268,25 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "s13-integrated-powertrain-fr",
+    "title": "Groupe motopropulseur intégré S13",
+    "description": "Groupe motopropulseur intégré S13 d’International : moteur S13, transmission T14 et post-traitement à deux étages conçus comme un tout. Démonstrateurs offerts.",
+    "path": "/fr/s13-groupe-motopropulseur-integre",
+    "out": "fr/s13-groupe-motopropulseur-integre/index.html",
+    "dir": "s13-integrated-powertrain-fr",
+    "group": "fr",
+    "status": "published",
+    "seo": {
+      "title": "Groupe motopropulseur intégré S13 d’International",
+      "ogImage": "/s13/og-s13.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]
