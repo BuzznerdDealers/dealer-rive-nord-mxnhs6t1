@@ -35,7 +35,8 @@
           "props": {
             "text": "Parts",
             "headingLevel": 1,
-            "align": "center"
+            "align": "center",
+            "eyebrow": "International Rive-Nord"
           }
         }
       ]
@@ -204,7 +205,7 @@
             "formId": "parts-information-request",
             "heading": "Information request on parts",
             "headingLevel": 2,
-            "intro": "Do you have a question or do you want further information about our products or services? Please fill in the form below. Our team will answer you as soon as possible."
+            "intro": "Do you have a question or do you want further information about our products or services? Please fill in the form below. Our team will answer you as soon as possible. Fields marked with an asterisk (*) are required."
           }
         }
       ]

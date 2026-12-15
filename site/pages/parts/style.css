@@ -38,3 +38,14 @@
   [data-bz-node="parts-request-form"] .bz-form > .bz-btn,
   [data-bz-node="parts-request-form"] .bz-form__status { grid-column: 1; grid-row: auto }
 }
+
+/* Form text readable at a glance; the consent box is a comfortable touch target. */
+[data-bz-node="parts-request-form"] .bz-field--consent { font-size: calc(var(--text-body) * .875); line-height: 1.5 }
+[data-bz-node="parts-request-form"] .bz-field--consent input[type="checkbox"] { width: 24px; height: 24px; flex: none }
+[data-bz-node="parts-request-form"] .bz-input { min-height: 48px }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-bz-node="parts-intro-p"] a,
+  [data-bz-node="parts-order-p1"] a,
+  [data-bz-node="parts-order-p2"] a { transition: none }
+}
