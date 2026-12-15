@@ -151,5 +151,25 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "service-fr",
+    "title": "Service",
+    "description": "Entretien, réparations, alignement des roues de camions lourds sur place, urgence routière 24 heures et vérification SAAQ chez International Rive-Nord.",
+    "path": "/fr/service",
+    "out": "fr/service/index.html",
+    "dir": "service-fr",
+    "group": "fr",
+    "status": "published",
+    "seo": {
+      "title": "Service de camions, réparation et alignement des roues",
+      "ogImage": "/service/og-service.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]
