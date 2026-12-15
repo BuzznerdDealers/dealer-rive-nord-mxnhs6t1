@@ -298,49 +298,49 @@
               "num": "01",
               "title": "Trucks",
               "desc": "Shop a wide selection of new and used trucks built to handle your business.",
-              "ctaLabel": "Browse trucks →",
+              "ctaLabel": "Browse trucks",
               "ctaUrl": "/store/inventory"
             },
             {
               "num": "02",
               "title": "Trailers",
               "desc": "Explore our trailer inventory of dry vans, reefers, flatbeds, dump trailers and more, from trusted manufacturers like Hyundai Translead and Globe Trailers.",
-              "ctaLabel": "Browse trailers →",
+              "ctaLabel": "Browse trailers",
               "ctaUrl": "/store/inventory"
             },
             {
               "num": "03",
               "title": "Rental",
               "desc": "Keep your operation moving with flexible, short-term and long-term truck and trailer rentals.",
-              "ctaLabel": "Rent now →",
+              "ctaLabel": "Rent now",
               "ctaUrl": "/#contact"
             },
             {
               "num": "04",
               "title": "Capacity Yard Trucks",
               "desc": "Get yard trucks built for reliability and performance in demanding environments.",
-              "ctaLabel": "Explore models →",
+              "ctaLabel": "Explore models",
               "ctaUrl": "/store/inventory"
             },
             {
               "num": "05",
               "title": "Service",
               "desc": "From routine maintenance to major repairs, our certified technicians keep your equipment running at its best.",
-              "ctaLabel": "Schedule service →",
+              "ctaLabel": "Schedule service",
               "ctaUrl": "/#contact"
             },
             {
               "num": "06",
               "title": "Parts",
               "desc": "Find the parts you need, when you need them, with a large in-stock inventory and fast ordering.",
-              "ctaLabel": "Order parts →",
+              "ctaLabel": "Order parts",
               "ctaUrl": "/store/parts"
             },
             {
               "num": "07",
               "title": "Financing",
               "desc": "Get flexible financing options to fit your business, with terms designed for commercial fleets.",
-              "ctaLabel": "Learn more →",
+              "ctaLabel": "Learn more",
               "ctaUrl": "/#contact"
             }
           ]
@@ -494,13 +494,6 @@
                     "text": "Call us today: 800-735-7368",
                     "align": "center",
                     "width": "full"
-                  }
-                },
-                {
-                  "id": "cta-form",
-                  "type": "form",
-                  "props": {
-                    "formId": "request-info"
                   }
                 }
               ]

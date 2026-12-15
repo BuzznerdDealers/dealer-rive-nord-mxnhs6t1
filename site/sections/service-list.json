@@ -2,7 +2,7 @@
   "version": 2,
   "id": "service-list",
   "name": "Services list",
-  "css": "[data-bz-node^=\"svc-row\"]{border-top:1px solid rgb(255 255 255 / 10%);padding:14px 0}\n[data-bz-node^=\"svc-num\"] p{font:400 var(--text-small)/1.6 var(--font-heading);color:rgb(255 255 255 / 70%);margin:0}\n[data-bz-node^=\"svc-title\"] h3{font:700 calc(var(--text-body) * 1.1)/1.3 var(--font-heading);letter-spacing:.02em;text-transform:uppercase;margin:0 0 4px}\n[data-bz-node^=\"svc-desc\"] p{font-size:calc(var(--text-body) * .875);line-height:1.6;color:rgb(255 255 255 / 70%);margin:0;max-width:520px}\n[data-bz-node^=\"svc-cta\"] .bz-btns{margin:0;justify-content:flex-end}\n[data-bz-node^=\"svc-cta\"] .bz-btn{background:none;border:0;padding:0;min-height:0;color:#fff;font:700 var(--text-small)/1 var(--font-heading);letter-spacing:.06em;text-transform:uppercase}\n[data-bz-node=\"svc-lead\"] p{max-width:620px;font-size:var(--text-body);line-height:1.8;color:rgb(255 255 255 / 80%)}",
+  "css": "[data-bz-node^=\"svc-row\"]{border-top:1px solid rgb(255 255 255 / 10%);padding:14px 0}\n[data-bz-node^=\"svc-num\"] p{font:400 var(--text-small)/1.6 var(--font-heading);color:rgb(255 255 255 / 70%);margin:0}\n[data-bz-node^=\"svc-title\"] h3{font:700 calc(var(--text-body) * 1.1)/1.3 var(--font-heading);letter-spacing:.02em;text-transform:uppercase;margin:0 0 4px}\n[data-bz-node^=\"svc-desc\"] p{font-size:calc(var(--text-body) * .875);line-height:1.6;color:rgb(255 255 255 / 70%);margin:0;max-width:520px}\n[data-bz-node^=\"svc-cta\"] .bz-btns{margin:0;justify-content:flex-end}\n[data-bz-node=\"svc-lead\"] p{max-width:620px;font-size:var(--text-body);line-height:1.8;color:rgb(255 255 255 / 80%)}",
   "props": [
     {
       "key": "heading",

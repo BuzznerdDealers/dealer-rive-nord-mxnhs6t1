@@ -84,7 +84,7 @@
   },
   {
     "id": "browse-trucks",
-    "label": "Browse trucks \u2192",
+    "label": "Browse trucks",
     "url": "/store/inventory",
     "style": "link",
     "intent": "browse-inventory",
@@ -93,7 +93,7 @@
   },
   {
     "id": "browse-trailers",
-    "label": "Browse trailers \u2192",
+    "label": "Browse trailers",
     "url": "/store/inventory",
     "style": "link",
     "intent": "browse-inventory",
@@ -102,7 +102,7 @@
   },
   {
     "id": "rent-now",
-    "label": "Rent now \u2192",
+    "label": "Rent now",
     "url": null,
     "style": "link",
     "intent": "rental-request",
@@ -112,7 +112,7 @@
   },
   {
     "id": "explore-models",
-    "label": "Explore models \u2192",
+    "label": "Explore models",
     "url": "/store/inventory",
     "style": "link",
     "intent": "browse-inventory",
@@ -121,7 +121,7 @@
   },
   {
     "id": "schedule-service",
-    "label": "Schedule service \u2192",
+    "label": "Schedule service",
     "url": null,
     "style": "link",
     "intent": "book-service",
@@ -131,7 +131,7 @@
   },
   {
     "id": "order-parts",
-    "label": "Order parts \u2192",
+    "label": "Order parts",
     "url": "/store/parts",
     "style": "link",
     "intent": "browse-parts",
@@ -140,7 +140,7 @@
   },
   {
     "id": "learn-financing",
-    "label": "Learn more \u2192",
+    "label": "Learn more",
     "url": null,
     "style": "link",
     "intent": "finance-apply",
@@ -150,7 +150,7 @@
   },
   {
     "id": "read-more",
-    "label": "Read more \u2192",
+    "label": "Read more",
     "url": "/#about",
     "style": "link",
     "intent": "about",
