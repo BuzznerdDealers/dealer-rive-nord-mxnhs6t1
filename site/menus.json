@@ -220,7 +220,7 @@
         {
           "id": "service",
           "label": "Service",
-          "type": "url",
+          "type": "page",
           "children": [
             {
               "id": "sv-svc",
@@ -261,7 +261,7 @@
               ]
             }
           ],
-          "url": "/en/#services"
+          "ref": "service"
         },
         {
           "id": "about",
@@ -737,7 +737,7 @@
         {
           "id": "service-fr",
           "label": "Service",
-          "type": "url",
+          "type": "page",
           "children": [
             {
               "id": "sv-svc-fr",
@@ -778,7 +778,7 @@
               ]
             }
           ],
-          "url": "/fr/#services"
+          "ref": "service-fr"
         },
         {
           "id": "about-fr",
