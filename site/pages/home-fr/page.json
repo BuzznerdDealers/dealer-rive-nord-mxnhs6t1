@@ -17,8 +17,7 @@
           "props": {
             "headingLevel": 1,
             "headline": "Votre partenaire de confiance pour les camions, les remorques et plus encore.",
-            "showSearch": true,
-            "eyebrow": "Fiers de célébrer 25 ans · Tampa · Davenport · Sarasota · Brooksville, FL"
+            "showSearch": true
           }
         },
         {
@@ -136,7 +135,8 @@
               "styles": {
                 "base": {
                   "background": "#2a2a29",
-                  "minHeight": 480
+                  "minHeight": 480,
+                  "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/6f/version-3.1-a-visuel-liquidation-demonstrateurs-english-1563x658.png"
                 }
               },
               "children": []
