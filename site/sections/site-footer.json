@@ -50,6 +50,18 @@
       "type": "text",
       "label": "Built-by credit",
       "default": "Built by BuzzNerd"
+    },
+    {
+      "key": "homeUrl",
+      "type": "text",
+      "label": "Logo link (home page)",
+      "default": "/en/"
+    },
+    {
+      "key": "legalMenuId",
+      "type": "text",
+      "label": "Legal menu id (from Menus)",
+      "default": "legal"
     }
   ],
   "nodes": [
@@ -81,7 +93,7 @@
                   "id": "ftr-logo",
                   "type": "logo",
                   "props": {
-                    "url": "/",
+                    "url": "{{homeUrl}}",
                     "height": 56,
                     "image": {
                       "src": "/logo.png",
@@ -232,7 +244,7 @@
                   "id": "ftr-legal",
                   "type": "menu",
                   "props": {
-                    "menuId": "legal",
+                    "menuId": "{{legalMenuId}}",
                     "layout": "horizontal",
                     "align": "end"
                   }

@@ -1,0 +1,73 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "news",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "news-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "news-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "news-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Nouvelles et mises à jour",
+                    "headingLevel": 1,
+                    "eyebrow": "Nouvelles"
+                  }
+                },
+                {
+                  "id": "news-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Nouvelles du concessionnaire, conseils d'entretien et nouveaux arrivages."
+                  }
+                },
+                {
+                  "id": "news-post-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Bienvenue sur notre nouveau site",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "news-post-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Un site plus rapide, un inventaire en direct et des moyens plus simples de joindre le bon service."
+                  }
+                },
+                {
+                  "id": "news-post-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "news-welcome-fr"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

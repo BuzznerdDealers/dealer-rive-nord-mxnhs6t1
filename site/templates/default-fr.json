@@ -1,0 +1,62 @@
+{
+  "version": 2,
+  "id": "default-fr",
+  "name": "Modèle du site — français",
+  "conditions": [
+    {
+      "type": "pageGroup",
+      "ref": "fr"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "t-header",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "site-header",
+        "values": {
+          "homeUrl": "/fr/",
+          "menuId": "main-fr",
+          "langMenuId": "lang-fr"
+        }
+      }
+    },
+    {
+      "id": "content",
+      "type": "contentArea",
+      "props": {
+        "label": "Page content"
+      }
+    },
+    {
+      "id": "t-footer",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "site-footer",
+        "values": {
+          "tagline": "Camions, remorques, pièces, service.",
+          "facts": "4702 Industrial Avenue  |  Tampa, FL 33619\n(800) 735-7368",
+          "email": "info@ironwoodtrucks.com",
+          "homeUrl": "/fr/",
+          "legalMenuId": "legal-fr",
+          "copyright": "© 2024 Rive-Nord Trucks. Tous droits réservés.",
+          "built": "Conçu par BuzzNerd",
+          "linkColumns": [
+            {
+              "title": "Marques",
+              "menuId": "footer-brands-fr"
+            },
+            {
+              "title": "Boutique",
+              "menuId": "footer-shop-fr"
+            },
+            {
+              "title": "Entreprise",
+              "menuId": "footer-company-fr"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

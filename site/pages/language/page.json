@@ -1,0 +1,78 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "gate",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "minHeight": "full",
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "gate-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "gate-col",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "gate-logo",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/logo.png",
+                      "alt": "International Rive Nord",
+                      "width": 355,
+                      "height": 59
+                    }
+                  }
+                },
+                {
+                  "id": "gate-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Choose your language",
+                    "headingLevel": 1,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "gate-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Choisissez votre langue",
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "gate-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "lang-en"
+                      },
+                      {
+                        "ctaId": "lang-fr"
+                      }
+                    ],
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

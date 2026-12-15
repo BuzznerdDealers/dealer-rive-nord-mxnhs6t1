@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "id": "language-gateway",
+  "name": "Language chooser (no header or footer)",
+  "conditions": [
+    {
+      "type": "page",
+      "ref": "language"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "g-content",
+      "type": "contentArea",
+      "props": {
+        "label": "Page content"
+      }
+    }
+  ]
+}

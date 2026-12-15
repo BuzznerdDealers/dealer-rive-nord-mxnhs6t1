@@ -47,6 +47,12 @@
           "label": "Button links to"
         }
       ]
+    },
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow",
+      "default": "Our services"
     }
   ],
   "nodes": [
@@ -77,7 +83,7 @@
                   "props": {
                     "text": "{{heading}}",
                     "headingLevel": 2,
-                    "eyebrow": "Our services"
+                    "eyebrow": "{{eyebrow}}"
                   }
                 },
                 {
