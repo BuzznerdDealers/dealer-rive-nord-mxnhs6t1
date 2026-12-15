@@ -1,0 +1,198 @@
+{
+  "version": 2,
+  "id": "service-point-cards",
+  "name": "Service point cards",
+  "css": "[data-bz-node=\"sp\"] { background: #fff; color: #1c1c1b }\n[data-bz-node=\"sp\"] :is(h2, h3) { color: #141414 }\n[data-bz-node=\"sp\"] .bz-eyebrow { color: #5b5b58 }\n[data-bz-node=\"sp-intro\"] p { max-width: 62em; margin: 0 0 12px; font-size: var(--text-body); line-height: 1.7; color: #3a3a38 }\n[data-bz-node=\"sp-row\"] { margin-top: 40px; row-gap: 24px }\n[data-bz-node^=\"sp-card\"] > .bz-block { padding: 0 }\n[data-bz-node^=\"sp-card\"] > [data-bz-node^=\"sp-tags\"] { padding-bottom: 16px }\n[data-bz-node^=\"sp-card\"] > [data-bz-node^=\"sp-name\"] { padding-bottom: 12px }\n[data-bz-node^=\"sp-card\"] > [data-bz-node^=\"sp-addr\"] { padding-bottom: 8px }\n[data-bz-node^=\"sp-card\"] > [data-bz-node^=\"sp-contact\"] { padding-bottom: 2px }\n[data-bz-node^=\"sp-card\"] > [data-bz-node^=\"sp-hrs-t\"] { padding: 18px 0 6px }\n[data-bz-node^=\"sp-card\"] > [data-bz-node^=\"sp-hour\"] { padding-bottom: 2px }\n[data-bz-node^=\"sp-card\"] > [data-bz-node^=\"sp-dir\"] { margin-top: auto; padding-top: 28px }\n[data-bz-node^=\"sp-card\"] .bz-container { padding: 0; max-width: none }\n[data-bz-node^=\"sp-card\"] { background: #fff; border: 1px solid #e3e3e1; padding: 32px 30px 28px; display: flex; flex-direction: column; min-width: 0 }\n[data-bz-node^=\"sp-tags\"] p { margin: 0 0 18px; font: 700 var(--text-eyebrow) / 1.6 var(--font-heading); letter-spacing: .26em; text-transform: uppercase; color: #3a3a38 }\n[data-bz-node^=\"sp-name\"] h3 { margin: 0 0 12px; font-size: calc(var(--text-body) * .9375); line-height: 1.35; letter-spacing: .06em; text-transform: uppercase }\n[data-bz-node^=\"sp-addr\"] p { margin: 0 0 10px; font-size: calc(var(--text-body) * .875); line-height: 1.7; color: #4a4a47 }\n[data-bz-node^=\"sp-contact\"] p { margin: 0; font-size: calc(var(--text-body) * .875); line-height: 1.7; color: #4a4a47 }\n[data-bz-node^=\"sp-contact\"] a, [data-bz-node^=\"sp-dir\"] a { color: #141414; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px }\n[data-bz-node^=\"sp-hrs-t\"] p { margin: 18px 0 6px; font: 700 var(--text-small) / 1.4 var(--font-heading); letter-spacing: .14em; text-transform: uppercase; color: #141414 }\n[data-bz-node^=\"sp-hour\"] p { margin: 0; font-size: calc(var(--text-body) * .8125); line-height: 1.75; color: #4a4a47 }\n[data-bz-node^=\"sp-dir\"] p { margin: 0; font: 700 var(--text-small) / 1.4 var(--font-heading); letter-spacing: .14em; text-transform: uppercase }\n[data-bz-node^=\"sp-dir\"] a { text-decoration: none }\n[data-bz-node^=\"sp-dir\"] a:hover { text-decoration: underline }\n[data-bz-node^=\"sp\"] a:focus-visible { outline: 2px solid #141414; outline-offset: 3px; border-radius: 2px }\n@media (max-width: 1100px) { [data-bz-node^=\"sp-card\"] { grid-column: span 6 } }\n@media (max-width: 640px) { [data-bz-node=\"sp-row\"] { column-gap: 0; row-gap: 16px } [data-bz-node^=\"sp-card\"] { grid-column: auto; padding: 26px 22px 24px } }",
+  "props": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading"
+    },
+    {
+      "key": "intro",
+      "type": "textarea",
+      "label": "Intro"
+    },
+    {
+      "key": "directionsLabel",
+      "type": "text",
+      "label": "Directions link label",
+      "default": "Directions"
+    },
+    {
+      "key": "locations",
+      "type": "list",
+      "label": "Service points",
+      "fields": [
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Name"
+        },
+        {
+          "key": "tags",
+          "type": "text",
+          "label": "Services offered"
+        },
+        {
+          "key": "address",
+          "type": "text",
+          "label": "Address"
+        },
+        {
+          "key": "contacts",
+          "type": "list",
+          "label": "Phone numbers",
+          "fields": [
+            {
+              "key": "label",
+              "type": "text",
+              "label": "Label"
+            },
+            {
+              "key": "value",
+              "type": "text",
+              "label": "Number"
+            }
+          ]
+        },
+        {
+          "key": "hoursTitle",
+          "type": "text",
+          "label": "Hours heading"
+        },
+        {
+          "key": "hours",
+          "type": "list",
+          "label": "Business hours",
+          "fields": [
+            {
+              "key": "day",
+              "type": "text",
+              "label": "Day"
+            },
+            {
+              "key": "time",
+              "type": "text",
+              "label": "Hours"
+            }
+          ]
+        },
+        {
+          "key": "mapUrl",
+          "type": "url",
+          "label": "Directions link"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "sp",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "locations"
+      },
+      "children": [
+        {
+          "id": "sp-head",
+          "type": "heading",
+          "props": {
+            "text": "{{heading}}",
+            "headingLevel": 2,
+            "eyebrow": "{{eyebrow}}"
+          }
+        },
+        {
+          "id": "sp-intro",
+          "type": "text",
+          "props": {
+            "text": "{{intro}}",
+            "width": "full"
+          }
+        },
+        {
+          "id": "sp-row",
+          "type": "row",
+          "props": {
+            "gap": 4,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "sp-card",
+              "type": "column",
+              "props": {
+                "span": 4,
+                "repeat": "locations"
+              },
+              "children": [
+                {
+                  "id": "sp-tags",
+                  "type": "text",
+                  "props": {
+                    "text": "{{tags}}"
+                  }
+                },
+                {
+                  "id": "sp-name",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{name}}",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "sp-addr",
+                  "type": "text",
+                  "props": {
+                    "text": "{{address}}"
+                  }
+                },
+                {
+                  "id": "sp-contact",
+                  "type": "text",
+                  "props": {
+                    "text": "{{label}}: {{value}}",
+                    "repeat": "contacts"
+                  }
+                },
+                {
+                  "id": "sp-hrs-t",
+                  "type": "text",
+                  "props": {
+                    "text": "{{hoursTitle}}"
+                  }
+                },
+                {
+                  "id": "sp-hour",
+                  "type": "text",
+                  "props": {
+                    "text": "{{day}}: {{time}}",
+                    "repeat": "hours"
+                  }
+                },
+                {
+                  "id": "sp-dir",
+                  "type": "text",
+                  "props": {
+                    "text": "<a href=\"{{mapUrl}}\">{{directionsLabel}} →</a>"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

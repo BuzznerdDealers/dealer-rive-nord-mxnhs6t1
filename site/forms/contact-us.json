@@ -1,0 +1,100 @@
+{
+  "id": "contact-us",
+  "name": "Contact us – information request",
+  "status": "live",
+  "system": false,
+  "surfaces": [
+    "page"
+  ],
+  "intent": "request-info",
+  "submitLabel": "Submit",
+  "successMessage": "Thank you. Our team will answer you as soon as possible.",
+  "consent": {
+    "enabled": true,
+    "required": true,
+    "text": "I agree to be contacted about this enquiry by phone, text or email."
+  },
+  "fields": [
+    {
+      "id": "cu-branch",
+      "name": "branch",
+      "type": "dropdown",
+      "label": "Branch",
+      "required": true,
+      "options": [
+        {
+          "value": "laval",
+          "label": "Laval"
+        },
+        {
+          "value": "dorval",
+          "label": "Dorval"
+        },
+        {
+          "value": "gatineau",
+          "label": "Gatineau"
+        },
+        {
+          "value": "montreal-le-groupe-guy",
+          "label": "Montréal (Le Groupe Guy)"
+        },
+        {
+          "value": "mont-tremblant",
+          "label": "Mont-Tremblant"
+        },
+        {
+          "value": "ste-martine",
+          "label": "Ste-Martine"
+        },
+        {
+          "value": "sainte-agathe-des-monts",
+          "label": "Sainte-Agathe-des-Monts"
+        },
+        {
+          "value": "papineauville",
+          "label": "Papineauville"
+        },
+        {
+          "value": "carignan",
+          "label": "Carignan"
+        }
+      ],
+      "placeholder": "Choose…"
+    },
+    {
+      "id": "cu-name",
+      "type": "full_name",
+      "label": "Full name",
+      "required": true
+    },
+    {
+      "id": "cu-email",
+      "type": "email",
+      "label": "Email",
+      "required": true
+    },
+    {
+      "id": "cu-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false
+    },
+    {
+      "id": "cu-comments",
+      "type": "paragraph",
+      "label": "Comments",
+      "required": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "cu-default",
+      "name": "Sales team",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "sales-manager",
+      "scopeMode": "dynamic"
+    }
+  ]
+}

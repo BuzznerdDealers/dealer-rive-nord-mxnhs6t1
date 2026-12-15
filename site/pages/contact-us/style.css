@@ -1,0 +1,76 @@
+/* Contact Us page. Layout follows the supplied locations reference: banner, light location cards, FAQ on a light grey band and a dark closing band. */
+
+/* Banner: the photo is set on the block (cover, centred) and a dark overlay sits between it and the text so it stays readable. */
+[data-bz-node="ct-hero"] { position: relative; isolation: isolate; background-color: #141414 }
+[data-bz-node="ct-hero"]::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(rgb(20 20 20 / 62%), rgb(20 20 20 / 62%)) }
+[data-bz-node="ct-crumb"] { max-width: none; text-align: center }
+[data-bz-node="ct-crumb"] .bz-text { max-width: none; margin-inline: auto }
+[data-bz-node="ct-crumb"] p { margin: 0 0 14px; font: 700 var(--text-eyebrow) / 1.4 var(--font-heading); letter-spacing: .22em; text-transform: uppercase }
+[data-bz-node="ct-crumb"] a { color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px }
+[data-bz-node="ct-crumb"] a:hover { text-decoration-thickness: 2px }
+[data-bz-node="ct-hero-p"] { max-width: 62ch; margin-inline: auto; line-height: 1.6 }
+
+/* Information request: on the dark band, fields left and comments right. */
+/* The request form: contact details on the left, comments on the right, as in the dealer's original form. */
+[data-bz-node="ct-request-form"] .bz-formblock { background: none; padding: 0 }
+[data-bz-node="ct-request-form"] .bz-lede { max-width: 62ch; margin: 0 0 32px }
+[data-bz-node="ct-request-form"] .bz-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; row-gap: 14px; max-width: none; padding: 0; background: none; border: 0 }
+[data-bz-node="ct-request-form"] .bz-form__t { display: none }
+[data-bz-node="ct-request-form"] .bz-form > * { grid-column: 1 }
+[data-bz-node="ct-request-form"] .bz-field { width: auto; max-width: none; flex: none; min-width: 0 }
+[data-bz-node="ct-request-form"] .bz-field[data-bz-field="cu-comments"] { grid-column: 2; grid-row: 1 / span 4; display: flex; flex-direction: column }
+[data-bz-node="ct-request-form"] .bz-field[data-bz-field="cu-comments"] textarea { flex: 1; min-height: 150px; resize: vertical }
+[data-bz-node="ct-request-form"] .bz-field--consent { grid-column: 1 / -1; grid-row: 5; font-size: calc(var(--text-body) * .875); line-height: 1.5 }
+[data-bz-node="ct-request-form"] .bz-field--consent input[type="checkbox"] { width: 24px; height: 24px; flex: none }
+[data-bz-node="ct-request-form"] .bz-form > .bz-btn { grid-column: 1; grid-row: 6; align-self: end; min-height: 48px }
+[data-bz-node="ct-request-form"] .bz-form__status { grid-column: 1 / -1; grid-row: 7 }
+[data-bz-node="ct-request-form"] .bz-input { min-height: 48px; min-width: 0; max-width: 100% }
+
+
+/* Common questions: dark text on the light grey band, narrower than the page like the reference. */
+[data-bz-node="ct-faq"] { color: #1c1c1b }
+[data-bz-node="ct-faq"] :is(h2, h3) { color: #141414 }
+[data-bz-node="ct-faq"] .bz-eyebrow { color: #5b5b58 }
+[data-bz-node="ct-faq-col"] { max-width: 860px; margin-inline: auto }
+[data-bz-node="ct-faq-list"] .bz-faqs { gap: 0; border-bottom: 1px solid rgba(0, 0, 0, .14) }
+[data-bz-node="ct-faq-list"] .bz-faq { background: none; border: 0; border-radius: 0; padding: 0; border-top: 1px solid rgba(0, 0, 0, .14) }
+[data-bz-node="ct-faq-list"] .bz-faq summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  padding: 22px 0; list-style: none; cursor: pointer; color: #141414;
+  font-size: var(--text-body); font-weight: 700; line-height: 1.4; letter-spacing: .02em; text-transform: uppercase;
+}
+[data-bz-node="ct-faq-list"] .bz-faq summary::-webkit-details-marker { display: none }
+[data-bz-node="ct-faq-list"] .bz-faq summary::marker { content: "" }
+[data-bz-node="ct-faq-list"] .bz-faq summary::after {
+  content: ""; flex: none; width: 14px; height: 14px;
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 100% no-repeat;
+}
+[data-bz-node="ct-faq-list"] .bz-faq[open] summary::after {
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 0 no-repeat;
+}
+[data-bz-node="ct-faq-list"] .bz-faq summary:focus-visible { outline: 2px solid #141414; outline-offset: 4px; border-radius: 2px }
+[data-bz-node="ct-faq-list"] .bz-faq__a { max-width: 760px; margin: 0; padding: 0 0 22px; font-size: var(--text-body); line-height: 1.65; color: #3a3a38 }
+
+/* Closing band. */
+[data-bz-node="ct-cta-p"] { max-width: 60ch; margin-inline: auto }
+
+@media (max-width: 860px) {
+  [data-bz-node="ct-request-form"] .bz-formblock { padding: 0 }
+  [data-bz-node="ct-request-form"] .bz-form { grid-template-columns: minmax(0, 1fr) }
+  [data-bz-node="ct-request-form"] .bz-form > *,
+  [data-bz-node="ct-request-form"] .bz-field--consent,
+  [data-bz-node="ct-request-form"] .bz-field[data-bz-field="cu-comments"],
+  [data-bz-node="ct-request-form"] .bz-form > .bz-btn,
+  [data-bz-node="ct-request-form"] .bz-form__status { grid-column: 1; grid-row: auto }
+}
+@media (max-width: 640px) {
+  [data-bz-node="ct-hero"] h1 { font-size: 34px; line-height: 1.1 }
+  [data-bz-node="ct-faq-list"] .bz-faq summary { padding: 18px 0 }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-bz-node="ct-faq-list"] .bz-faq summary::after { transition: none }
+}
