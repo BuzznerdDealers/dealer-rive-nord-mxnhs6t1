@@ -9,6 +9,27 @@
         "paddingY": 0,
         "align": "center"
       },
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 150,
+          "paddingBottom": 56
+        },
+        "base": {
+          "minHeight": 460,
+          "paddingTop": 150,
+          "paddingBottom": 72,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/df/service.jpg",
+          "backgroundSize": "cover"
+        }
+      },
       "children": [
         {
           "id": "svc-title",
@@ -41,26 +62,7 @@
             "align": "center"
           }
         }
-      ],
-      "styles": {
-        "tablet": {
-          "paddingTop": 120
-        },
-        "mobile": {
-          "paddingTop": 150,
-          "paddingBottom": 56
-        },
-        "base": {
-          "minHeight": 460,
-          "paddingTop": 150,
-          "paddingBottom": 72,
-          "background": "#141414",
-          "textAlign": "center",
-          "display": "flex",
-          "flexDirection": "column",
-          "justifyContent": "center"
-        }
-      }
+      ]
     },
     {
       "id": "svc-intro",
@@ -69,6 +71,11 @@
         "width": "boxed",
         "paddingY": 8,
         "background": "none"
+      },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
       },
       "children": [
         {
@@ -122,12 +129,7 @@
             ]
           }
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#21211f"
-        }
-      }
+      ]
     },
     {
       "id": "svc-offer",
@@ -255,6 +257,12 @@
                 "span": 7,
                 "align": "center",
                 "padding": 7
+              },
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
               },
               "children": [
                 {
@@ -399,13 +407,7 @@
                     ]
                   }
                 }
-              ],
-              "styles": {
-                "mobile": {
-                  "paddingLeft": 20,
-                  "paddingRight": 20
-                }
-              }
+              ]
             }
           ]
         }
@@ -419,6 +421,11 @@
         "paddingY": 8,
         "anchor": "emergency",
         "background": "none"
+      },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
       },
       "children": [
         {
@@ -483,12 +490,7 @@
             ]
           }
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#21211f"
-        }
-      }
+      ]
     },
     {
       "id": "svc-saaq",
@@ -538,6 +540,12 @@
                 "align": "center",
                 "padding": 7
               },
+              "styles": {
+                "mobile": {
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                }
+              },
               "children": [
                 {
                   "id": "svc-saaq-h",
@@ -573,13 +581,7 @@
                     ]
                   }
                 }
-              ],
-              "styles": {
-                "mobile": {
-                  "paddingLeft": 20,
-                  "paddingRight": 20
-                }
-              }
+              ]
             }
           ]
         }
@@ -614,6 +616,11 @@
         "paddingY": 8,
         "anchor": "faq",
         "background": "none"
+      },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
       },
       "children": [
         {
@@ -683,12 +690,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#21211f"
-        }
-      }
+      ]
     },
     {
       "id": "svc-cta",
@@ -697,6 +699,11 @@
         "width": "boxed",
         "paddingY": 8,
         "background": "none"
+      },
+      "styles": {
+        "base": {
+          "background": "#2a2a29"
+        }
       },
       "children": [
         {
@@ -745,12 +752,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#2a2a29"
-        }
-      }
+      ]
     }
   ]
 }
