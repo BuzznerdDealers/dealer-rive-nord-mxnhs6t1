@@ -10,41 +10,68 @@
           "label": "Trucks",
           "type": "inventory",
           "ref": "inventory",
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "shop-trucks",
               "label": "Shop Trucks",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "st-all",
                   "label": "All Truck Inventory",
                   "type": "inventory",
-                  "ref": "inventory"
+                  "ref": "inventory",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "st-new",
                   "label": "New Trucks",
                   "type": "inventory",
-                  "ref": "inventory?condition=new"
+                  "ref": "inventory?condition=new",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "st-used",
                   "label": "Used Trucks",
                   "type": "inventory",
-                  "ref": "inventory?condition=used"
+                  "ref": "inventory?condition=used",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "st-cy",
                   "label": "Capacity Yard",
                   "type": "inventory",
-                  "ref": "inventory"
+                  "ref": "inventory",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "st-intl",
                   "label": "International",
                   "type": "inventory",
-                  "ref": "inventory"
+                  "ref": "inventory",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -52,18 +79,30 @@
               "id": "shop-brands",
               "label": "Shop Brands",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "sb-intl",
                   "label": "International",
                   "type": "inventory",
-                  "ref": "inventory"
+                  "ref": "inventory",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "sb-cy",
                   "label": "Capacity Yard",
                   "type": "inventory",
-                  "ref": "inventory"
+                  "ref": "inventory",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -71,36 +110,30 @@
               "id": "build-finance",
               "label": "Build & Finance",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
-                {
-                  "id": "bf-config",
-                  "label": "Truck Configurator",
-                  "type": "url",
-                  "url": "/en/#contact"
-                },
                 {
                   "id": "bf-s13",
                   "label": "S13 Integrated",
                   "type": "page",
-                  "ref": "s13-integrated-powertrain"
-                },
-                {
-                  "id": "bf-power",
-                  "label": "Powertrain & Brochures",
-                  "type": "url",
-                  "url": "/en/#contact"
+                  "ref": "s13-integrated-powertrain",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "bf-zero",
                   "label": "Zero Emission",
                   "type": "page",
-                  "ref": "zero-emission"
-                },
-                {
-                  "id": "bf-fin",
-                  "label": "Financing & Credit",
-                  "type": "url",
-                  "url": "/en/#contact"
+                  "ref": "zero-emission",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             }
@@ -110,29 +143,49 @@
           "id": "trailers",
           "label": "Trailers",
           "type": "inventory",
+          "ref": "inventory",
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "tr-shop",
               "label": "Shop Trailers",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "tr-all",
                   "label": "All Trailer Inventory",
                   "type": "inventory",
-                  "ref": "inventory"
+                  "ref": "inventory",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "tr-new",
                   "label": "New Trailers",
                   "type": "inventory",
-                  "ref": "inventory?condition=new"
+                  "ref": "inventory?condition=new",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "tr-used",
                   "label": "Used Trailers",
                   "type": "inventory",
-                  "ref": "inventory?condition=used"
+                  "ref": "inventory?condition=used",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -140,18 +193,30 @@
               "id": "tr-brands",
               "label": "Shop Brands",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "tr-hyundai",
                   "label": "Hyundai Translead",
                   "type": "url",
-                  "url": "/en/#brands"
+                  "ref": null,
+                  "url": "/en/#brands",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "tr-globe",
                   "label": "Globe Trailers",
                   "type": "url",
-                  "url": "/en/#brands"
+                  "ref": null,
+                  "url": "/en/#brands",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -159,51 +224,72 @@
               "id": "tr-rent",
               "label": "Rent & Finance",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "tr-rental",
                   "label": "Trailer Rentals",
                   "type": "url",
-                  "url": "/en/#contact"
+                  "ref": null,
+                  "url": "/en/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "tr-fin",
                   "label": "Financing & Credit",
                   "type": "url",
-                  "url": "/en/#contact"
+                  "ref": null,
+                  "url": "/en/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             }
-          ],
-          "ref": "inventory"
+          ]
         },
         {
           "id": "parts",
           "label": "Parts",
           "type": "page",
+          "ref": "parts",
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "pt-shop",
               "label": "Shop Parts",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "pt-cat",
                   "label": "Parts Catalogue",
                   "type": "inventory",
-                  "ref": "parts"
-                },
-                {
-                  "id": "pt-search",
-                  "label": "Search Inventory",
-                  "type": "inventory",
-                  "ref": "search"
+                  "ref": "parts",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "pt-bbq",
                   "label": "BBQ 2024 Invitation",
                   "type": "page",
-                  "ref": "bbq-2024-invitation"
+                  "ref": "bbq-2024-invitation",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -211,51 +297,82 @@
               "id": "pt-help",
               "label": "Parts Help",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "pt-order",
                   "label": "Order Parts",
                   "type": "url",
-                  "url": "/en/#contact"
+                  "ref": null,
+                  "url": "/en/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "pt-contact",
                   "label": "Contact Us",
                   "type": "url",
-                  "url": "/en/#contact"
+                  "ref": null,
+                  "url": "/en/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             }
-          ],
-          "ref": "parts"
+          ]
         },
         {
           "id": "service",
           "label": "Service",
           "type": "page",
+          "ref": "service",
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "sv-svc",
               "label": "Service",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "sv-schedule",
                   "label": "Schedule Service",
                   "type": "url",
-                  "url": "/en/#contact"
+                  "ref": null,
+                  "url": "/en/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "sv-overview",
                   "label": "Service Overview",
                   "type": "url",
-                  "url": "/en/#services"
+                  "ref": null,
+                  "url": "/en/#services",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "sv-training",
                   "label": "Training Centre",
                   "type": "page",
-                  "ref": "training-centre"
+                  "ref": "training-centre",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -263,45 +380,62 @@
               "id": "sv-more",
               "label": "More",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "sv-parts",
                   "label": "Order Parts",
                   "type": "url",
-                  "url": "/en/#contact"
-                },
-                {
-                  "id": "sv-fin",
-                  "label": "Financing & Credit",
-                  "type": "url",
-                  "url": "/en/#contact"
+                  "ref": null,
+                  "url": "/en/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             }
-          ],
-          "ref": "service"
+          ]
         },
         {
           "id": "about",
           "label": "About",
           "type": "url",
+          "ref": null,
+          "url": "/en/#about",
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "ab-co",
               "label": "About Rive-Nord",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "ab-us",
                   "label": "About Us",
                   "type": "url",
-                  "url": "/en/#about"
+                  "ref": null,
+                  "url": "/en/#about",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "ab-brands",
                   "label": "Our Brands",
                   "type": "url",
-                  "url": "/en/#brands"
+                  "ref": null,
+                  "url": "/en/#brands",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -309,50 +443,76 @@
               "id": "ab-more",
               "label": "Get in Touch",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "ab-careers",
                   "label": "Careers",
                   "type": "url",
-                  "url": "/en/#contact"
+                  "ref": null,
+                  "url": "/en/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "ab-contact",
                   "label": "Contact Us",
                   "type": "page",
-                  "ref": "contact-us"
+                  "ref": "contact-us",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             }
-          ],
-          "url": "/en/#about"
+          ]
         },
         {
           "id": "locations",
           "label": "Locations",
           "type": "url",
+          "ref": null,
+          "url": "/en/#locations",
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "lc-find",
               "label": "Find Us",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "lc-find-a",
                   "label": "Find a Location",
                   "type": "url",
-                  "url": "/en/#locations"
+                  "ref": null,
+                  "url": "/en/#locations",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "lc-contact",
                   "label": "Contact Us",
                   "type": "url",
-                  "url": "/en/#contact"
+                  "ref": null,
+                  "url": "/en/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             }
-          ],
-          "url": "/en/#locations"
+          ]
         }
       ]
     },
@@ -364,37 +524,61 @@
           "id": "fb-intl",
           "label": "International",
           "type": "url",
-          "url": "/en/#brands"
+          "ref": null,
+          "url": "/en/#brands",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fb-capacity",
           "label": "Capacity Yard Trucks",
           "type": "url",
-          "url": "/en/#brands"
+          "ref": null,
+          "url": "/en/#brands",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fb-idealease",
           "label": "Idealease",
           "type": "url",
-          "url": "/en/#brands"
+          "ref": null,
+          "url": "/en/#brands",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fb-fleetrite",
           "label": "Fleetrite",
           "type": "url",
-          "url": "/en/#brands"
+          "ref": null,
+          "url": "/en/#brands",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fb-hyundai",
           "label": "Hyundai Translead",
           "type": "url",
-          "url": "/en/#brands"
+          "ref": null,
+          "url": "/en/#brands",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fb-globe",
           "label": "Globe Trailers",
           "type": "url",
-          "url": "/en/#brands"
+          "ref": null,
+          "url": "/en/#brands",
+          "newTab": false,
+          "icon": null,
+          "children": []
         }
       ]
     },
@@ -406,37 +590,61 @@
           "id": "fs-new-trucks",
           "label": "New Trucks",
           "type": "inventory",
-          "ref": "inventory?condition=new"
+          "ref": "inventory?condition=new",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fs-used-trucks",
           "label": "Used Trucks",
           "type": "inventory",
-          "ref": "inventory?condition=used"
+          "ref": "inventory?condition=used",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fs-new-trailers",
           "label": "New Trailers",
           "type": "inventory",
-          "ref": "inventory?condition=new"
+          "ref": "inventory?condition=new",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fs-used-trailers",
           "label": "Used Trailers",
           "type": "inventory",
-          "ref": "inventory?condition=used"
+          "ref": "inventory?condition=used",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fs-parts",
           "label": "Parts",
           "type": "page",
-          "ref": "parts"
+          "ref": "parts",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fs-rentals",
           "label": "Rentals",
           "type": "url",
-          "url": "/en/#services"
+          "ref": null,
+          "url": "/en/#services",
+          "newTab": false,
+          "icon": null,
+          "children": []
         }
       ]
     },
@@ -448,37 +656,61 @@
           "id": "fc-about",
           "label": "About Us",
           "type": "url",
-          "url": "/en/#about"
+          "ref": null,
+          "url": "/en/#about",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fc-locations",
           "label": "Locations",
           "type": "url",
-          "url": "/en/#locations"
+          "ref": null,
+          "url": "/en/#locations",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fc-service",
           "label": "Service",
           "type": "page",
-          "ref": "service"
+          "ref": "service",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fc-financing",
           "label": "Financing",
           "type": "url",
-          "url": "/en/#services"
+          "ref": null,
+          "url": "/en/#services",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fc-careers",
           "label": "Careers",
           "type": "url",
-          "url": "/contact"
+          "ref": null,
+          "url": "/contact",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fc-contact",
           "label": "Contact Us",
           "type": "page",
-          "ref": "contact-us"
+          "ref": "contact-us",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         }
       ]
     },
@@ -490,19 +722,31 @@
           "id": "privacy",
           "label": "Privacy",
           "type": "url",
-          "url": "/privacy"
+          "ref": null,
+          "url": "/privacy",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "terms",
           "label": "Terms & Conditions",
           "type": "url",
-          "url": "/terms"
+          "ref": null,
+          "url": "/terms",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "cookies",
           "label": "Cookies",
           "type": "url",
-          "url": "#cookie-settings"
+          "ref": null,
+          "url": "#cookie-settings",
+          "newTab": false,
+          "icon": null,
+          "children": []
         }
       ]
     },
@@ -514,25 +758,41 @@
           "id": "hb-intl",
           "label": "International",
           "type": "inventory",
-          "ref": "inventory"
+          "ref": "inventory",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "hb-capacity",
           "label": "Capacity Yard Truck",
           "type": "inventory",
-          "ref": "inventory"
+          "ref": "inventory",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "hb-hyundai",
-          "label": "Hyundai Translead",
-          "type": "inventory",
-          "ref": "inventory"
+          "label": "Idealease",
+          "type": "url",
+          "ref": null,
+          "url": "#",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "hb-globe",
-          "label": "Globe Trailers",
-          "type": "inventory",
-          "ref": "inventory"
+          "label": "Fleetrite",
+          "type": "url",
+          "ref": null,
+          "url": "#",
+          "newTab": false,
+          "icon": null,
+          "children": []
         }
       ]
     },
@@ -545,41 +805,68 @@
           "label": "Camions",
           "type": "inventory",
           "ref": "inventory",
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "shop-trucks-fr",
               "label": "Acheter des camions",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "st-all-fr",
                   "label": "Tout l'inventaire de camions",
                   "type": "inventory",
-                  "ref": "inventory"
+                  "ref": "inventory",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "st-new-fr",
                   "label": "Camions neufs",
                   "type": "inventory",
-                  "ref": "inventory?condition=new"
+                  "ref": "inventory?condition=new",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "st-used-fr",
                   "label": "Camions d'occasion",
                   "type": "inventory",
-                  "ref": "inventory?condition=used"
+                  "ref": "inventory?condition=used",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "st-cy-fr",
                   "label": "Capacity Yard",
                   "type": "inventory",
-                  "ref": "inventory"
+                  "ref": "inventory",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "st-intl-fr",
                   "label": "International",
                   "type": "inventory",
-                  "ref": "inventory"
+                  "ref": "inventory",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -587,18 +874,30 @@
               "id": "shop-brands-fr",
               "label": "Acheter par marque",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "sb-intl-fr",
                   "label": "International",
                   "type": "inventory",
-                  "ref": "inventory"
+                  "ref": "inventory",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "sb-cy-fr",
                   "label": "Capacity Yard",
                   "type": "inventory",
-                  "ref": "inventory"
+                  "ref": "inventory",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -606,36 +905,60 @@
               "id": "build-finance-fr",
               "label": "Concevoir et financer",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "bf-config-fr",
                   "label": "Configurateur de camion",
                   "type": "url",
-                  "url": "/fr/#contact"
+                  "ref": null,
+                  "url": "/fr/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "bf-s13-fr",
                   "label": "S13 intégré",
                   "type": "page",
-                  "ref": "s13-integrated-powertrain-fr"
+                  "ref": "s13-integrated-powertrain-fr",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "bf-power-fr",
                   "label": "Groupe motopropulseur et brochures",
                   "type": "url",
-                  "url": "/fr/#contact"
+                  "ref": null,
+                  "url": "/fr/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "bf-zero-fr",
                   "label": "Zéro émission",
                   "type": "page",
-                  "ref": "zero-emission-fr"
+                  "ref": "zero-emission-fr",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "bf-fin-fr",
                   "label": "Financement et crédit",
                   "type": "url",
-                  "url": "/fr/#contact"
+                  "ref": null,
+                  "url": "/fr/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             }
@@ -645,29 +968,49 @@
           "id": "trailers-fr",
           "label": "Remorques",
           "type": "inventory",
+          "ref": "inventory",
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "tr-shop-fr",
               "label": "Acheter des remorques",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "tr-all-fr",
                   "label": "Tout l'inventaire de remorques",
                   "type": "inventory",
-                  "ref": "inventory"
+                  "ref": "inventory",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "tr-new-fr",
                   "label": "Remorques neuves",
                   "type": "inventory",
-                  "ref": "inventory?condition=new"
+                  "ref": "inventory?condition=new",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "tr-used-fr",
                   "label": "Remorques d'occasion",
                   "type": "inventory",
-                  "ref": "inventory?condition=used"
+                  "ref": "inventory?condition=used",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -675,18 +1018,30 @@
               "id": "tr-brands-fr",
               "label": "Acheter par marque",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "tr-hyundai-fr",
                   "label": "Hyundai Translead",
                   "type": "url",
-                  "url": "/fr/#brands"
+                  "ref": null,
+                  "url": "/fr/#brands",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "tr-globe-fr",
                   "label": "Globe Trailers",
                   "type": "url",
-                  "url": "/fr/#brands"
+                  "ref": null,
+                  "url": "/fr/#brands",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -694,51 +1049,82 @@
               "id": "tr-rent-fr",
               "label": "Location et financement",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "tr-rental-fr",
                   "label": "Location de remorques",
                   "type": "url",
-                  "url": "/fr/#contact"
+                  "ref": null,
+                  "url": "/fr/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "tr-fin-fr",
                   "label": "Financement et crédit",
                   "type": "url",
-                  "url": "/fr/#contact"
+                  "ref": null,
+                  "url": "/fr/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             }
-          ],
-          "ref": "inventory"
+          ]
         },
         {
           "id": "parts-fr",
           "label": "Pièces",
           "type": "page",
+          "ref": "pieces",
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "pt-shop-fr",
               "label": "Acheter des pièces",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "pt-cat-fr",
                   "label": "Catalogue de pièces",
                   "type": "inventory",
-                  "ref": "parts"
+                  "ref": "parts",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "pt-search-fr",
                   "label": "Rechercher dans l'inventaire",
                   "type": "inventory",
-                  "ref": "search"
+                  "ref": "search",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "pt-bbq-fr",
                   "label": "Invitation BBQ 2024",
                   "type": "page",
-                  "ref": "bbq-2024-invitation-fr"
+                  "ref": "bbq-2024-invitation-fr",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -746,51 +1132,82 @@
               "id": "pt-help-fr",
               "label": "Aide pour les pièces",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "pt-order-fr",
                   "label": "Commander des pièces",
                   "type": "url",
-                  "url": "/fr/#contact"
+                  "ref": null,
+                  "url": "/fr/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "pt-contact-fr",
                   "label": "Nous joindre",
                   "type": "url",
-                  "url": "/fr/#contact"
+                  "ref": null,
+                  "url": "/fr/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             }
-          ],
-          "ref": "pieces"
+          ]
         },
         {
           "id": "service-fr",
           "label": "Service",
           "type": "page",
+          "ref": "service-fr",
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "sv-svc-fr",
               "label": "Service",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "sv-schedule-fr",
                   "label": "Planifier un service",
                   "type": "url",
-                  "url": "/fr/#contact"
+                  "ref": null,
+                  "url": "/fr/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "sv-overview-fr",
                   "label": "Aperçu du service",
                   "type": "url",
-                  "url": "/fr/#services"
+                  "ref": null,
+                  "url": "/fr/#services",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "sv-training-fr",
                   "label": "Centre de formation",
                   "type": "page",
-                  "ref": "centre-de-formation"
+                  "ref": "centre-de-formation",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -798,45 +1215,72 @@
               "id": "sv-more-fr",
               "label": "Autres",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "sv-parts-fr",
                   "label": "Commander des pièces",
                   "type": "url",
-                  "url": "/fr/#contact"
+                  "ref": null,
+                  "url": "/fr/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "sv-fin-fr",
                   "label": "Financement et crédit",
                   "type": "url",
-                  "url": "/fr/#contact"
+                  "ref": null,
+                  "url": "/fr/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             }
-          ],
-          "ref": "service-fr"
+          ]
         },
         {
           "id": "about-fr",
           "label": "À propos",
           "type": "url",
+          "ref": null,
+          "url": "/fr/#about",
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "ab-co-fr",
               "label": "À propos de Rive-Nord",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "ab-us-fr",
                   "label": "À propos de nous",
                   "type": "url",
-                  "url": "/fr/#about"
+                  "ref": null,
+                  "url": "/fr/#about",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "ab-brands-fr",
                   "label": "Nos marques",
                   "type": "url",
-                  "url": "/fr/#brands"
+                  "ref": null,
+                  "url": "/fr/#brands",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             },
@@ -844,50 +1288,76 @@
               "id": "ab-more-fr",
               "label": "Restons en contact",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "ab-careers-fr",
                   "label": "Carrières",
                   "type": "url",
-                  "url": "/fr/#contact"
+                  "ref": null,
+                  "url": "/fr/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "ab-contact-fr",
                   "label": "Nous joindre",
                   "type": "page",
-                  "ref": "contact-us-fr"
+                  "ref": "contact-us-fr",
+                  "url": null,
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             }
-          ],
-          "url": "/fr/#about"
+          ]
         },
         {
           "id": "locations-fr",
           "label": "Emplacements",
           "type": "url",
+          "ref": null,
+          "url": "/fr/#locations",
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "lc-find-fr",
               "label": "Nous trouver",
               "type": "label",
+              "ref": null,
+              "url": null,
+              "newTab": false,
+              "icon": null,
               "children": [
                 {
                   "id": "lc-find-a-fr",
                   "label": "Trouver un emplacement",
                   "type": "url",
-                  "url": "/fr/#locations"
+                  "ref": null,
+                  "url": "/fr/#locations",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 },
                 {
                   "id": "lc-contact-fr",
                   "label": "Nous joindre",
                   "type": "url",
-                  "url": "/fr/#contact"
+                  "ref": null,
+                  "url": "/fr/#contact",
+                  "newTab": false,
+                  "icon": null,
+                  "children": []
                 }
               ]
             }
-          ],
-          "url": "/fr/#locations"
+          ]
         }
       ]
     },
@@ -899,37 +1369,61 @@
           "id": "fb-intl-fr",
           "label": "International",
           "type": "url",
-          "url": "/fr/#brands"
+          "ref": null,
+          "url": "/fr/#brands",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fb-capacity-fr",
           "label": "Capacity Yard Trucks",
           "type": "url",
-          "url": "/fr/#brands"
+          "ref": null,
+          "url": "/fr/#brands",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fb-idealease-fr",
           "label": "Idealease",
           "type": "url",
-          "url": "/fr/#brands"
+          "ref": null,
+          "url": "/fr/#brands",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fb-fleetrite-fr",
           "label": "Fleetrite",
           "type": "url",
-          "url": "/fr/#brands"
+          "ref": null,
+          "url": "/fr/#brands",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fb-hyundai-fr",
           "label": "Hyundai Translead",
           "type": "url",
-          "url": "/fr/#brands"
+          "ref": null,
+          "url": "/fr/#brands",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fb-globe-fr",
           "label": "Globe Trailers",
           "type": "url",
-          "url": "/fr/#brands"
+          "ref": null,
+          "url": "/fr/#brands",
+          "newTab": false,
+          "icon": null,
+          "children": []
         }
       ]
     },
@@ -941,37 +1435,61 @@
           "id": "fs-new-trucks-fr",
           "label": "Camions neufs",
           "type": "inventory",
-          "ref": "inventory?condition=new"
+          "ref": "inventory?condition=new",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fs-used-trucks-fr",
           "label": "Camions d'occasion",
           "type": "inventory",
-          "ref": "inventory?condition=used"
+          "ref": "inventory?condition=used",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fs-new-trailers-fr",
           "label": "Remorques neuves",
           "type": "inventory",
-          "ref": "inventory?condition=new"
+          "ref": "inventory?condition=new",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fs-used-trailers-fr",
           "label": "Remorques d'occasion",
           "type": "inventory",
-          "ref": "inventory?condition=used"
+          "ref": "inventory?condition=used",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fs-parts-fr",
           "label": "Pièces",
           "type": "page",
-          "ref": "pieces"
+          "ref": "pieces",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fs-rentals-fr",
           "label": "Location",
           "type": "url",
-          "url": "/fr/#services"
+          "ref": null,
+          "url": "/fr/#services",
+          "newTab": false,
+          "icon": null,
+          "children": []
         }
       ]
     },
@@ -983,37 +1501,61 @@
           "id": "fc-about-fr",
           "label": "À propos de nous",
           "type": "url",
-          "url": "/fr/#about"
+          "ref": null,
+          "url": "/fr/#about",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fc-locations-fr",
           "label": "Emplacements",
           "type": "url",
-          "url": "/fr/#locations"
+          "ref": null,
+          "url": "/fr/#locations",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fc-service-fr",
           "label": "Service",
           "type": "page",
-          "ref": "service-fr"
+          "ref": "service-fr",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fc-financing-fr",
           "label": "Financement",
           "type": "url",
-          "url": "/fr/#services"
+          "ref": null,
+          "url": "/fr/#services",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fc-careers-fr",
           "label": "Carrières",
           "type": "url",
-          "url": "/contact"
+          "ref": null,
+          "url": "/contact",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "fc-contact-fr",
           "label": "Nous joindre",
           "type": "page",
-          "ref": "contact-us-fr"
+          "ref": "contact-us-fr",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         }
       ]
     },
@@ -1025,19 +1567,31 @@
           "id": "privacy-fr",
           "label": "Confidentialité",
           "type": "url",
-          "url": "/privacy"
+          "ref": null,
+          "url": "/privacy",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "terms-fr",
           "label": "Conditions générales",
           "type": "url",
-          "url": "/terms"
+          "ref": null,
+          "url": "/terms",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "cookies-fr",
           "label": "Témoins (cookies)",
           "type": "url",
-          "url": "#cookie-settings"
+          "ref": null,
+          "url": "#cookie-settings",
+          "newTab": false,
+          "icon": null,
+          "children": []
         }
       ]
     },
@@ -1049,25 +1603,41 @@
           "id": "hb-intl-fr",
           "label": "International",
           "type": "inventory",
-          "ref": "inventory"
+          "ref": "inventory",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "hb-capacity-fr",
           "label": "Capacity Yard Truck",
           "type": "inventory",
-          "ref": "inventory"
+          "ref": "inventory",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "hb-hyundai-fr",
           "label": "Hyundai Translead",
           "type": "inventory",
-          "ref": "inventory"
+          "ref": "inventory",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "hb-globe-fr",
           "label": "Globe Trailers",
           "type": "inventory",
-          "ref": "inventory"
+          "ref": "inventory",
+          "url": null,
+          "newTab": false,
+          "icon": null,
+          "children": []
         }
       ]
     },
@@ -1079,19 +1649,30 @@
           "id": "lang-en-top",
           "label": "EN",
           "type": "url",
+          "ref": null,
           "url": "/en/",
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "lang-en-en",
               "label": "English",
               "type": "url",
-              "url": "/en/"
+              "ref": null,
+              "url": "/en/",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "lang-en-fr",
               "label": "Français",
               "type": "url",
-              "url": "/fr/"
+              "ref": null,
+              "url": "/fr/",
+              "newTab": false,
+              "icon": null,
+              "children": []
             }
           ]
         }
@@ -1105,19 +1686,30 @@
           "id": "lang-fr-top",
           "label": "FR",
           "type": "url",
+          "ref": null,
           "url": "/fr/",
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "lang-fr-en",
               "label": "English",
               "type": "url",
-              "url": "/en/"
+              "ref": null,
+              "url": "/en/",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "lang-fr-fr",
               "label": "Français",
               "type": "url",
-              "url": "/fr/"
+              "ref": null,
+              "url": "/fr/",
+              "newTab": false,
+              "icon": null,
+              "children": []
             }
           ]
         }
