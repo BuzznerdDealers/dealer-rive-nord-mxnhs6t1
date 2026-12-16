@@ -511,6 +511,109 @@
       ]
     },
     {
+      "id": "careers-band",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "careers"
+      },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      },
+      "children": [
+        {
+          "id": "careers-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "tablet",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "careers-media",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "careers-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/careers/join-the-adventure.webp",
+                      "alt": "Quatre techniciens d’International Rive-Nord en chemise de travail grise, souriants dans un atelier de camions, à côté de l’inscription « Join the adventure! »",
+                      "width": 1140,
+                      "height": 450
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "careers-copy",
+              "type": "column",
+              "props": {
+                "span": 5,
+                "align": "center",
+                "padding": 7
+              },
+              "styles": {
+                "base": {
+                  "background": "#21211f",
+                  "paddingTop": 72,
+                  "paddingBottom": 72,
+                  "paddingLeft": 56,
+                  "paddingRight": 72
+                },
+                "mobile": {
+                  "paddingTop": 48,
+                  "paddingBottom": 48,
+                  "paddingLeft": 20,
+                  "paddingRight": 20
+                },
+                "tablet": {
+                  "paddingTop": 48,
+                  "paddingBottom": 56,
+                  "paddingLeft": 40,
+                  "paddingRight": 40
+                }
+              },
+              "children": [
+                {
+                  "id": "careers-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Vous voulez faire partie d’une équipe de professionnels expérimentés et passionnés?",
+                    "headingLevel": 2,
+                    "eyebrow": "Carrières"
+                  },
+                  "styles": {
+                    "mobile": {
+                      "fontSize": 24
+                    }
+                  }
+                },
+                {
+                  "id": "careers-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Joignez-vous à l’équipe d’International Rive-Nord, une entreprise dynamique en constante évolution. Nous offrons un environnement de travail motivant où vous pouvez développer vos compétences. Envoyez-nous votre curriculum vitæ!"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "cta",
       "type": "section",
       "props": {
