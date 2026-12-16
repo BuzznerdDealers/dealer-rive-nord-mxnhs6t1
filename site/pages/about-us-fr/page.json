@@ -1,0 +1,778 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "ab-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "none",
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "ab-crumb",
+          "type": "text",
+          "props": {
+            "text": "<a href=\"/fr/\">Accueil</a> / À propos",
+            "align": "center"
+          }
+        },
+        {
+          "id": "ab-title",
+          "type": "heading",
+          "props": {
+            "text": "À propos d’International Rive-Nord",
+            "headingLevel": 1,
+            "align": "center"
+          }
+        },
+        {
+          "id": "ab-hero-p",
+          "type": "text",
+          "props": {
+            "text": "Un concessionnaire de camions du Québec dont la principale concession est à Laval, offrant des camions International®, des pièces, du service, de la location et de la formation grâce à un réseau de points de service de Montréal à Gatineau et à Mont-Tremblant.",
+            "align": "center",
+            "width": "full"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 190,
+          "paddingBottom": 56,
+          "minHeight": 0
+        },
+        "base": {
+          "minHeight": 420,
+          "paddingTop": 130,
+          "paddingBottom": 64,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "/about/about-banner.webp",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center 35%",
+          "backgroundRepeat": "no-repeat"
+        }
+      }
+    },
+    {
+      "id": "ab-intro",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "about"
+      },
+      "children": [
+        {
+          "id": "ab-intro-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "ab-intro-copy",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "ab-intro-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Des camions, des pièces et un service sur lesquels vous pouvez compter.",
+                    "headingLevel": 2,
+                    "eyebrow": "Bienvenue chez International Rive-Nord"
+                  }
+                },
+                {
+                  "id": "ab-intro-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "International Rive-Nord est un concessionnaire de camions commerciaux qui dessert le Québec depuis Laval. Nous vendons et louons des camions International®, nous avons un grand inventaire de pièces et d’accessoires de qualité, et nous gardons les véhicules sur la route grâce à l’entretien courant, aux réparations et aux inspections obligatoires de la SAAQ."
+                  }
+                },
+                {
+                  "id": "ab-intro-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Notre réseau de points de service s’étend de Montréal à la frontière ontarienne, de Terrebonne à Gatineau et de Lacolle à Mont-Tremblant : il y a toujours un expert prêt à vous servir près de chez vous."
+                  }
+                },
+                {
+                  "id": "ab-intro-p3",
+                  "type": "text",
+                  "props": {
+                    "text": "Que vous achetiez votre prochain camion, cherchiez une pièce, réserviez un entretien ou formiez vos techniciens, vous faites affaire avec des spécialistes des camions et de leur utilisation."
+                  }
+                },
+                {
+                  "id": "ab-intro-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "about-inventory-fr"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ab-intro-media",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "ab-intro-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/parts/showroom.webp",
+                      "alt": "Le comptoir des pièces d’International Rive-Nord, avec des étagères de pièces et d’accessoires pour camions.",
+                      "width": 745,
+                      "height": 556
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab-story",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "about-cards",
+        "values": {
+          "anchor": "story",
+          "eyebrow": "Notre histoire et notre parcours",
+          "heading": "Établis à Laval, au service du Québec.",
+          "intro": "International Rive-Nord vend, entretient et soutient des camions International® pour les flottes et les propriétaires-exploitants de partout au Québec. Voici comment notre concession et son réseau s’articulent.",
+          "cards": [
+            {
+              "eyebrow": "Où nous sommes",
+              "title": "Enracinés à Laval",
+              "text": "Notre concession de Laval, au 2700, rue Étienne-Lenoir, offre la vente, les pièces, le service et les inspections de la SAAQ, ainsi que la location.",
+              "link": ""
+            },
+            {
+              "eyebrow": "Notre réseau",
+              "title": "Un réseau partout au Québec",
+              "text": "Des points de service de Montréal à Gatineau, Mont-Tremblant, Carignan et plus encore rapprochent les pièces et le service de votre flotte. Neuf sont présentés sur notre page Nous joindre.",
+              "link": ""
+            },
+            {
+              "eyebrow": "Notre manufacturier",
+              "title": "Appuyés par International®",
+              "text": "En tant que concessionnaire International, nous respectons les normes du manufacturier, avec un formateur accrédité Navistar à notre centre de formation de Dorval.",
+              "link": ""
+            },
+            {
+              "eyebrow": "Toujours plus",
+              "title": "Nouveaux services et événements",
+              "text": "Parmi les ajouts récents, l’alignement de roues de véhicules lourds sur place à notre concession de Laval et des événements pour la clientèle, comme notre visite du groupe motopropulseur intégré S13 en juillet 2024.",
+              "link": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ab-story-photo",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ab-story-fig",
+          "type": "image",
+          "props": {
+            "image": {
+              "src": "/zero-emission/emv-series-hero.webp",
+              "alt": "Trois camions à zéro émission International de la série eMV garés côte à côte : un camion de service blanc, un camion à benne rouge et un camion à caisse bleu.",
+              "width": 1137,
+              "height": 549
+            },
+            "caption": "Camions de la série eMV™ d’International®, offerts chez International Rive-Nord."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ab-mission",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ab-mission-h",
+          "type": "heading",
+          "props": {
+            "text": "Notre mission et notre vision.",
+            "headingLevel": 2,
+            "eyebrow": "Ce qui nous anime",
+            "align": "center"
+          }
+        },
+        {
+          "id": "ab-mission-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "ab-mission-col1",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ab-mission-t1",
+                  "type": "heading",
+                  "props": {
+                    "text": "Notre mission",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "ab-mission-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Faire avancer l’entreprise de nos clients grâce au bon camion, à la bonne pièce et à un service d’expert, appuyés par une équipe spécialisée dans les camions et leur utilisation."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ab-mission-col2",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ab-mission-t2",
+                  "type": "heading",
+                  "props": {
+                    "text": "Notre vision",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "ab-mission-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Être le concessionnaire de camions du Québec auquel les flottes font confiance en premier, en les servant près de chez eux et en offrant un service d’excellence à chaque point de service."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#141414"
+        }
+      }
+    },
+    {
+      "id": "ab-values",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "about-cards",
+        "values": {
+          "anchor": "values",
+          "eyebrow": "Nos valeurs",
+          "heading": "Ce qui guide notre travail.",
+          "intro": "Voici les principes derrière la façon dont notre équipe vend, entretient et soutient chaque camion.",
+          "cards": [
+            {
+              "eyebrow": "01",
+              "title": "Les clients d’abord",
+              "text": "Les besoins de nos clients sont au cœur de nos priorités, à chaque vente, chaque pièce et chaque réparation.",
+              "link": ""
+            },
+            {
+              "eyebrow": "02",
+              "title": "Service d’excellence",
+              "text": "Du comptoir des pièces à l’atelier de service, nous visons un service sur lequel vous pouvez compter, chaque fois.",
+              "link": ""
+            },
+            {
+              "eyebrow": "03",
+              "title": "Expertise technique",
+              "text": "Nos techniciens sont spécialisés dans les camions et leur utilisation, et nous offrons de la formation sur les produits International.",
+              "link": ""
+            },
+            {
+              "eyebrow": "04",
+              "title": "Grandir ensemble",
+              "text": "Nous offrons un environnement de travail motivant où notre personnel peut développer ses compétences et grandir avec nous.",
+              "link": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ab-stats",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "about-stats",
+        "values": {
+          "eyebrow": "En bref",
+          "heading": "Pourquoi nous choisir?",
+          "intro": "Quelques faits sur ce qu’International Rive-Nord offre aujourd’hui.",
+          "stats": [
+            {
+              "value": "9",
+              "label": "Points de service au Québec, présentés avec leur adresse, leurs numéros de téléphone et leurs heures sur notre page Nous joindre."
+            },
+            {
+              "value": "24 h",
+              "label": "Urgence routière dans la région métropolitaine et le Nord, avec assistance routière et remorquage."
+            },
+            {
+              "value": "4",
+              "label": "Façons de soutenir votre flotte : vente, pièces, service et location."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ab-why",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "about-cards",
+        "values": {
+          "anchor": "why",
+          "eyebrow": "Notre engagement envers nos clients",
+          "heading": "Là pour votre entreprise, kilomètre après kilomètre.",
+          "intro": "Choisir un concessionnaire, c’est choisir les gens que vous appellerez quand vous aurez besoin d’un camion, d’une pièce ou d’aide sur la route.",
+          "cards": [
+            {
+              "eyebrow": "Experts",
+              "title": "Spécialistes des camions",
+              "text": "Nos techniciens assurent l’entretien courant et toutes les réparations dont votre véhicule peut avoir besoin.",
+              "link": ""
+            },
+            {
+              "eyebrow": "Pièces",
+              "title": "Les pièces au moment voulu",
+              "text": "Un grand inventaire de pièces et d’accessoires de qualité, avec des points de service de Montréal à Gatineau.",
+              "link": ""
+            },
+            {
+              "eyebrow": "Soutien",
+              "title": "De l’aide sur la route",
+              "text": "Appelez notre équipe pour de l’assistance routière ou du remorquage, et joignez directement nos unités de service pendant les heures de fermeture.",
+              "link": ""
+            },
+            {
+              "eyebrow": "Tout près",
+              "title": "Près de votre flotte",
+              "text": "Neuf points de service au Québec, ainsi qu’un inventaire en ligne et un catalogue de pièces à consulter en tout temps.",
+              "link": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ab-services",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "about-cards",
+        "values": {
+          "anchor": "services",
+          "eyebrow": "Ce que nous faisons",
+          "heading": "Tout ce dont votre flotte a besoin, chez un seul concessionnaire.",
+          "intro": "Découvrez ce qu’offre International Rive-Nord, des camions à la formation.",
+          "cards": [
+            {
+              "eyebrow": "Camions",
+              "title": "Camions neufs et d’occasion",
+              "text": "Parcourez les camions et remorques neufs et d’occasion de notre inventaire en ligne.",
+              "link": "<a href=\"/store/inventory\">Parcourir l’inventaire →</a>"
+            },
+            {
+              "eyebrow": "Pièces",
+              "title": "Pièces et accessoires",
+              "text": "Roues, tambours de frein, composants d’embrayage, filtres, éclairage, batteries et plus encore.",
+              "link": "<a href=\"/fr/pieces\">Découvrir les pièces →</a>"
+            },
+            {
+              "eyebrow": "Service",
+              "title": "Service et réparations",
+              "text": "Entretien et réparations, alignement de véhicules lourds, urgence routière 24 heures et inspections de la SAAQ.",
+              "link": "<a href=\"/fr/service\">Découvrir le service →</a>"
+            },
+            {
+              "eyebrow": "Location",
+              "title": "Location",
+              "text": "La location est offerte à nos points de service de Laval, Dorval et Carignan. Communiquez avec l’équipe la plus proche.",
+              "link": "<a href=\"/fr/nous-joindre#locations\">Trouver un emplacement →</a>"
+            },
+            {
+              "eyebrow": "Formation",
+              "title": "Centre de formation",
+              "text": "De la formation sur les produits International à notre point de service de Dorval, avec un formateur accrédité Navistar.",
+              "link": "<a href=\"/fr/centre-de-formation\">Découvrir la formation →</a>"
+            },
+            {
+              "eyebrow": "Zéro émission",
+              "title": "Série eMV™",
+              "text": "Un camion International® à zéro émission avec une autonomie typique de 217 km et des solutions de recharge clés en main.",
+              "link": "<a href=\"/fr/zero-emission\">Découvrir la série eMV →</a>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ab-people",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ab-people-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "ab-people-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ab-people-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/training/workshop.webp",
+                      "alt": "L’atelier du centre de formation d’International Rive-Nord à Dorval, avec une cabine de camion et des postes de formation sur les moteurs au sol.",
+                      "width": 1238,
+                      "height": 926
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ab-people-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "ab-people-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Des gens qui vous gardent en mouvement.",
+                    "headingLevel": 2,
+                    "eyebrow": "Notre personnel et notre équipe"
+                  }
+                },
+                {
+                  "id": "ab-people-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Derrière chaque camion que nous vendons et chaque réparation que nous effectuons, il y a une équipe de spécialistes : conseillers aux ventes, personnel des pièces, techniciens et formateurs. Nos techniciens sont spécialisés dans les camions et leur utilisation, et notre centre de formation de Dorval aide les techniciens à garder leurs compétences à jour sur les produits International."
+                  }
+                },
+                {
+                  "id": "ab-people-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Nous sommes toujours à la recherche de professionnels expérimentés et passionnés pour se joindre à nous dans un environnement de travail motivant où vous pouvez développer vos compétences."
+                  }
+                },
+                {
+                  "id": "ab-people-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "about-join-team-fr"
+                      },
+                      {
+                        "ctaId": "about-contact-fr"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab-future",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ab-future-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "ab-future-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "ab-future-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Prêts pour la suite.",
+                    "headingLevel": 2,
+                    "eyebrow": "Notre engagement envers l’avenir"
+                  }
+                },
+                {
+                  "id": "ab-future-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Nous aidons nos clients à garder une longueur d’avance. Notre expérience client du groupe motopropulseur intégré S13 à la concession de Laval a présenté le moteur S13, la transmission T14 et le système de post-traitement à deux étages d’International® fonctionnant comme un seul ensemble."
+                  }
+                },
+                {
+                  "id": "ab-future-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Pour les exploitations qui se tournent vers le zéro émission, la série eMV™ d’International® offre une autonomie typique de 217 km, une accélération égale ou supérieure à celle du diesel et des solutions de recharge clés en main de l’équipe Zéro émission d’International®."
+                  }
+                },
+                {
+                  "id": "ab-future-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "about-s13-fr"
+                      },
+                      {
+                        "ctaId": "about-emv-fr"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ab-future-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ab-future-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/s13/s13-demonstrator.webp",
+                      "alt": "Un camion démonstrateur International S13 blanc, avec le logo S13 sur la portière, stationné devant la concession.",
+                      "width": 1677,
+                      "height": 1254
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab-locations",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ab-loc-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "ab-loc-col",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "ab-loc-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Des points de service partout au Québec.",
+                    "headingLevel": 2,
+                    "eyebrow": "Trouver un emplacement",
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "ab-loc-p",
+                  "type": "text",
+                  "props": {
+                    "text": "De Laval et Dorval à Gatineau, Montréal, Mont-Tremblant, Ste-Martine, Sainte-Agathe-des-Monts, Papineauville et Carignan, trouvez l’adresse, le numéro de téléphone et les heures d’ouverture du point de service le plus près de chez vous.",
+                    "align": "center",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "ab-loc-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "about-locations-fr"
+                      }
+                    ],
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#e6e6e4",
+          "textAlign": "center"
+        }
+      }
+    },
+    {
+      "id": "ab-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ab-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "ab-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "ab-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Prêt à prendre la route?",
+                    "headingLevel": 2,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "ab-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Parlez à notre équipe du camion, de la remorque ou du plan d’entretien dont votre entreprise a besoin.",
+                    "align": "center",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "ab-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "about-contact-fr"
+                      },
+                      {
+                        "ctaId": "see-available-now-fr"
+                      }
+                    ],
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2827"
+        }
+      }
+    }
+  ]
+}

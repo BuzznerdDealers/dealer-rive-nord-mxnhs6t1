@@ -761,5 +761,59 @@
     "intent": "about",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "about-inventory-fr",
+    "label": "Explorer notre inventaire",
+    "url": "/store/inventory",
+    "style": "primary",
+    "intent": "browse-inventory",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "about-join-team-fr",
+    "label": "Joindre notre équipe",
+    "url": "/fr/#careers",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "about-contact-fr",
+    "label": "Nous joindre",
+    "url": "/fr/nous-joindre",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "about-s13-fr",
+    "label": "Découvrir le groupe motopropulseur S13",
+    "url": "/fr/s13-groupe-motopropulseur-integre",
+    "style": "primary",
+    "intent": "about",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "about-emv-fr",
+    "label": "Découvrir le zéro émission",
+    "url": "/fr/zero-emission",
+    "style": "primary",
+    "intent": "about",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "about-locations-fr",
+    "label": "Voir tous les points de service",
+    "url": "/fr/nous-joindre#locations",
+    "style": "primary",
+    "intent": "about",
+    "newTab": false,
+    "active": true
   }
 ]

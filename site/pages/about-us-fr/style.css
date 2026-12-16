@@ -1,0 +1,84 @@
+/* About Us page. Layout follows the supplied About reference: banner, light intro and story sections, a dark band, stats, card grids, a dark people split and a dark closing band. */
+
+/* Banner: photo on the block, dark overlay between it and the text so the text stays readable. */
+[data-bz-node="ab-hero"] { position: relative; isolation: isolate; background-color: #141414 }
+[data-bz-node="ab-hero"]::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(rgb(20 20 20 / 62%), rgb(20 20 20 / 62%)) }
+[data-bz-node="ab-crumb"] { max-width: none; text-align: center }
+[data-bz-node="ab-crumb"] .bz-text { max-width: none; margin-inline: auto }
+[data-bz-node="ab-crumb"] p { margin: 0 0 14px; font: 700 var(--text-eyebrow) / 1.4 var(--font-heading); letter-spacing: .22em; text-transform: uppercase }
+[data-bz-node="ab-crumb"] a { color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px }
+[data-bz-node="ab-crumb"] a:hover { text-decoration-thickness: 2px }
+[data-bz-node="ab-hero-p"] { max-width: 64ch; margin-inline: auto; line-height: 1.6 }
+
+/* Light sections: dark text, and the primary button turns dark so it reads on white. */
+[data-bz-node="ab-intro"], [data-bz-node="ab-story-photo"], [data-bz-node="ab-future"] { background: #fff; color: #1c1c1b }
+[data-bz-node="ab-intro"] :is(h2, h3), [data-bz-node="ab-future"] :is(h2, h3) { color: #141414 }
+[data-bz-node="ab-intro"] .bz-eyebrow, [data-bz-node="ab-future"] .bz-eyebrow, [data-bz-node="ab-loc-h"] .bz-eyebrow { color: #5b5b58 }
+[data-bz-node="ab-intro"] p, [data-bz-node="ab-future"] p, [data-bz-node="ab-loc-p"] p { color: #3a3a38; line-height: 1.7 }
+[data-bz-node="ab-intro"] .bz-btn--primary, [data-bz-node="ab-future"] .bz-btn--primary, [data-bz-node="ab-locations"] .bz-btn--primary { background: #141414; color: #fff; border-color: #141414 }
+[data-bz-node="ab-intro"] .bz-btn--primary:hover, [data-bz-node="ab-future"] .bz-btn--primary:hover, [data-bz-node="ab-locations"] .bz-btn--primary:hover { background: #000; border-color: #000; color: #fff }
+[data-bz-node="ab-intro"] a:focus-visible, [data-bz-node="ab-future"] a:focus-visible, [data-bz-node="ab-locations"] a:focus-visible { outline: 2px solid #141414; outline-offset: 3px }
+
+/* Split sections: the photograph fills its half of the row edge to edge; the copy sits beside it. */
+[data-bz-node="ab-intro-media"], [data-bz-node="ab-people-media"], [data-bz-node="ab-future-media"] { position: relative; min-height: 460px; background: #141414 }
+[data-bz-node="ab-intro-img"], [data-bz-node="ab-people-img"], [data-bz-node="ab-future-img"] { position: absolute; inset: 0; padding: 0 }
+[data-bz-node="ab-intro-img"] .bz-figure, [data-bz-node="ab-people-img"] .bz-figure, [data-bz-node="ab-future-img"] .bz-figure { margin: 0; height: 100% }
+[data-bz-node="ab-intro-img"] .bz-container, [data-bz-node="ab-people-img"] .bz-container, [data-bz-node="ab-future-img"] .bz-container { padding: 0; max-width: none; height: 100% }
+[data-bz-node="ab-intro-img"] img, [data-bz-node="ab-people-img"] img, [data-bz-node="ab-future-img"] img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 0 }
+[data-bz-node="ab-intro-copy"], [data-bz-node="ab-people-copy"], [data-bz-node="ab-future-copy"] { padding-block: 72px }
+[data-bz-node="ab-intro-copy"] .bz-block--text, [data-bz-node="ab-people-copy"] .bz-block--text, [data-bz-node="ab-future-copy"] .bz-block--text { margin-top: 18px }
+[data-bz-node="ab-intro-copy"] .bz-block--buttons, [data-bz-node="ab-people-copy"] .bz-block--buttons, [data-bz-node="ab-future-copy"] .bz-block--buttons { margin-top: 26px }
+[data-bz-node="ab-people"] { background: #21211f }
+
+/* Story photograph: wide, with its caption underneath. */
+[data-bz-node="ab-story-photo"] { padding-bottom: 72px }
+[data-bz-node="ab-story-fig"] .bz-figure img { display: block; width: 100%; height: auto; border-radius: 0 }
+[data-bz-node="ab-story-fig"] .bz-figure figcaption { color: #5b5b58; margin-top: 10px }
+
+/* Mission and vision: a dark band with two columns. */
+[data-bz-node="ab-mission"] { color: #f4f4f2 }
+[data-bz-node="ab-mission-row"] { margin-top: 36px }
+[data-bz-node="ab-mission"] h3 { margin-bottom: 10px }
+[data-bz-node="ab-mission"] p { color: #d9d9d6; line-height: 1.7; max-width: 38em }
+[data-bz-node="ab-mission-col1"], [data-bz-node="ab-mission-col2"] { border-top: 3px solid #fff; padding-top: 22px }
+
+/* Card bands take their background from their section id: white by default, grey for "why choose us". */
+#values { background: #fff }
+#why { background: #e6e6e4 }
+#why [data-bz-node^="ac-card"] { background: #fff }
+#services [data-bz-node^="ac-card"] { grid-column: span 4 }
+@media (max-width: 1100px) { #services [data-bz-node^="ac-card"] { grid-column: span 6 } }
+@media (max-width: 640px) { #services [data-bz-node^="ac-card"] { grid-column: 1 / -1 } }
+
+/* Locations band. */
+[data-bz-node="ab-locations"] { color: #1c1c1b }
+[data-bz-node="ab-locations"] :is(h2, h3) { color: #141414 }
+[data-bz-node="ab-loc-p"] { max-width: 62ch; margin-inline: auto }
+[data-bz-node="ab-cta-p"] { max-width: 60ch; margin-inline: auto }
+
+@media (max-width: 860px) {
+  [data-bz-node="ab-intro-media"], [data-bz-node="ab-people-media"], [data-bz-node="ab-future-media"] { min-height: 380px }
+  [data-bz-node="ab-intro-copy"], [data-bz-node="ab-people-copy"], [data-bz-node="ab-future-copy"] { padding: 48px 32px }
+}
+/* The rows stack at 640px: each photograph then sits above its copy at its own proportions. */
+@media (max-width: 640px) {
+  [data-bz-node="ab-intro-media"], [data-bz-node="ab-people-media"], [data-bz-node="ab-future-media"] { min-height: 0; aspect-ratio: 4 / 3 }
+  [data-bz-node="ab-intro-copy"], [data-bz-node="ab-people-copy"], [data-bz-node="ab-future-copy"] { padding: 40px 20px }
+  [data-bz-node="ab-intro-copy"] h2, [data-bz-node="ab-people-copy"] h2, [data-bz-node="ab-future-copy"] h2 { font-size: 26px; line-height: 1.15 }
+  [data-bz-node="ab-title"] h1 { font-size: 26px; line-height: 1.15 }
+  [data-bz-node="ab-story-photo"] { padding-bottom: 48px }
+}
+
+/* Centred headings keep their small label centred above them. */
+[data-bz-node="ab-mission-h"], [data-bz-node="ab-mission-h"] .bz-eyebrow { text-align: center }
+[data-bz-node="ab-mission-h"] .bz-eyebrow { display: block }
+
+/* French words are longer than their English counterparts: headings step down so they wrap between words, not inside one. */
+@media (max-width: 1100px) {
+  [data-bz-node="ab-intro-copy"] h2, [data-bz-node="ab-people-copy"] h2, [data-bz-node="ab-future-copy"] h2 { font-size: 30px; line-height: 1.2 }
+}
+@media (max-width: 640px) {
+  main .bz-headingblock h2 { font-size: 24px; line-height: 1.15 }
+  [data-bz-node="ab-title"] h1 { font-size: 24px }
+  [data-bz-node^="ac-t"] h3 { font-size: 15px }
+}

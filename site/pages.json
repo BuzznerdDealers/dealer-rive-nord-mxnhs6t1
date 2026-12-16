@@ -385,5 +385,25 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "about-us-fr",
+    "title": "À propos",
+    "description": "À propos d’International Rive-Nord : concessionnaire de camions à Laval offrant camions International, pièces, service, location et formation partout au Québec.",
+    "path": "/fr/a-propos",
+    "out": "fr/a-propos/index.html",
+    "dir": "about-us-fr",
+    "status": "published",
+    "seo": {
+      "title": "À propos : International Rive-Nord, camions à Laval (Québec)",
+      "ogImage": "/og-default.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "group": "fr"
   }
 ]

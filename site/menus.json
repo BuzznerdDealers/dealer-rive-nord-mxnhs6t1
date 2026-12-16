@@ -316,9 +316,8 @@
                 {
                   "id": "ab-us",
                   "label": "About Us",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/en/#about",
+                  "type": "page",
+                  "ref": "about-us",
                   "newTab": false,
                   "icon": null,
                   "children": []
@@ -1161,9 +1160,8 @@
                 {
                   "id": "ab-us-fr",
                   "label": "À propos de nous",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/fr/#about",
+                  "type": "page",
+                  "ref": "about-us-fr",
                   "newTab": false,
                   "icon": null,
                   "children": []
