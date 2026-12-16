@@ -366,5 +366,24 @@
       "utilityNav": null
     },
     "group": "fr"
+  },
+  {
+    "slug": "about-us",
+    "title": "About Us",
+    "description": "About International Rive-Nord: a Québec truck dealer in Laval offering International trucks, parts, service, leasing and training across Québec.",
+    "path": "/en/about-us",
+    "out": "en/about-us/index.html",
+    "dir": "about-us",
+    "status": "published",
+    "seo": {
+      "title": "About Us: International Rive-Nord, Truck Dealer in Laval, Québec",
+      "ogImage": "/og-default.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]

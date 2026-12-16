@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "id": "about-stats",
+  "name": "About stats",
+  "props": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading"
+    },
+    {
+      "key": "intro",
+      "type": "textarea",
+      "label": "Intro"
+    },
+    {
+      "key": "stats",
+      "type": "list",
+      "label": "Figures",
+      "fields": [
+        {
+          "key": "value",
+          "type": "text",
+          "label": "Figure"
+        },
+        {
+          "key": "label",
+          "type": "text",
+          "label": "Label"
+        }
+      ]
+    }
+  ],
+  "css": "[data-bz-node=\"as\"] { background: #2a2827; color: #f4f4f2 }\n[data-bz-node=\"as-intro\"] p { max-width: 60em; margin: 0 0 12px; line-height: 1.7; color: #d9d9d6 }\n[data-bz-node=\"as-row\"] { margin-top: 40px; row-gap: 24px }\n[data-bz-node^=\"as-stat\"] { grid-column: span 4; border-left: 3px solid #fff; padding: 4px 0 4px 24px; min-width: 0 }\n[data-bz-node^=\"as-stat\"] .bz-container { padding: 0; max-width: none }\n[data-bz-node^=\"as-stat\"] > .bz-block { padding: 0 }\n[data-bz-node^=\"as-v\"] p { margin: 0 0 6px; font: 700 56px / 1 var(--font-heading); color: #fff }\n[data-bz-node^=\"as-l\"] p { margin: 0; font-size: var(--text-body); line-height: 1.5; color: #d9d9d6; max-width: 22em }\n@media (max-width: 860px) { [data-bz-node^=\"as-stat\"] { grid-column: span 12 } }\n@media (max-width: 640px) { [data-bz-node=\"as-row\"] { column-gap: 0 } [data-bz-node^=\"as-stat\"] { grid-column: auto } [data-bz-node^=\"as-v\"] p { font-size: 44px } }\n",
+  "nodes": [
+    {
+      "id": "as",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "as-head",
+          "type": "heading",
+          "props": {
+            "text": "{{heading}}",
+            "headingLevel": 2,
+            "eyebrow": "{{eyebrow}}"
+          }
+        },
+        {
+          "id": "as-intro",
+          "type": "text",
+          "props": {
+            "text": "{{intro}}"
+          }
+        },
+        {
+          "id": "as-row",
+          "type": "row",
+          "props": {
+            "gap": 4,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "as-stat",
+              "type": "column",
+              "props": {
+                "span": 4,
+                "repeat": "stats"
+              },
+              "children": [
+                {
+                  "id": "as-v",
+                  "type": "text",
+                  "props": {
+                    "text": "{{value}}"
+                  }
+                },
+                {
+                  "id": "as-l",
+                  "type": "text",
+                  "props": {
+                    "text": "{{label}}"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

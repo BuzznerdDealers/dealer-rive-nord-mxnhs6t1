@@ -1,7 +1,7 @@
 {
   "version": 2,
   "id": "home",
-  "name": "Header over hero (home, parts, service, training, zero emission, S13, BBQ 2024 and contact pages)",
+  "name": "Header over hero (home, parts, service, training, zero emission, S13, BBQ 2024 contact and about pages)",
   "conditions": [
     {
       "type": "page",
@@ -34,6 +34,10 @@
     {
       "type": "page",
       "ref": "contact-us"
+    },
+    {
+      "type": "page",
+      "ref": "about-us"
     }
   ],
   "css": "[data-bz-section=\"site-header\"]{position:absolute;top:0;left:0;right:0;z-index:60;background:linear-gradient(180deg,rgb(0 0 0 / 30%),rgb(0 0 0 / 0%))!important;border-bottom:0!important}\n[data-bz-section=\"site-header\"] [data-bz-node=\"hdr\"]{background:transparent!important}",

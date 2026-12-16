@@ -716,5 +716,50 @@
     "intent": "contact",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "about-join-team",
+    "label": "Join our team",
+    "url": "/en/#careers",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "about-contact",
+    "label": "Contact us",
+    "url": "/en/contact-us",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "about-s13",
+    "label": "Discover the S13 powertrain",
+    "url": "/en/s13-integrated-powertrain",
+    "style": "primary",
+    "intent": "about",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "about-emv",
+    "label": "Explore zero emission",
+    "url": "/en/zero-emission",
+    "style": "primary",
+    "intent": "about",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "about-locations",
+    "label": "See all service points",
+    "url": "/en/contact-us#locations",
+    "style": "primary",
+    "intent": "about",
+    "newTab": false,
+    "active": true
   }
 ]

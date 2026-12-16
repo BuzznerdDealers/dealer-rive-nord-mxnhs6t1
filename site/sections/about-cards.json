@@ -1,0 +1,134 @@
+{
+  "version": 2,
+  "id": "about-cards",
+  "name": "About cards",
+  "props": [
+    {
+      "key": "anchor",
+      "type": "text",
+      "label": "Anchor (section id)"
+    },
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading"
+    },
+    {
+      "key": "intro",
+      "type": "textarea",
+      "label": "Intro"
+    },
+    {
+      "key": "cards",
+      "type": "list",
+      "label": "Cards",
+      "fields": [
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": "Small label"
+        },
+        {
+          "key": "title",
+          "type": "text",
+          "label": "Title"
+        },
+        {
+          "key": "text",
+          "type": "textarea",
+          "label": "Text"
+        },
+        {
+          "key": "link",
+          "type": "text",
+          "label": "Link (optional, HTML)"
+        }
+      ]
+    }
+  ],
+  "css": "[data-bz-node=\"ac\"] { background: #fff; color: #1c1c1b }\n[data-bz-node=\"ac\"] :is(h2, h3) { color: #141414 }\n[data-bz-node=\"ac\"] .bz-eyebrow { color: #5b5b58 }\n[data-bz-node=\"ac-intro\"] p { max-width: 62em; margin: 0 0 12px; font-size: var(--text-body); line-height: 1.7; color: #3a3a38 }\n[data-bz-node=\"ac-row\"] { margin-top: 40px; row-gap: 24px }\n[data-bz-node^=\"ac-card\"] > .bz-block { padding: 0 }\n[data-bz-node^=\"ac-card\"] { background: #fff; border: 1px solid #e3e3e1; padding: 30px 28px 28px; display: flex; flex-direction: column; min-width: 0; grid-column: span 3 }\n[data-bz-node^=\"ac-card\"] .bz-container { padding: 0; max-width: none }\n[data-bz-node^=\"ac-card\"] > [data-bz-node^=\"ac-eb\"] { padding-bottom: 14px }\n[data-bz-node^=\"ac-card\"] > [data-bz-node^=\"ac-t\"] { padding-bottom: 12px }\n[data-bz-node^=\"ac-card\"] > [data-bz-node^=\"ac-link\"] { margin-top: auto; padding-top: 22px }\n[data-bz-node^=\"ac-eb\"] p { margin: 0; font: 700 var(--text-eyebrow) / 1.6 var(--font-heading); letter-spacing: .24em; text-transform: uppercase; color: #5b5b58 }\n[data-bz-node^=\"ac-t\"] h3 { margin: 0; font-size: calc(var(--text-body) * 1.0625); line-height: 1.3; letter-spacing: .05em; text-transform: uppercase }\n[data-bz-node^=\"ac-p\"] p { margin: 0; font-size: calc(var(--text-body) * .9375); line-height: 1.7; color: #4a4a47 }\n[data-bz-node^=\"ac-link\"] p { margin: 0; font: 700 var(--text-small) / 1.4 var(--font-heading); letter-spacing: .14em; text-transform: uppercase }\n[data-bz-node^=\"ac-link\"] a { color: #141414; text-decoration: none }\n[data-bz-node^=\"ac-link\"] a:hover { text-decoration: underline }\n[data-bz-node=\"ac\"] a:focus-visible { outline: 2px solid #141414; outline-offset: 3px; border-radius: 2px }\n@media (max-width: 1100px) { [data-bz-node^=\"ac-card\"] { grid-column: span 6 } }\n@media (max-width: 640px) { [data-bz-node=\"ac-row\"] { column-gap: 0; row-gap: 16px } [data-bz-node^=\"ac-card\"] { grid-column: auto; padding: 24px 22px } }\n",
+  "nodes": [
+    {
+      "id": "ac",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "anchor": "{{anchor}}"
+      },
+      "children": [
+        {
+          "id": "ac-head",
+          "type": "heading",
+          "props": {
+            "text": "{{heading}}",
+            "headingLevel": 2,
+            "eyebrow": "{{eyebrow}}"
+          }
+        },
+        {
+          "id": "ac-intro",
+          "type": "text",
+          "props": {
+            "text": "{{intro}}"
+          }
+        },
+        {
+          "id": "ac-row",
+          "type": "row",
+          "props": {
+            "gap": 4,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "ac-card",
+              "type": "column",
+              "props": {
+                "span": 3,
+                "repeat": "cards"
+              },
+              "children": [
+                {
+                  "id": "ac-eb",
+                  "type": "text",
+                  "props": {
+                    "text": "{{eyebrow}}"
+                  }
+                },
+                {
+                  "id": "ac-t",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{title}}",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "ac-p",
+                  "type": "text",
+                  "props": {
+                    "text": "{{text}}"
+                  }
+                },
+                {
+                  "id": "ac-link",
+                  "type": "text",
+                  "props": {
+                    "text": "{{link}}"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
