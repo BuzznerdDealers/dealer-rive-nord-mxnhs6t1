@@ -141,117 +141,13 @@
         },
         {
           "id": "trailers",
-          "label": "Trailers",
-          "type": "inventory",
-          "ref": "inventory",
-          "url": null,
+          "label": "Careers",
+          "type": "url",
+          "ref": null,
+          "url": "#",
           "newTab": false,
           "icon": null,
-          "children": [
-            {
-              "id": "tr-shop",
-              "label": "Shop Trailers",
-              "type": "label",
-              "ref": null,
-              "url": null,
-              "newTab": false,
-              "icon": null,
-              "children": [
-                {
-                  "id": "tr-all",
-                  "label": "All Trailer Inventory",
-                  "type": "inventory",
-                  "ref": "inventory",
-                  "url": null,
-                  "newTab": false,
-                  "icon": null,
-                  "children": []
-                },
-                {
-                  "id": "tr-new",
-                  "label": "New Trailers",
-                  "type": "inventory",
-                  "ref": "inventory?condition=new",
-                  "url": null,
-                  "newTab": false,
-                  "icon": null,
-                  "children": []
-                },
-                {
-                  "id": "tr-used",
-                  "label": "Used Trailers",
-                  "type": "inventory",
-                  "ref": "inventory?condition=used",
-                  "url": null,
-                  "newTab": false,
-                  "icon": null,
-                  "children": []
-                }
-              ]
-            },
-            {
-              "id": "tr-brands",
-              "label": "Shop Brands",
-              "type": "label",
-              "ref": null,
-              "url": null,
-              "newTab": false,
-              "icon": null,
-              "children": [
-                {
-                  "id": "tr-hyundai",
-                  "label": "Hyundai Translead",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/en/#brands",
-                  "newTab": false,
-                  "icon": null,
-                  "children": []
-                },
-                {
-                  "id": "tr-globe",
-                  "label": "Globe Trailers",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/en/#brands",
-                  "newTab": false,
-                  "icon": null,
-                  "children": []
-                }
-              ]
-            },
-            {
-              "id": "tr-rent",
-              "label": "Rent & Finance",
-              "type": "label",
-              "ref": null,
-              "url": null,
-              "newTab": false,
-              "icon": null,
-              "children": [
-                {
-                  "id": "tr-rental",
-                  "label": "Trailer Rentals",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/en/#contact",
-                  "newTab": false,
-                  "icon": null,
-                  "children": []
-                },
-                {
-                  "id": "tr-fin",
-                  "label": "Financing & Credit",
-                  "type": "url",
-                  "ref": null,
-                  "url": "/en/#contact",
-                  "newTab": false,
-                  "icon": null,
-                  "children": []
-                }
-              ]
-            }
-          ]
+          "children": []
         },
         {
           "id": "parts",
