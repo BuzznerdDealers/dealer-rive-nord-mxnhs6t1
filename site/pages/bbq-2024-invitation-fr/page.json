@@ -368,6 +368,9 @@
                           "a": "Envoyez un courriel à info@inter-rivenord.com pour confirmer votre présence et indiquer le nombre de personnes qui participeront."
                         }
                       ]
+                    },
+                    "snapshot": {
+                      "items": []
                     }
                   }
                 }
