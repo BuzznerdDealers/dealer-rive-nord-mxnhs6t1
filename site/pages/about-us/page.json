@@ -1,0 +1,778 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "ab-hero",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "none",
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "ab-crumb",
+          "type": "text",
+          "props": {
+            "text": "<a href=\"/en/\">Home</a> / About Us",
+            "align": "center"
+          }
+        },
+        {
+          "id": "ab-title",
+          "type": "heading",
+          "props": {
+            "text": "About International Rive-Nord",
+            "headingLevel": 1,
+            "align": "center"
+          }
+        },
+        {
+          "id": "ab-hero-p",
+          "type": "text",
+          "props": {
+            "text": "A Québec truck dealer with its main dealership in Laval, offering International® trucks, parts, service, leasing and training through a network of service points from Montréal to Gatineau and Mont-Tremblant.",
+            "align": "center",
+            "width": "full"
+          }
+        }
+      ],
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 190,
+          "paddingBottom": 56,
+          "minHeight": 0
+        },
+        "base": {
+          "minHeight": 420,
+          "paddingTop": 130,
+          "paddingBottom": 64,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "/about/about-banner.webp",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center 35%",
+          "backgroundRepeat": "no-repeat"
+        }
+      }
+    },
+    {
+      "id": "ab-intro",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "about"
+      },
+      "children": [
+        {
+          "id": "ab-intro-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "ab-intro-copy",
+              "type": "column",
+              "props": {
+                "span": 7,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "ab-intro-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Trucks, parts and service you can count on.",
+                    "headingLevel": 2,
+                    "eyebrow": "Welcome to International Rive-Nord"
+                  }
+                },
+                {
+                  "id": "ab-intro-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "International Rive-Nord is a commercial truck dealer serving Québec from Laval. We sell and lease International® trucks, carry a large inventory of quality parts and accessories, and keep vehicles on the road with routine maintenance, repairs and mandatory SAAQ inspections."
+                  }
+                },
+                {
+                  "id": "ab-intro-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "Our network of service points runs from Montréal to the Ontario border, from Terrebonne to Gatineau and from Lacolle to Mont-Tremblant, so there is an expert ready to serve you close to where you work."
+                  }
+                },
+                {
+                  "id": "ab-intro-p3",
+                  "type": "text",
+                  "props": {
+                    "text": "Whether you are buying your next truck, looking for a part, booking maintenance or training your technicians, you deal with specialists in trucks and their operation."
+                  }
+                },
+                {
+                  "id": "ab-intro-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "browse-inventory"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ab-intro-media",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "ab-intro-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/parts/showroom.webp",
+                      "alt": "The parts counter at International Rive-Nord, with shelves of truck parts and accessories on display.",
+                      "width": 745,
+                      "height": 556
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab-story",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "about-cards",
+        "values": {
+          "anchor": "story",
+          "eyebrow": "Our story and background",
+          "heading": "Based in Laval, serving Québec.",
+          "intro": "International Rive-Nord sells, services and supports International® trucks for fleets and owner-operators across Québec. Here is how our dealership and its network fit together.",
+          "cards": [
+            {
+              "eyebrow": "Where we are",
+              "title": "Rooted in Laval",
+              "text": "Our Laval dealership, at 2700, rue Étienne-Lenoir, offers sales, parts, service and SAAQ inspections, and leasing.",
+              "link": ""
+            },
+            {
+              "eyebrow": "Our network",
+              "title": "A network across Québec",
+              "text": "Service points from Montréal to Gatineau, Mont-Tremblant, Carignan and more bring parts and service closer to your fleet. Nine are listed on our Contact Us page.",
+              "link": ""
+            },
+            {
+              "eyebrow": "Our manufacturer",
+              "title": "Backed by International®",
+              "text": "As an International dealer we work to the manufacturer’s standards, with a Navistar Accredited Trainer at our training centre in Dorval.",
+              "link": ""
+            },
+            {
+              "eyebrow": "Always adding",
+              "title": "New services and events",
+              "text": "Recent additions include on-site heavy vehicle wheel alignment at our Laval dealership and customer events such as our S13 Integrated Powertrain tour in July 2024.",
+              "link": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ab-story-photo",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ab-story-fig",
+          "type": "image",
+          "props": {
+            "image": {
+              "src": "/zero-emission/emv-series-hero.webp",
+              "alt": "Three International eMV Series zero-emission trucks parked side by side: a white service truck, a red dump truck and a blue box truck.",
+              "width": 1137,
+              "height": 549
+            },
+            "caption": "International® eMV™ Series trucks, available through International Rive-Nord."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ab-mission",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ab-mission-h",
+          "type": "heading",
+          "props": {
+            "text": "Our mission and vision.",
+            "headingLevel": 2,
+            "eyebrow": "What drives us",
+            "align": "center"
+          }
+        },
+        {
+          "id": "ab-mission-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "ab-mission-col1",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ab-mission-t1",
+                  "type": "heading",
+                  "props": {
+                    "text": "Our mission",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "ab-mission-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "To keep our customers’ businesses moving with the right truck, the right part and expert service, backed by a team that specialises in trucks and their operation."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ab-mission-col2",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ab-mission-t2",
+                  "type": "heading",
+                  "props": {
+                    "text": "Our vision",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "ab-mission-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "To be the Québec truck dealer fleets trust first, by serving them close to home and delivering service excellence at every point of service."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#141414"
+        }
+      }
+    },
+    {
+      "id": "ab-values",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "about-cards",
+        "values": {
+          "anchor": "values",
+          "eyebrow": "Our values",
+          "heading": "What guides our work.",
+          "intro": "These are the principles behind how our team sells, services and supports every truck.",
+          "cards": [
+            {
+              "eyebrow": "01",
+              "title": "Customers first",
+              "text": "Our customers’ needs are at the heart of our priorities, in every sale, every part and every repair.",
+              "link": ""
+            },
+            {
+              "eyebrow": "02",
+              "title": "Service excellence",
+              "text": "From the parts counter to the service bay, we aim to deliver service you can rely on, every time.",
+              "link": ""
+            },
+            {
+              "eyebrow": "03",
+              "title": "Technical expertise",
+              "text": "Our technicians specialise in trucks and their operation, and we offer training on International products.",
+              "link": ""
+            },
+            {
+              "eyebrow": "04",
+              "title": "Growing together",
+              "text": "We offer a motivating work environment where our people can develop their skills and grow with us.",
+              "link": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ab-stats",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "about-stats",
+        "values": {
+          "eyebrow": "At a glance",
+          "heading": "Why choose us?",
+          "intro": "A few facts about what International Rive-Nord offers today.",
+          "stats": [
+            {
+              "value": "9",
+              "label": "Service points across Québec, listed with addresses, phone numbers and hours on our Contact Us page."
+            },
+            {
+              "value": "24 h",
+              "label": "Road emergency service in the metropolitan region and the North, with roadside assistance and towing."
+            },
+            {
+              "value": "4",
+              "label": "Ways we support your fleet: sales, parts, service and leasing."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ab-why",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "about-cards",
+        "values": {
+          "anchor": "why",
+          "eyebrow": "Our commitment to customers",
+          "heading": "Here for your business, mile after mile.",
+          "intro": "Choosing a dealer is choosing the people you will call when you need a truck, a part or help on the road.",
+          "cards": [
+            {
+              "eyebrow": "Experts",
+              "title": "Specialists in trucks",
+              "text": "Our technicians provide routine maintenance and any repairs you may need on your vehicle.",
+              "link": ""
+            },
+            {
+              "eyebrow": "Parts",
+              "title": "Parts when you need them",
+              "text": "A large inventory of quality parts and accessories, with points of service from Montréal to Gatineau.",
+              "link": ""
+            },
+            {
+              "eyebrow": "Support",
+              "title": "Help on the road",
+              "text": "Call our team for roadside assistance or towing, and use our service units directly during closing hours.",
+              "link": ""
+            },
+            {
+              "eyebrow": "Close by",
+              "title": "Close to your fleet",
+              "text": "Nine service points across Québec, plus an online inventory and parts catalogue you can browse at any time.",
+              "link": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ab-services",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "about-cards",
+        "values": {
+          "anchor": "services",
+          "eyebrow": "What we do",
+          "heading": "Everything your fleet needs, from one dealer.",
+          "intro": "Explore what International Rive-Nord offers, from trucks to training.",
+          "cards": [
+            {
+              "eyebrow": "Trucks",
+              "title": "New and used trucks",
+              "text": "Browse the new and used trucks and trailers in our online inventory.",
+              "link": "<a href=\"/store/inventory\">Browse inventory →</a>"
+            },
+            {
+              "eyebrow": "Parts",
+              "title": "Parts and accessories",
+              "text": "Wheels, brake drums, clutch components, filters, lighting, batteries and more.",
+              "link": "<a href=\"/en/parts\">Explore parts →</a>"
+            },
+            {
+              "eyebrow": "Service",
+              "title": "Service and repairs",
+              "text": "Maintenance and repairs, heavy vehicle alignment, 24-hour road emergency and SAAQ inspections.",
+              "link": "<a href=\"/en/service\">Explore service →</a>"
+            },
+            {
+              "eyebrow": "Leasing",
+              "title": "Leasing",
+              "text": "Leasing is offered at our Laval, Dorval and Carignan service points. Contact the team nearest you.",
+              "link": "<a href=\"/en/contact-us#locations\">Find a location →</a>"
+            },
+            {
+              "eyebrow": "Training",
+              "title": "Training centre",
+              "text": "Training on International products at our Dorval service location, with a Navistar Accredited Trainer.",
+              "link": "<a href=\"/en/training-centre\">Explore training →</a>"
+            },
+            {
+              "eyebrow": "Zero emission",
+              "title": "eMV™ Series",
+              "text": "A zero-emission International® truck with a typical range of 217 km and turn-key charging solutions.",
+              "link": "<a href=\"/en/zero-emission\">Explore the eMV Series →</a>"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ab-people",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ab-people-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "ab-people-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ab-people-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/training/workshop.webp",
+                      "alt": "The training centre workshop at International Rive-Nord in Dorval, with a truck cab and engine training stations on the floor.",
+                      "width": 1238,
+                      "height": 926
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ab-people-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "ab-people-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "People who keep you moving.",
+                    "headingLevel": 2,
+                    "eyebrow": "Our people and team"
+                  }
+                },
+                {
+                  "id": "ab-people-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "Behind every truck we sell and every repair we complete is a team of specialists: sales advisors, parts staff, technicians and trainers. Our technicians specialise in trucks and their operation, and our training centre in Dorval helps technicians keep their skills up to date on International products."
+                  }
+                },
+                {
+                  "id": "ab-people-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "We are always looking for experienced and passionate professionals to join us in a motivating work environment where you can develop your skills."
+                  }
+                },
+                {
+                  "id": "ab-people-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "about-join-team"
+                      },
+                      {
+                        "ctaId": "about-contact"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab-future",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ab-future-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "mobile",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "ab-future-copy",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "align": "center",
+                "padding": 7
+              },
+              "children": [
+                {
+                  "id": "ab-future-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Ready for what comes next.",
+                    "headingLevel": 2,
+                    "eyebrow": "Our commitment to the future"
+                  }
+                },
+                {
+                  "id": "ab-future-p1",
+                  "type": "text",
+                  "props": {
+                    "text": "We help our customers stay ahead of change. Our S13 Integrated Powertrain customer experience at the Laval dealership showed the International® S13 engine, T14 transmission and two-stage aftertreatment system working together as a single unit."
+                  }
+                },
+                {
+                  "id": "ab-future-p2",
+                  "type": "text",
+                  "props": {
+                    "text": "For operations moving toward zero emissions, the International® eMV™ Series offers a typical range of 217 km, acceleration equal to or better than diesel, and turn-key charging solutions from the International® Zero Emissions Team."
+                  }
+                },
+                {
+                  "id": "ab-future-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "about-s13"
+                      },
+                      {
+                        "ctaId": "about-emv"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ab-future-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ab-future-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/s13/s13-demonstrator.webp",
+                      "alt": "An International S13 demonstrator truck in white, with the S13 logo on the door, parked outside the dealership.",
+                      "width": 1677,
+                      "height": 1254
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab-locations",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ab-loc-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "ab-loc-col",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "ab-loc-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Service points across Québec.",
+                    "headingLevel": 2,
+                    "eyebrow": "Find a location",
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "ab-loc-p",
+                  "type": "text",
+                  "props": {
+                    "text": "From Laval and Dorval to Gatineau, Montréal, Mont-Tremblant, Ste-Martine, Sainte-Agathe-des-Monts, Papineauville and Carignan, find the address, phone number and business hours of the service point nearest you.",
+                    "align": "center",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "ab-loc-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "about-locations"
+                      }
+                    ],
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#e6e6e4",
+          "textAlign": "center"
+        }
+      }
+    },
+    {
+      "id": "ab-cta",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "ab-cta-row",
+          "type": "row",
+          "props": {},
+          "children": [
+            {
+              "id": "ab-cta-col",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "align": "center"
+              },
+              "children": [
+                {
+                  "id": "ab-cta-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Ready to get on the road?",
+                    "headingLevel": 2,
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "ab-cta-p",
+                  "type": "text",
+                  "props": {
+                    "text": "Talk to our team about the truck, trailer or service plan your business needs.",
+                    "align": "center",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "ab-cta-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "about-contact"
+                      },
+                      {
+                        "ctaId": "see-available-now"
+                      }
+                    ],
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "background": "#2a2827"
+        }
+      }
+    }
+  ]
+}
