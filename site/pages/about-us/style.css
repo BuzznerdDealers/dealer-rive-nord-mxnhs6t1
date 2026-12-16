@@ -39,7 +39,7 @@
 [data-bz-node="ab-mission"] { color: #f4f4f2 }
 [data-bz-node="ab-mission-row"] { margin-top: 36px }
 [data-bz-node="ab-mission"] h3 { margin-bottom: 10px }
-[data-bz-node="ab-mission"] p { color: #d9d9d6; line-height: 1.7; max-width: 38em }
+[data-bz-node="ab-mission"] p:not(.bz-eyebrow) { color: #d9d9d6; line-height: 1.7; max-width: 38em }
 [data-bz-node="ab-mission-col1"], [data-bz-node="ab-mission-col2"] { border-top: 3px solid #fff; padding-top: 22px }
 
 /* Card bands take their background from their section id: white by default, grey for "why choose us". */
