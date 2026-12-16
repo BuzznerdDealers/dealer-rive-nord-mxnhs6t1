@@ -606,6 +606,17 @@
                   "props": {
                     "text": "Joignez-vous à l’équipe d’International Rive-Nord, une entreprise dynamique en constante évolution. Nous offrons un environnement de travail motivant où vous pouvez développer vos compétences. Envoyez-nous votre curriculum vitæ!"
                   }
+                },
+                {
+                  "id": "careers-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "send-cv-fr"
+                      }
+                    ]
+                  }
                 }
               ]
             }

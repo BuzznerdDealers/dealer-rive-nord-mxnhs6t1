@@ -698,5 +698,23 @@
     "intent": "browse-inventory",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "send-cv",
+    "label": "Send your CV",
+    "url": "/en/contact-us#contact-form",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "send-cv-fr",
+    "label": "Envoyer votre CV",
+    "url": "/fr/nous-joindre#contact-form",
+    "style": "primary",
+    "intent": "contact",
+    "newTab": false,
+    "active": true
   }
 ]

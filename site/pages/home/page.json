@@ -600,6 +600,17 @@
                   "props": {
                     "text": "Join the International Rive-Nord team, a dynamic and constantly evolving company. We offer a motivating work environment where you can develop your skills. Send us your curriculum vitae!"
                   }
+                },
+                {
+                  "id": "careers-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "send-cv"
+                      }
+                    ]
+                  }
                 }
               ]
             }
