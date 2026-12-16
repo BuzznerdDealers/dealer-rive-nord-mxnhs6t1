@@ -298,9 +298,8 @@
         {
           "id": "about",
           "label": "About",
-          "type": "url",
-          "ref": null,
-          "url": "/en/#about",
+          "type": "page",
+          "ref": "about-us",
           "newTab": false,
           "icon": null,
           "children": [
@@ -1142,9 +1141,8 @@
         {
           "id": "about-fr",
           "label": "À propos",
-          "type": "url",
-          "ref": null,
-          "url": "/fr/#about",
+          "type": "page",
+          "ref": "about-us-fr",
           "newTab": false,
           "icon": null,
           "children": [
