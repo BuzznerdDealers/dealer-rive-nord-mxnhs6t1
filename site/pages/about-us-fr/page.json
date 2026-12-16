@@ -10,6 +10,30 @@
         "background": "none",
         "align": "center"
       },
+      "styles": {
+        "tablet": {
+          "paddingTop": 120
+        },
+        "mobile": {
+          "paddingTop": 190,
+          "paddingBottom": 56,
+          "minHeight": 0
+        },
+        "base": {
+          "minHeight": 420,
+          "paddingTop": 130,
+          "paddingBottom": 64,
+          "background": "#141414",
+          "textAlign": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "backgroundImage": "/about/about-banner.webp",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center 35%",
+          "backgroundRepeat": "no-repeat"
+        }
+      },
       "children": [
         {
           "id": "ab-crumb",
@@ -37,31 +61,7 @@
             "width": "full"
           }
         }
-      ],
-      "styles": {
-        "tablet": {
-          "paddingTop": 120
-        },
-        "mobile": {
-          "paddingTop": 190,
-          "paddingBottom": 56,
-          "minHeight": 0
-        },
-        "base": {
-          "minHeight": 420,
-          "paddingTop": 130,
-          "paddingBottom": 64,
-          "background": "#141414",
-          "textAlign": "center",
-          "display": "flex",
-          "flexDirection": "column",
-          "justifyContent": "center",
-          "backgroundImage": "/about/about-banner.webp",
-          "backgroundSize": "cover",
-          "backgroundPosition": "center 35%",
-          "backgroundRepeat": "no-repeat"
-        }
-      }
+      ]
     },
     {
       "id": "ab-intro",
@@ -196,7 +196,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "ab-story-photo",
@@ -212,10 +213,10 @@
           "type": "image",
           "props": {
             "image": {
-              "src": "/zero-emission/emv-series-hero.webp",
+              "src": "https://vendure.buzznerdrv.com/assets/source/50/emv-image-titre.jpg",
               "alt": "Trois camions à zéro émission International de la série eMV garés côte à côte : un camion de service blanc, un camion à benne rouge et un camion à caisse bleu.",
-              "width": 1137,
-              "height": 549
+              "width": 1640,
+              "height": 803
             },
             "caption": "Camions de la série eMV™ d’International®, offerts chez International Rive-Nord."
           }
@@ -229,6 +230,11 @@
         "width": "boxed",
         "paddingY": 8,
         "background": "none"
+      },
+      "styles": {
+        "base": {
+          "background": "#141414"
+        }
       },
       "children": [
         {
@@ -299,12 +305,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#141414"
-        }
-      }
+      ]
     },
     {
       "id": "ab-values",
@@ -343,7 +344,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "ab-stats",
@@ -369,7 +371,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "ab-why",
@@ -408,7 +411,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "ab-services",
@@ -459,7 +463,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "ab-people",
@@ -651,6 +656,12 @@
         "paddingY": 8,
         "background": "none"
       },
+      "styles": {
+        "base": {
+          "background": "#e6e6e4",
+          "textAlign": "center"
+        }
+      },
       "children": [
         {
           "id": "ab-loc-row",
@@ -700,13 +711,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#e6e6e4",
-          "textAlign": "center"
-        }
-      }
+      ]
     },
     {
       "id": "ab-cta",
@@ -715,6 +720,11 @@
         "width": "boxed",
         "paddingY": 8,
         "background": "none"
+      },
+      "styles": {
+        "base": {
+          "background": "#2a2827"
+        }
       },
       "children": [
         {
@@ -767,12 +777,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#2a2827"
-        }
-      }
+      ]
     }
   ]
 }
