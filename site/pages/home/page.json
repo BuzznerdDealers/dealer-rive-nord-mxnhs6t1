@@ -136,7 +136,7 @@
                 "base": {
                   "background": "#2a2a29",
                   "minHeight": 480,
-                  "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/6f/version-3.1-a-visuel-liquidation-demonstrateurs-english-1563x658.png"
+                  "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/15/international-mv-lt-series-parked-sideway-sunset-atc-exterior-231205-8770.tif3508_-1xoxar__02.png"
                 }
               },
               "children": []
@@ -280,7 +280,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "loc-band",
@@ -295,58 +296,6 @@
               "pagePathPrefix": "/locations"
             }
           }
-        },
-        "data": {
-          "locations": [
-            {
-              "id": "60",
-              "name": "Chicago",
-              "subtitle": "",
-              "slug": "main",
-              "num": "01",
-              "href": "/locations/main",
-              "streetAddress": "4000 W Diversey Ave",
-              "city": "Chicago",
-              "region": "IL",
-              "postalCode": "60639",
-              "country": null,
-              "latitude": null,
-              "longitude": null,
-              "phone": null,
-              "phoneUrl": null,
-              "mapUrl": "https://www.google.com/maps/search/?api=1&query=4000%20W%20Diversey%20Ave%2C%20Chicago%2C%20IL%2C%2060639",
-              "email": null,
-              "brands": "",
-              "services": "",
-              "perks": "",
-              "brandKeys": "",
-              "perkKeys": "",
-              "perk1": null,
-              "perk2": null,
-              "perk3": null,
-              "departments": "",
-              "hours": "",
-              "phone2": null,
-              "phone2Url": null,
-              "phone3": null,
-              "phone3Url": null,
-              "group": null,
-              "groupKey": null,
-              "photo": {
-                "src": "",
-                "alt": ""
-              },
-              "banner": {
-                "src": "",
-                "alt": ""
-              },
-              "brandRows": [],
-              "serviceRows": [],
-              "perkRows": [],
-              "departmentRows": [],
-              "hoursRows": []
-            }
-          ]
         },
         "snapshots": {}
       },
