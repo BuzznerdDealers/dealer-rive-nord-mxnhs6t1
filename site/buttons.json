@@ -815,5 +815,15 @@
     "intent": "about",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "request-quote-fr",
+    "label": "Demander une soumission",
+    "url": null,
+    "formId": "request-a-quote",
+    "style": "primary",
+    "intent": "get-quote",
+    "newTab": false,
+    "active": true
   }
 ]

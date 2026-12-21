@@ -225,55 +225,63 @@
     },
     {
       "id": "inv-band",
-      "type": "section",
+      "type": "sharedSection",
       "props": {
-        "width": "boxed",
-        "paddingY": 8,
-        "anchor": "inventory"
-      },
-      "styles": {
-        "base": {
-          "background": "#1c1c1c"
-        }
-      },
-      "children": [
-        {
-          "id": "inv-head",
-          "type": "row",
-          "props": {},
-          "children": [
+        "sectionId": "series-cards-fr",
+        "values": {
+          "anchor": "inventory",
+          "eyebrow": "Inventaire",
+          "heading": "Camions en vedette",
+          "makeLabel": "Marque",
+          "modelLabel": "Modèle",
+          "cards": [
             {
-              "id": "inv-headcol",
-              "type": "column",
-              "props": {
-                "span": 12
+              "image": {
+                "src": "/inventory/series-emv.webp",
+                "alt": "Camion International EMV™ Series",
+                "width": 776,
+                "height": 518
               },
-              "children": [
-                {
-                  "id": "inv-h",
-                  "type": "heading",
-                  "props": {
-                    "text": "Annonces en vedette",
-                    "headingLevel": 2,
-                    "eyebrow": "Inventaire"
-                  }
-                }
-              ]
+              "title": "International EMV™ Series",
+              "make": "International",
+              "model": "EMV™ Series"
+            },
+            {
+              "image": {
+                "src": "/inventory/series-hx.webp",
+                "alt": "Camion International HX® Series",
+                "width": 776,
+                "height": 518
+              },
+              "title": "International HX® Series",
+              "make": "International",
+              "model": "HX® Series"
+            },
+            {
+              "image": {
+                "src": "/inventory/series-hv.webp",
+                "alt": "Camion International HV™ Series",
+                "width": 776,
+                "height": 518
+              },
+              "title": "International HV™ Series",
+              "make": "International",
+              "model": "HV™ Series"
+            },
+            {
+              "image": {
+                "src": "/inventory/series-rh.webp",
+                "alt": "Camion International RH™ Series",
+                "width": 776,
+                "height": 518
+              },
+              "title": "International RH™ Series",
+              "make": "International",
+              "model": "RH™ Series"
             }
           ]
-        },
-        {
-          "id": "inv-list",
-          "type": "widget",
-          "props": {
-            "widget": "inventory-carousel",
-            "config": {},
-            "snapshot": {
-              "listings": []
-            }
-          }
         }
-      ]
+      }
     },
     {
       "id": "loc-band",
