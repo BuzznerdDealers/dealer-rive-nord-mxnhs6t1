@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Placeholder truck image">
+  <rect width="1200" height="800" fill="#2a2827"/>
+  <rect y="560" width="1200" height="240" fill="#222120"/>
+  <g fill="#6b6866">
+    <rect x="130" y="300" width="560" height="230" rx="8"/>
+    <path d="M700 380h170l110 100v50H700z"/>
+  </g>
+  <path d="M740 400h110l70 70H740z" fill="#2a2827"/>
+  <g fill="#1a1918" stroke="#8a8785" stroke-width="10">
+    <circle cx="260" cy="545" r="62"/><circle cx="410" cy="545" r="62"/><circle cx="830" cy="545" r="62"/>
+  </g>
+  <text x="600" y="690" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" letter-spacing="6" fill="#8a8785">PHOTO COMING SOON</text>
+</svg>

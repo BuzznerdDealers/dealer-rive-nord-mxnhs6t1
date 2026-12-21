@@ -268,7 +268,104 @@
             "widget": "inventory-carousel",
             "config": {},
             "snapshot": {
-              "listings": []
+              "listings": [
+                {
+                  "title": "2025 International LT Series Sleeper",
+                  "slug": "sample-1",
+                  "href": "/store/inventory",
+                  "price": "Request a quote",
+                  "image": {
+                    "src": "/inventory/dummy-truck.svg",
+                    "alt": "Placeholder image: 2025 International LT Series Sleeper"
+                  },
+                  "facts": [
+                    {
+                      "label": "Type",
+                      "value": "Sleeper tractor"
+                    },
+                    {
+                      "label": "Location",
+                      "value": "Laval"
+                    },
+                    {
+                      "label": "Mileage",
+                      "value": "42 000 km"
+                    }
+                  ]
+                },
+                {
+                  "title": "2024 International MV Series Box Truck",
+                  "slug": "sample-2",
+                  "href": "/store/inventory",
+                  "price": "Request a quote",
+                  "image": {
+                    "src": "/inventory/dummy-truck.svg",
+                    "alt": "Placeholder image: 2024 International MV Series Box Truck"
+                  },
+                  "facts": [
+                    {
+                      "label": "Type",
+                      "value": "Medium-duty"
+                    },
+                    {
+                      "label": "Location",
+                      "value": "Laval"
+                    },
+                    {
+                      "label": "Mileage",
+                      "value": "18 500 km"
+                    }
+                  ]
+                },
+                {
+                  "title": "2025 International HV Series Dump Truck",
+                  "slug": "sample-3",
+                  "href": "/store/inventory",
+                  "price": "Request a quote",
+                  "image": {
+                    "src": "/inventory/dummy-truck.svg",
+                    "alt": "Placeholder image: 2025 International HV Series Dump Truck"
+                  },
+                  "facts": [
+                    {
+                      "label": "Type",
+                      "value": "Vocational"
+                    },
+                    {
+                      "label": "Location",
+                      "value": "Laval"
+                    },
+                    {
+                      "label": "Mileage",
+                      "value": "9 200 km"
+                    }
+                  ]
+                },
+                {
+                  "title": "2024 International RH Series Day Cab",
+                  "slug": "sample-4",
+                  "href": "/store/inventory",
+                  "price": "Request a quote",
+                  "image": {
+                    "src": "/inventory/dummy-truck.svg",
+                    "alt": "Placeholder image: 2024 International RH Series Day Cab"
+                  },
+                  "facts": [
+                    {
+                      "label": "Type",
+                      "value": "Day cab tractor"
+                    },
+                    {
+                      "label": "Location",
+                      "value": "Laval"
+                    },
+                    {
+                      "label": "Mileage",
+                      "value": "31 800 km"
+                    }
+                  ]
+                }
+              ]
             }
           }
         }
