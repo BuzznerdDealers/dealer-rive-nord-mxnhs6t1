@@ -25,7 +25,9 @@
           "textAlign": "center",
           "display": "flex",
           "flexDirection": "column",
-          "justifyContent": "center"
+          "justifyContent": "center",
+          "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/2f/parts.jpg",
+          "backgroundSize": "cover"
         }
       },
       "children": [
@@ -269,6 +271,11 @@
         "paddingY": 0,
         "background": "none"
       },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      },
       "children": [
         {
           "id": "parts-online-row",
@@ -345,12 +352,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#21211f"
-        }
-      }
+      ]
     },
     {
       "id": "parts-svc",
@@ -467,6 +469,11 @@
         "paddingY": 8,
         "anchor": "faq"
       },
+      "styles": {
+        "base": {
+          "background": "#21211f"
+        }
+      },
       "children": [
         {
           "id": "parts-faq-row",
@@ -535,12 +542,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "background": "#21211f"
-        }
-      }
+      ]
     },
     {
       "id": "parts-loc",
@@ -559,6 +561,7 @@
           "directionsLabel": "Itinéraire",
           "intro": "Prêt à nous rendre visite? Trouvez un emplacement Rive-Nord près de chez vous. Notre réseau de succursales facilite l'accès aux camions, remorques, pièces et services dont vous avez besoin, où que votre entreprise exerce ses activités."
         },
+        "snapshots": {},
         "data": {
           "locations": [
             {
@@ -610,9 +613,9 @@
               "hoursRows": []
             }
           ]
-        },
-        "snapshots": {}
-      }
+        }
+      },
+      "children": []
     },
     {
       "id": "parts-cta",
