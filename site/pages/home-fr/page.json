@@ -225,152 +225,63 @@
     },
     {
       "id": "inv-band",
-      "type": "section",
+      "type": "sharedSection",
       "props": {
-        "width": "boxed",
-        "paddingY": 8,
-        "anchor": "inventory"
-      },
-      "styles": {
-        "base": {
-          "background": "#1c1c1c"
-        }
-      },
-      "children": [
-        {
-          "id": "inv-head",
-          "type": "row",
-          "props": {},
-          "children": [
+        "sectionId": "series-cards-fr",
+        "values": {
+          "anchor": "inventory",
+          "eyebrow": "Inventaire",
+          "heading": "Camions en vedette",
+          "makeLabel": "Marque",
+          "modelLabel": "Modèle",
+          "cards": [
             {
-              "id": "inv-headcol",
-              "type": "column",
-              "props": {
-                "span": 12
+              "image": {
+                "src": "/inventory/series-emv.webp",
+                "alt": "Camion International EMV™ Series",
+                "width": 776,
+                "height": 518
               },
-              "children": [
-                {
-                  "id": "inv-h",
-                  "type": "heading",
-                  "props": {
-                    "text": "Annonces en vedette",
-                    "headingLevel": 2,
-                    "eyebrow": "Inventaire"
-                  }
-                }
-              ]
+              "title": "International EMV™ Series",
+              "make": "International",
+              "model": "EMV™ Series"
+            },
+            {
+              "image": {
+                "src": "/inventory/series-hx.webp",
+                "alt": "Camion International HX® Series",
+                "width": 776,
+                "height": 518
+              },
+              "title": "International HX® Series",
+              "make": "International",
+              "model": "HX® Series"
+            },
+            {
+              "image": {
+                "src": "/inventory/series-hv.webp",
+                "alt": "Camion International HV™ Series",
+                "width": 776,
+                "height": 518
+              },
+              "title": "International HV™ Series",
+              "make": "International",
+              "model": "HV™ Series"
+            },
+            {
+              "image": {
+                "src": "/inventory/series-rh.webp",
+                "alt": "Camion International RH™ Series",
+                "width": 776,
+                "height": 518
+              },
+              "title": "International RH™ Series",
+              "make": "International",
+              "model": "RH™ Series"
             }
           ]
-        },
-        {
-          "id": "inv-list",
-          "type": "widget",
-          "props": {
-            "widget": "inventory-carousel",
-            "config": {},
-            "snapshot": {
-              "listings": [
-                {
-                  "title": "2025 International LT Series Couchette",
-                  "slug": "sample-1",
-                  "href": "/store/inventory",
-                  "price": "Demander un prix",
-                  "image": {
-                    "src": "/inventory/dummy-truck.svg",
-                    "alt": "Image temporaire : 2025 International LT Series Sleeper"
-                  },
-                  "facts": [
-                    {
-                      "label": "Type",
-                      "value": "Tracteur à couchette"
-                    },
-                    {
-                      "label": "Emplacement",
-                      "value": "Laval"
-                    },
-                    {
-                      "label": "Kilométrage",
-                      "value": "42 000 km"
-                    }
-                  ]
-                },
-                {
-                  "title": "2024 International MV Series Camion-caisse",
-                  "slug": "sample-2",
-                  "href": "/store/inventory",
-                  "price": "Demander un prix",
-                  "image": {
-                    "src": "/inventory/dummy-truck.svg",
-                    "alt": "Image temporaire : 2024 International MV Series Box Truck"
-                  },
-                  "facts": [
-                    {
-                      "label": "Type",
-                      "value": "Moyen tonnage"
-                    },
-                    {
-                      "label": "Emplacement",
-                      "value": "Laval"
-                    },
-                    {
-                      "label": "Kilométrage",
-                      "value": "18 500 km"
-                    }
-                  ]
-                },
-                {
-                  "title": "2025 International HV Series Camion à benne",
-                  "slug": "sample-3",
-                  "href": "/store/inventory",
-                  "price": "Demander un prix",
-                  "image": {
-                    "src": "/inventory/dummy-truck.svg",
-                    "alt": "Image temporaire : 2025 International HV Series Dump Truck"
-                  },
-                  "facts": [
-                    {
-                      "label": "Type",
-                      "value": "Vocationnel"
-                    },
-                    {
-                      "label": "Emplacement",
-                      "value": "Laval"
-                    },
-                    {
-                      "label": "Kilométrage",
-                      "value": "9 200 km"
-                    }
-                  ]
-                },
-                {
-                  "title": "2024 International RH Series Cabine de jour",
-                  "slug": "sample-4",
-                  "href": "/store/inventory",
-                  "price": "Demander un prix",
-                  "image": {
-                    "src": "/inventory/dummy-truck.svg",
-                    "alt": "Image temporaire : 2024 International RH Series Day Cab"
-                  },
-                  "facts": [
-                    {
-                      "label": "Type",
-                      "value": "Tracteur à cabine de jour"
-                    },
-                    {
-                      "label": "Emplacement",
-                      "value": "Laval"
-                    },
-                    {
-                      "label": "Kilométrage",
-                      "value": "31 800 km"
-                    }
-                  ]
-                }
-              ]
-            }
-          }
         }
-      ]
+      }
     },
     {
       "id": "loc-band",
