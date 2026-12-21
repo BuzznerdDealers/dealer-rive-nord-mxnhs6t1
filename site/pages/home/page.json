@@ -136,7 +136,8 @@
                 "base": {
                   "background": "#2a2a29",
                   "minHeight": 480,
-                  "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/15/international-mv-lt-series-parked-sideway-sunset-atc-exterior-231205-8770.tif3508_-1xoxar__02.png"
+                  "backgroundImage": "https://vendure.buzznerdrv.com/assets/source/15/international-mv-lt-series-parked-sideway-sunset-atc-exterior-231205-8770.tif3508_-1xoxar__02.png",
+                  "backgroundSize": "cover"
                 }
               },
               "children": []
